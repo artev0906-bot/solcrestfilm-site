@@ -18,6 +18,7 @@ export default defineConfig({
         smartfilm: 'smart-film-installation-los-angeles.html',
         storefront: 'storefront-window-protection-los-angeles.html',
         ourwork: 'our-work.html',
+        hollywoodStorefront: 'hollywood-storefront-glass-restoration.html',
         privacy: 'privacy-policy.html',
         terms: 'terms-and-conditions.html',
         // Standalone, script-free pages for carrier A2P review. They carry

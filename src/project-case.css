@@ -1,0 +1,28 @@
+@font-face{font-family:Inter;src:url('/fonts/inter-latin.woff2') format('woff2');font-display:swap;font-weight:100 900}
+@font-face{font-family:Playfair;src:url('/fonts/playfair-display-latin.woff2') format('woff2');font-display:swap;font-weight:400 900}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 92% 5%,#e2e9e3,transparent 42rem),#f3f1eb;color:#20312d;font:1rem/1.6 Inter,system-ui,sans-serif}
+a{color:#284b3f;text-underline-offset:.25em}
+a:focus-visible{outline:3px solid #336b57;outline-offset:4px}
+.case-width{max-width:1240px;width:calc(100% - 2rem);margin-inline:auto}
+.case-header{border-bottom:1px solid #c5cec7}
+.case-header nav,.case-footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-block:1rem}
+.case-brand{font-weight:750;text-decoration:none}
+.case-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(1.5rem,5vw,5rem);align-items:center;padding-block:clamp(2.5rem,7vw,6rem) 2.4rem}
+.case-kicker{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:750;color:#45564f}
+h1,h2{font-family:Playfair,Georgia,serif;line-height:1.1;margin:0 0 .65em}
+h1{font-size:clamp(2.5rem,5.25vw,5rem);letter-spacing:-.042em}
+h2{font-size:clamp(1.4rem,2.4vw,2.1rem)}
+.case-intro{font-size:clamp(1rem,1.4vw,1.18rem);max-width:42ch}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:1.25rem;background:#dae2da}
+figcaption{margin-top:.65rem;font-size:.85rem;color:#45564f}
+.case-button{display:inline-block;border-radius:999px;background:#284b3f;color:#fff;padding:.65rem 1.1rem;font-weight:700;text-decoration:none}
+.case-button:hover{background:#17352b}
+.case-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-block:1rem 2.5rem}
+.case-stages section,.case-next{padding:clamp(1rem,3vw,2rem);border:1px solid #c5cec7;border-radius:1rem;background:#fbfaf6}
+.case-stages p:last-child,.case-next p:last-child{margin-bottom:0}
+.case-next{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;background:#e2e9e3}
+.case-next p{max-width:55ch}
+.case-footer{padding-block:2rem}
+@media(max-width:760px){.case-hero,.case-stages{grid-template-columns:1fr}.case-hero{gap:1.5rem}.case-width{width:calc(100% - 1.5rem)}}

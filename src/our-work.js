@@ -73,8 +73,9 @@ const featuredProjects = [
     area: 'Hollywood',
     tag: 'Glass Polishing + Anti-Graffiti Film',
     body: 'The existing storefront glass was polished to remove surface damage, then protected with a new replaceable layer of anti-graffiti film.',
-    href: '/anti-graffiti-window-film-los-angeles.html',
-    linkLabel: 'Anti-Graffiti Film →',
+    href: '/hollywood-storefront-glass-restoration.html',
+    linkLabel: 'Read the project case study →',
+    caseStudy: true,
   },
   {
     img: '/storefront-project-2.jpg',
@@ -162,7 +163,7 @@ const featuredHTML = `
                 height="${project.h}"
               />
               <div class="project-mini-body">
-                <h3 class="project-mini-title">${project.title}</h3>
+                <h3 class="project-mini-title">${project.caseStudy ? `<a href="${project.href}">${project.title}</a>` : project.title}</h3>
                 <p class="project-mini-meta">${project.area} · ${project.tag}</p>
                 <p>${project.body}</p>
                 <p class="card-link"><a href="${project.href}">${project.linkLabel}</a></p>
