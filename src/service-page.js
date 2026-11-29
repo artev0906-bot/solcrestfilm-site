@@ -1,4 +1,5 @@
 import './style.css'
+import './service-design.css'
 import { icon } from './icons.js'
 import { mountChatWidget } from './chat-widget.js'
 import { smsConsentFields, mountSmsConsent } from './sms-consent.js'
@@ -1098,7 +1099,7 @@ const pageImage = projectImageByPage[page.file]
 // Optional deep-content sections (rendered only when the page config provides them)
 const filmTypesSection = page.filmTypes
   ? `
-      <section class="section">
+      <section id="film-options" class="section">
         <div class="section-heading">
           <p class="eyebrow">Film types</p>
           <h2>${page.filmTypesTitle}</h2>
@@ -1290,7 +1291,7 @@ const modesSection = page.modes
 
 const projectsSection = page.projects
   ? `
-      <section class="section">
+      <section id="service-projects" class="section">
         <div class="section-heading">
           <p class="eyebrow">Real projects</p>
           <h2>${page.projectsTitle}</h2>
@@ -1392,32 +1393,32 @@ const proofSection = page.filmTypes
       </section>
     `
 
-const heroSection = page.heroImage
-  ? `
-      <section class="section service-hero service-hero-split">
+const heroImage = page.heroImage
+const heroSection = `
+      <section class="section service-hero service-feature">
         <div class="service-hero-copy">
           <p class="eyebrow">${page.eyebrow}</p>
           <h1>${page.title}</h1>
           <p class="hero-text service-hero-text">${page.description}</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Get a Fast Estimate</a>
-            <a class="button button-secondary" href="${business.phoneHref}">Call / Text Now</a>
+            <a class="button button-primary" href="#contact">Get a Free Estimate</a>
+            <a class="button button-secondary" href="${business.phoneHref}">Call Us</a>
           </div>
         </div>
-        <img class="service-hero-photo" src="${page.heroImage.src}"${page.heroImage.srcset ? ` srcset="${page.heroImage.srcset}" sizes="${page.heroImage.sizes}"` : ''} alt="${page.heroImage.alt}" fetchpriority="high" width="${page.heroImage.w}" height="${page.heroImage.h}" />
+        ${heroImage ? `
+          <figure class="service-feature-media">
+            <img class="service-hero-photo" src="${heroImage.src}"${heroImage.srcset ? ` srcset="${heroImage.srcset}" sizes="${heroImage.sizes}"` : ''} alt="${heroImage.alt}" fetchpriority="high" width="${heroImage.w}" height="${heroImage.h}" />
+            ${heroImage.caption ? `<figcaption><strong>${heroImage.caption}</strong><span>Solcrest project · Los Angeles</span></figcaption>` : ''}
+          </figure>
+        ` : ''}
       </section>
-    `
-  : `
-      <section class="section service-hero">
-        <p class="eyebrow">${page.eyebrow}</p>
-        <h1>${page.title}</h1>
-        <p class="hero-text service-hero-text">${page.description}</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#contact">Get a Fast Estimate</a>
-          <a class="button button-secondary" href="${business.phoneHref}">Call / Text Now</a>
-        </div>
-      </section>
-    `
+      <nav class="service-quicknav" aria-label="On this page">
+        ${page.filmTypes ? '<a href="#film-options">Film Options</a>' : ''}
+        ${page.projects ? '<a href="#service-projects">Recent Projects</a>' : '<a href="/our-work.html">See Our Work</a>'}
+        <a href="#contact">Free Estimate</a>
+      </nav>
+`
+
 
 const problemsSection = `
       <section class="section split-section">
@@ -1507,11 +1508,11 @@ document.querySelector('#app').innerHTML = `
           <a href="/residential-window-film-los-angeles.html">Residential</a>
           <a href="/commercial-window-film-los-angeles.html">Commercial</a>
           <a href="/about.html">About</a>
-          <a href="/#contact">Contact</a>
+          <a href="#contact">Contact</a>
         </nav>
         <div class="nav-actions">
-          <a class="nav-cta nav-cta-secondary" href="${business.phoneHref}">Call / Text Now</a>
-          <a class="nav-cta" href="/#contact">Get Estimate</a>
+          <a class="nav-cta nav-cta-secondary" href="${business.phoneHref}">Call Us</a>
+          <a class="nav-cta" href="#contact">Get Estimate</a>
         </div>
       </div>
     </header>
@@ -1663,7 +1664,7 @@ document.querySelector('#app').innerHTML = `
 
   <div class="sticky-cta-bar">
     <a class="sticky-cta-call" href="${business.phoneHref}">${icon('smartphone')}<span>Call</span></a>
-    <a class="sticky-cta-request" href="/#contact">${icon('badgeCheck')}<span>Get Estimate</span></a>
+    <a class="sticky-cta-request" href="#contact">${icon('badgeCheck')}<span>Get Estimate</span></a>
   </div>
 `
 
