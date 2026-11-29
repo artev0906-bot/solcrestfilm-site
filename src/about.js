@@ -143,7 +143,7 @@ document.querySelector('#app').innerHTML = `
         <img
           class="brand-logo"
           src="/solcrest-logo-light.png"
-          alt="Solcrest Film Co premium window film Los Angeles logo"
+          alt="Solcrest Film Co logo"
         />
       </a>
 
@@ -215,7 +215,7 @@ document.querySelector('#app').innerHTML = `
           Solcrest Film Co LLC is a window film installation company registered in California and working throughout Los Angeles and the surrounding areas. The company is owner-operated, and every project is managed with direct accountability from estimate through installation.
         </p>
         <p class="info-block-intro">
-          We install professional architectural film systems selected for the glass, project goals and installation conditions, rather than applying one product line to everything. Homes, offices, storefronts, clinics and industrial buildings put very different demands on glass, and the film that suits one is rarely the right answer for the next.
+          We match the film to the glass and the job. That can mean reducing afternoon glare at home, adding privacy to an office, or protecting a storefront. We work with quality American window films and select the right option for each project.
         </p>
         <p class="info-block-intro">
           Behind that is 15+ years of hands-on experience with architectural window film — on single panes and full frontages, on new glazing and on glass that has already been through a previous installation.
@@ -439,11 +439,11 @@ document.querySelector('#app').innerHTML = `
           <img
             class="footer-logo"
             src="/solcrest-logo-header-dark.png"
-            alt="Solcrest Film Co premium window film Los Angeles logo"
+            alt="Solcrest Film Co logo"
             width="573"
             height="202"
           />
-          <p class="footer-tagline">Premium Architectural Window Film Installation in Los Angeles</p>
+          <p class="footer-tagline">Architectural Window Film Installation in Los Angeles</p>
         </div>
         <div class="footer-col footer-col-contact">
           <h3 class="footer-col-title">Contact</h3>

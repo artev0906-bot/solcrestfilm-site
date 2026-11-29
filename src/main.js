@@ -76,7 +76,7 @@ const serviceCards = [
   {
     iconName: 'smartphone',
     title: 'Smart Film',
-    text: 'Switchable privacy film for offices, clinics, conference rooms and luxury interiors.',
+    text: 'Switchable privacy film for offices, clinics, conference rooms and homes.',
     href: '/smart-film-installation-los-angeles.html',
     linkLabel: 'View Smart Film',
     photo: '/card-smartfilm.jpg',
@@ -128,7 +128,7 @@ const valueStripItems = [
   { iconName: 'shield', label: 'Safety & Security', href: '/safety-security-window-film-los-angeles.html' },
   { iconName: 'store', label: 'Storefront Protection', href: '/storefront-window-protection-los-angeles.html' },
   { iconName: 'smartphone', label: 'Smart Film', href: '/smart-film-installation-los-angeles.html' },
-  { iconName: 'diamond', label: 'Premium Quality', href: '#services' },
+  { iconName: 'diamond', label: 'Film & Installation', href: '#why-solcrest' },
 ]
 
 const renderValueStrip = () =>
@@ -219,7 +219,7 @@ const estimateSteps = [
   {
     iconSrc: '/icon-estimate.png',
     title: 'Get Your Estimate',
-    text: 'Receive a fast, accurate quote tailored to you.',
+    text: 'Get an initial estimate based on your glass and the work involved.',
   },
 ]
 
@@ -255,8 +255,8 @@ const processSteps = [
   },
   {
     iconName: 'shieldCheck',
-    title: 'Professional clean installation',
-    text: 'Your glass gets a cleaner, protected, more premium final finish.',
+    title: 'Careful installation',
+    text: 'We prep the glass, trim the film to fit, and check the edges before we leave.',
   },
 ]
 
@@ -323,7 +323,7 @@ document.querySelector('#app').innerHTML = `
         <img
           class="brand-logo"
           src="/solcrest-logo-header-dark.png"
-          alt="Solcrest Film Co premium window film Los Angeles logo"
+          alt="Solcrest Film Co logo"
           width="573"
           height="202"
         />
@@ -349,7 +349,7 @@ document.querySelector('#app').innerHTML = `
           <a href="#contact">Contact</a>
         </nav>
         <div class="nav-actions">
-          <a class="nav-cta nav-cta-secondary" href="${business.phoneHref}">${icon('smartphone')}Call / Text Now</a>
+          <a class="nav-cta nav-cta-secondary" href="${business.phoneHref}">${icon('smartphone')}Call Us</a>
           <a class="nav-cta" href="#contact">Get Estimate</a>
         </div>
       </div>
@@ -361,10 +361,10 @@ document.querySelector('#app').innerHTML = `
         <div class="hero-photo-inner">
           <div class="hero-photo-content">
             <span class="hero-badge">${icon('shieldCheck')}Licensed &amp; Insured</span>
-            <p class="eyebrow">Premium Window Film Installation in Los Angeles</p>
+            <p class="eyebrow">Solar Control, Privacy &amp; Glass Protection</p>
             <h1>Window Film Installation in Los Angeles for Homes &amp; Businesses</h1>
             <p class="hero-photo-text">
-              We install premium window films that reduce heat and glare, add privacy and security, protect your interiors, and elevate the look of your glass.
+              Reduce heat and glare, add privacy, or help protect your glass. We help you choose the right film and install it with care.
             </p>
             <div class="hero-chip-row">
               <a class="hero-chip" href="/residential-window-film-los-angeles.html">Solar Control</a>
@@ -374,8 +374,8 @@ document.querySelector('#app').innerHTML = `
               <a class="hero-chip" href="/smart-film-installation-los-angeles.html">Smart Film</a>
             </div>
             <div class="hero-actions">
-              <a class="button button-primary" href="#contact">${icon('badgeCheck')}Get Free, No-Pressure Estimate</a>
-              <a class="button button-secondary" href="${business.textHref}">${icon('smartphone')}Text Us Photos for Pricing</a>
+              <a class="button button-primary" href="#contact">${icon('badgeCheck')}Get a Free Estimate</a>
+              <a class="button button-secondary" href="${business.textHref}">${icon('smartphone')}Text Us Window Photos</a>
             </div>
             <p class="hero-phone-line">
               <a href="${business.phoneHref}">${icon('smartphone')}${business.phoneDisplay}</a>
@@ -415,7 +415,7 @@ document.querySelector('#app').innerHTML = `
         <div class="projects-panel">
           <div class="section-heading">
             <p class="eyebrow">Recent Projects / Before & After</p>
-            <h2>Real Los Angeles window film installations — from our Instagram.</h2>
+            <h2>See our window film installations across Los Angeles</h2>
             <p>
               Browse our latest solar control, privacy, anti-graffiti, safety film and decorative projects across Los Angeles.
             </p>
@@ -465,17 +465,16 @@ document.querySelector('#app').innerHTML = `
         <div class="services-glass-panel">
           <div class="section-heading">
             <p class="eyebrow">Services</p>
-            <h2>Premium architectural window film services for homes, offices and storefront glass.</h2>
+            <h2>Window film for homes, offices, and storefronts</h2>
             <p>
-              We do not sell "tinting" as a generic commodity. We solve heat, glare, privacy, security, break-in protection,
-              anti-graffiti, and smart privacy needs with a cleaner architectural finish.
+              Cut glare in a sunny room, add privacy to an office, or help protect storefront glass. Compare the options below to find a film that fits your project.
             </p>
           </div>
           <div class="card-grid services-grid">
             ${renderServiceCards()}
           </div>
           <div class="cta-row center-cta-row">
-            <a class="button button-secondary" href="#services">View All Services</a>
+            <a class="button button-secondary" href="#contact">Help Me Choose a Film</a>
           </div>
         </div>
       </section>
@@ -485,9 +484,9 @@ document.querySelector('#app').innerHTML = `
         <div class="fast-estimate-panel">
           <div class="split-section estimate-grid">
             <div>
-              <p class="eyebrow">Fast Estimate Workflow</p>
-              <h2>Simple. Fast. Accurate.</h2>
-              <p>Send a few details and we'll get you a custom estimate — fast.</p>
+              <p class="eyebrow">Getting an Estimate</p>
+              <h2>What to send for a free estimate</h2>
+              <p>Tell us what you'd like the film to do. Photos and rough measurements help, but you can start without them.</p>
               <ul class="checklist">
                 ${renderEstimateChecklist()}
               </ul>
@@ -499,7 +498,7 @@ document.querySelector('#app').innerHTML = `
           <div class="estimate-tip">
             ${icon('clock')}
             <div>
-              <strong>Faster details = faster estimate.</strong>
+              <strong>Not sure which film you need?</strong>
               <span>Tell us your priority: heat reduction, privacy, safety, anti-graffiti, or smart film.</span>
             </div>
           </div>
@@ -511,24 +510,23 @@ document.querySelector('#app').innerHTML = `
         <div class="why-solcrest-panel split-section">
           <div>
             <p class="eyebrow">Why Solcrest</p>
-            <h2>A premium finish depends on clean installation, precise measurements, and the right materials.</h2>
+            <h2>The right film for your glass, installed with care</h2>
             <p>
-              Solcrest is positioned as a premium architectural window film company, not a basic tint shop. That means cleaner work,
-              stronger presentation, better material fit, and a process that respects the property.
+              We work with quality American window films and recommend options based on your glass and what you want to achieve. We measure each pane, prepare the glass, and fit the film with clean, even edges.
             </p>
           </div>
           <div class="luxury-list">
             <article class="luxury-item">
               <img class="luxury-icon" src="/icon-ruler.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
-              <div>Precise measurements and cleaner final fit</div>
+              <div>Precise measurements for each pane</div>
             </article>
             <article class="luxury-item">
               <img class="luxury-icon" src="/icon-materials.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
-              <div>Premium materials matched to the use case</div>
+              <div>Film selected for your glass and goals</div>
             </article>
             <article class="luxury-item">
               <img class="luxury-icon" src="/icon-finish.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
-              <div>Professional finish for high-visibility spaces</div>
+              <div>Careful glass prep and clean edges</div>
             </article>
             <article class="luxury-item">
               <img class="luxury-icon" src="/icon-solutions.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
@@ -580,7 +578,7 @@ document.querySelector('#app').innerHTML = `
               <article class="service-card"><h3>Storefront protection</h3><p>Stronger presentation and anti-graffiti solutions.</p></article>
               <article class="service-card"><h3>Office privacy</h3><p>Conference rooms, interior glass, and work zones.</p></article>
               <article class="service-card"><h3>Safety film</h3><p>Help hold glass together after impact or breakage.</p></article>
-              <article class="service-card"><h3>Brand finish</h3><p>Architectural look that feels clean and premium.</p></article>
+              <article class="service-card"><h3>Consistent appearance</h3><p>A clean, consistent finish across the storefront.</p></article>
             </div>
           </div>
         </div>
@@ -608,7 +606,7 @@ document.querySelector('#app').innerHTML = `
           <div class="section-heading areas-heading">
             <div>
               <p class="eyebrow">Service Areas</p>
-              <h2>Serving Los Angeles and surrounding premium residential and commercial markets.</h2>
+              <h2>Serving homes and businesses across Los Angeles and nearby areas</h2>
             </div>
             <img class="areas-heading-icon" src="/areas-diamond-icon.png" alt="" width="400" height="272" />
           </div>
@@ -657,9 +655,9 @@ document.querySelector('#app').innerHTML = `
           <div>
             <div class="section-heading narrow-center left-align-heading">
               <p class="eyebrow">Request an Estimate</p>
-              <h2>Get a Fast Estimate Today</h2>
+              <h2>Get a Free Estimate</h2>
               <p>
-                Send your ZIP, service type, measurements and photos if you have them. Leave either a phone number or an email so we can get back to you.
+                Tell us what you want to improve and share your ZIP code. Photos and rough measurements help if you have them, but you can start without either. Leave a phone number or email so we can get back to you.
               </p>
             </div>
             <div class="cta-row cta-row-wrap">
@@ -742,11 +740,11 @@ document.querySelector('#app').innerHTML = `
           <img
             class="footer-logo"
             src="/solcrest-logo-header-dark.png"
-            alt="Solcrest Film Co premium window film Los Angeles logo"
+            alt="Solcrest Film Co logo"
             width="573"
             height="202"
           />
-          <p class="footer-tagline">Premium Architectural Window Film Installation in Los Angeles</p>
+          <p class="footer-tagline">Architectural Window Film Installation in Los Angeles</p>
         </div>
         <div class="footer-col footer-col-contact">
           <h3 class="footer-col-title">Contact</h3>

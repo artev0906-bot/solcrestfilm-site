@@ -35,7 +35,7 @@ const serviceOptions = [
 const servicePages = [
   {
     file: 'residential-window-film-los-angeles.html',
-    eyebrow: 'Premium Residential Window Film',
+    eyebrow: 'Window Film for Homes',
     breadcrumb: 'Residential Window Film',
     title: 'Residential Window Film in Los Angeles',
     serviceType: 'Residential window film installation',
@@ -1065,7 +1065,7 @@ const serviceSelectOptions = (page.serviceOptions ?? serviceOptions)
 const projectImageByPage = {
   'residential-window-film-los-angeles.html': {
     alt: 'Residential window film Los Angeles solar control film installation on home glass',
-    text: 'Premium residential glass film for heat reduction, privacy and UV protection across Los Angeles.',
+    text: 'Residential window film for heat, glare, and privacy across Los Angeles.',
   },
   'commercial-window-film-los-angeles.html': {
     alt: 'Commercial window film Los Angeles office and storefront solar control film installation',
@@ -1089,7 +1089,7 @@ const projectImageByPage = {
   },
   'storefront-window-protection-los-angeles.html': {
     alt: 'Storefront window protection Los Angeles anti graffiti and safety film on retail glass',
-    text: 'Storefront-focused film solutions that combine protection, comfort and premium curb presentation.',
+    text: 'Storefront window film for glass protection, glare control, and a consistent look from the street.',
   },
 }
 
@@ -1386,7 +1386,7 @@ const proofSection = page.filmTypes
       <section class="section service-proof-section">
         <div class="section-heading">
           <p class="eyebrow">Project fit</p>
-          <h2>How this service supports premium Los Angeles properties.</h2>
+          <h2>What this film can do for your property</h2>
           <p>${pageImage.text}</p>
         </div>
       </section>
@@ -1485,7 +1485,7 @@ document.querySelector('#app').innerHTML = `
         <img
           class="brand-logo"
           src="/solcrest-logo-light.png"
-          alt="Solcrest Film Co premium window film Los Angeles logo"
+          alt="Solcrest Film Co logo"
         />
       </a>
 
@@ -1611,11 +1611,11 @@ document.querySelector('#app').innerHTML = `
           <img
             class="footer-logo"
             src="/solcrest-logo-header-dark.png"
-            alt="Solcrest Film Co premium window film Los Angeles logo"
+            alt="Solcrest Film Co logo"
             width="573"
             height="202"
           />
-          <p class="footer-tagline">Premium Architectural Window Film Installation in Los Angeles</p>
+          <p class="footer-tagline">Architectural Window Film Installation in Los Angeles</p>
         </div>
         <div class="footer-col footer-col-contact">
           <h3 class="footer-col-title">Contact</h3>

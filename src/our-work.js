@@ -249,11 +249,11 @@ const footerHTML = `
         <img
           class="footer-logo"
           src="/solcrest-logo-header-dark.png"
-          alt="Solcrest Film Co premium window film Los Angeles logo"
+          alt="Solcrest Film Co logo"
           width="573"
           height="202"
         />
-        <p class="footer-tagline">Premium Architectural Window Film Installation in Los Angeles</p>
+        <p class="footer-tagline">Architectural Window Film Installation in Los Angeles</p>
       </div>
       <div class="footer-col footer-col-contact">
         <h3 class="footer-col-title">Contact</h3>
