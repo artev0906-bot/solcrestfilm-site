@@ -620,12 +620,13 @@ document.querySelector('#app').innerHTML = `
           </div>
           <div class="areas-map-embed">
             <iframe
-              src="https://maps.google.com/maps?q=928%20S%20Broadway%2C%20Los%20Angeles%2C%20CA%2090015&z=14&output=embed&hl=en"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3306.08349341087!2d-118.2559441!3d34.0417293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x671340287a888b9d%3A0xfb63bea77708e1c2!2sSolcrest%20Film%20Co!5e0!3m2!1sen!2sus!4v1796073125491!5m2!1sen!2sus"
               loading="lazy"
               referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen
-              title="Solcrest Film Co service area map"
+              title="Solcrest Film Co on Google Maps"
             ></iframe>
+            <a class="button button-secondary areas-map-link" href="https://www.google.com/maps?cid=18114531752680153538&amp;hl=en" target="_blank" rel="noopener noreferrer">View on Google Maps</a>
           </div>
         </div>
       </section>
