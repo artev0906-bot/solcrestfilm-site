@@ -72,33 +72,26 @@ const featuredProjects = [
     title: 'Retail Storefront Restoration',
     area: 'Hollywood',
     tag: 'Glass Polishing + Anti-Graffiti Film',
+    filmTypes: ['antigraffiti'],
     body: 'The existing storefront glass was polished to remove surface damage, then protected with a new replaceable layer of anti-graffiti film.',
     href: '/hollywood-storefront-glass-restoration.html',
     linkLabel: 'Read the project case study →',
     caseStudy: true,
   },
   {
-    img: '/storefront-project-2.jpg',
-    srcset: '/storefront-project-2-560.jpg 560w, /storefront-project-2.jpg 1000w',
-    w: 1000,
-    h: 752,
-    alt: 'Dark solar control film installed across the storefront glass of a Los Angeles commercial unit',
     title: 'Commercial Storefront Tint',
     area: 'Los Angeles',
     tag: 'Black Solar-Control Film',
+    filmTypes: ['solar'],
     body: 'Dark solar-control film across the full storefront glazing, cutting heat and glare and giving the frontage a uniform look from the street.',
     href: '/storefront-window-protection-los-angeles.html',
     linkLabel: 'Storefront Window Protection →',
   },
   {
-    img: '/commercial-project-1.jpg',
-    srcset: '/commercial-project-1-560.jpg 560w, /commercial-project-1.jpg 1000w',
-    w: 1000,
-    h: 750,
-    alt: 'Solar control film installed across the windows of a two-story office building in the Los Angeles area',
     title: 'Office Building Solar Control',
     area: 'Los Angeles Area',
     tag: 'Solar Control Film',
+    filmTypes: ['solar'],
     body: 'The old film was removed, the glass was cleaned and prepared, and new solar-control film was installed across 930 sq. ft. of office windows. The project was completed in three days.',
     href: '/commercial-window-film-los-angeles.html',
     linkLabel: 'Commercial Window Film →',
@@ -112,6 +105,7 @@ const featuredProjects = [
     title: 'Modern Hillside Home',
     area: 'Los Angeles',
     tag: 'Heat Control + Safety Film',
+    filmTypes: ['solar', 'safety'],
     body: 'Solar-control film installed across the home, with safety film added to the accessible doors and windows.',
     href: '/residential-window-film-los-angeles.html',
     linkLabel: 'Residential Window Film →',
@@ -124,6 +118,7 @@ const featuredProjects = [
     title: 'Studio Glass Wall',
     area: 'Los Angeles',
     tag: 'Blackout Film',
+    filmTypes: ['decorative'],
     body: 'Opaque black film across a full-height glass wall, blocking light and separating the room without building a partition.',
     href: '/decorative-privacy-window-film-los-angeles.html',
     linkLabel: 'Decorative & Privacy Film →',
@@ -136,24 +131,100 @@ const featuredProjects = [
     title: 'Residential Entry Door & Sidelights',
     area: 'Los Angeles',
     tag: 'Clear Safety Film',
+    filmTypes: ['safety'],
     body: 'Clear safety film on the door glass and both sidelights — the most accessible glass on the house — with no change to how the entry looks.',
     href: '/safety-security-window-film-los-angeles.html',
     linkLabel: 'Safety & Security Film →',
   },
 ]
 
+const projectAreas = [
+  { id: 'hollywood', label: 'Hollywood', x: 31, y: 32, projects: true },
+  { id: 'la', label: 'Los Angeles', x: 45, y: 49, projects: true },
+  { id: 'oc', label: 'Orange County', x: 76, y: 73, projects: false },
+]
+
+const projectMap = `
+  <aside class="ow-project-map-panel" aria-label="Project and service areas">
+    <div class="ow-project-map-header">
+      <span class="ow-project-map-kicker">Southern California</span>
+      <h3>Projects by Area</h3>
+      <p>Select an area to see featured work. Markers show general areas, not job addresses.</p>
+    </div>
+    <div class="ow-project-map">
+      <svg viewBox="0 0 620 415" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+          <pattern id="ow-map-grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0v38" fill="none" stroke="#fff" opacity=".38"/></pattern>
+          <linearGradient id="ow-map-land" x2=".16" y2="1"><stop stop-color="#e6e7dc"/><stop offset="1" stop-color="#f1ede1"/></linearGradient>
+        </defs>
+        <rect width="620" height="415" fill="#c9dddf"/>
+        <path d="M0 0H620V415H530L510 390 487 373 466 346 446 325 422 308 402 291 369 273 345 262 320 254 312 267 292 270 277 252 260 246 246 258 227 257 215 238 215 216 199 200 185 176 171 158 150 155 131 159 110 162 85 153 61 140 35 139 0 122Z" fill="url(#ow-map-land)" stroke="#aac2bd" stroke-width="1.4"/>
+        <rect width="620" height="415" fill="url(#ow-map-grid)"/>
+        <path d="M45 44 112 18 180 21 210 45 249 40 292 14 340 23 390 53 416 72 468 68 529 45 603 62 620 93 565 113 523 91 479 106 455 130 404 116 352 87 291 63 242 81 198 62 156 71 103 57Z" fill="#cfd8bc" opacity=".68"/>
+        <path d="M388 145 520 120 585 155 557 215 602 247 612 322 565 365 555 306 510 262 511 201 467 171Z" fill="#d6ddc6" opacity=".63"/>
+        <g fill="none" stroke="#faf9f2" stroke-width="3" opacity=".90">
+          <path d="M0 89 85 106 147 120 183 133 213 157 259 174 302 181 358 185 409 191 470 199 620 193"/>
+          <path d="M104 0 130 39 170 77 199 106 228 132 267 154 284 188 316 211 347 226 406 250 459 280 510 314 571 353 620 378"/>
+          <path d="M182 147 203 183 237 197 265 205 301 206 333 217 388 228 443 238 492 252 620 254"/>
+          <path d="M252 90 256 129 248 177 259 209 270 246"/>
+          <path d="M330 119 311 151 308 176 315 210 321 238 345 259"/>
+          <path d="M402 109 371 140 360 181 368 222 381 254 406 287"/>
+          <path d="M481 194 456 228 457 264 474 296 483 356"/>
+        </g>
+        <g fill="#566e6d" font-family="system-ui,sans-serif" font-size="12">
+          <text x="79" y="95">San Fernando Valley</text>
+          <text x="361" y="156">Pasadena</text>
+          <text x="316" y="246">Long Beach</text>
+          <text x="481" y="264">Anaheim</text>
+          <text x="495" y="343">Irvine</text>
+          <text x="105" y="284" font-style="italic">Pacific Ocean</text>
+        </g>
+      </svg>
+      ${projectAreas.map(a => `
+        <button type="button" class="ow-map-marker ${a.projects ? 'ow-map-marker-work' : 'ow-map-marker-service'}" style="--map-x:${a.x}%;--map-y:${a.y}%" data-area="${a.id}" aria-pressed="false" aria-label="${a.label}${a.projects ? ' projects' : ' service area'}">
+          <span class="ow-map-dot" aria-hidden="true"></span><span>${a.label}</span>
+        </button>`).join('')}
+    </div>
+    <div class="ow-project-map-legend">
+      <span><i></i> Featured work</span><span><i></i> Service area</span><small>Schematic map</small>
+    </div>
+  </aside>
+`
+
 const featuredHTML = `
   <section class="section ow-featured" id="featured">
     <div class="section-heading">
       <p class="eyebrow">Selected work</p>
       <h2>Featured Projects</h2>
+      <p>Browse window film installations in Los Angeles. We also serve Orange County.</p>
     </div>
-    <div class="card-grid two-up project-mini-grid">
+    <div class="ow-project-layout" id="ow-projects">
+      <div class="ow-project-results">
+        <div class="ow-project-controls">
+          <label>Area<select id="ow-project-area">
+            <option value="all">All areas</option>
+            ${projectAreas.map(a => `<option value="${a.id}">${a.label}</option>`).join('')}
+          </select></label>
+          <label>Film type<select id="ow-project-film">
+            <option value="all">All film types</option>
+            <option value="solar">Solar Control</option>
+            <option value="safety">Safety &amp; Security</option>
+            <option value="antigraffiti">Anti-Graffiti</option>
+            <option value="decorative">Decorative &amp; Privacy</option>
+          </select></label>
+        </div>
+        <p class="ow-project-count" id="ow-project-count" role="status" aria-live="polite"></p>
+        <div class="ow-project-empty" id="ow-project-empty" hidden>
+          <p id="ow-project-empty-text"></p>
+          <div><button type="button" class="button button-secondary" id="ow-project-reset">Show all projects</button>
+          <a class="button button-primary" href="/#contact">Get a free estimate</a></div>
+        </div>
+        <div class="card-grid two-up project-mini-grid ow-mapped-cards">
       ${featuredProjects
         .map(
           (project) => `
-            <article class="service-card project-mini">
-              <img
+            <article class="service-card project-mini" data-project-region="${project.area === 'Hollywood' ? 'hollywood' : 'la'}" data-project-film="${project.filmTypes.join(' ')}">
+              ${project.img ? `<img
                 src="${project.img}"
                 ${project.srcset ? `srcset="${project.srcset}" sizes="(max-width: 640px) 92vw, (max-width: 900px) 85vw, 44vw"` : ''}
                 alt="${project.alt}"
@@ -161,7 +232,7 @@ const featuredHTML = `
                 decoding="async"
                 width="${project.w}"
                 height="${project.h}"
-              />
+              />` : '<div class="ow-project-image-placeholder" aria-hidden="true"></div>'}
               <div class="project-mini-body">
                 <h3 class="project-mini-title">${project.caseStudy ? `<a href="${project.href}">${project.title}</a>` : project.title}</h3>
                 <p class="project-mini-meta">${project.area} · ${project.tag}</p>
@@ -172,6 +243,10 @@ const featuredHTML = `
           `,
         )
         .join('')}
+
+        </div>
+      </div>
+      ${projectMap}
     </div>
   </section>
 `
@@ -348,6 +423,56 @@ document.querySelector('#app').innerHTML =
   footerHTML +
   stickyCtaHTML +
   lightboxHTML
+
+
+const projectExplorer = document.getElementById('ow-projects')
+if (projectExplorer) {
+  const area = projectExplorer.querySelector('#ow-project-area')
+  const film = projectExplorer.querySelector('#ow-project-film')
+  const cards = [...projectExplorer.querySelectorAll('[data-project-region]')]
+  const markers = [...projectExplorer.querySelectorAll('.ow-map-marker')]
+  const empty = projectExplorer.querySelector('#ow-project-empty')
+  const count = projectExplorer.querySelector('#ow-project-count')
+  const emptyText = projectExplorer.querySelector('#ow-project-empty-text')
+
+  const renderProjects = () => {
+    let visible = 0
+    for (const card of cards) {
+      const matchesArea = area.value === 'all' || card.dataset.projectRegion === area.value ||
+        (area.value === 'la' && card.dataset.projectRegion === 'hollywood')
+      const matchesFilm = film.value === 'all' || card.dataset.projectFilm.split(' ').includes(film.value)
+      card.hidden = !(matchesArea && matchesFilm)
+      if (!card.hidden) visible++
+    }
+    for (const marker of markers) {
+      marker.setAttribute('aria-pressed', String(marker.dataset.area === area.value))
+    }
+    count.textContent = `${visible} featured ${visible === 1 ? 'project' : 'projects'}`
+    empty.hidden = visible !== 0
+    emptyText.textContent = area.value === 'oc'
+      ? 'We serve Orange County. No featured case studies are listed here yet.'
+      : 'No featured projects match these filters.'
+  }
+
+  for (const marker of markers) {
+    marker.addEventListener('click', () => {
+      area.value = area.value === marker.dataset.area ? 'all' : marker.dataset.area
+      renderProjects()
+      if (window.matchMedia('(max-width: 760px)').matches) {
+        count.scrollIntoView({ block: 'nearest', behavior: 'instant' })
+      }
+    })
+  }
+  area.addEventListener('change', renderProjects)
+  film.addEventListener('change', renderProjects)
+  projectExplorer.querySelector('#ow-project-reset').addEventListener('click', () => {
+    area.value = 'all'
+    film.value = 'all'
+    renderProjects()
+    area.focus()
+  })
+  renderProjects()
+}
 
 // ── Header behaviour ──────────────────────
 const topbar    = document.querySelector('.topbar')
@@ -661,7 +786,7 @@ const collectionSchema = {
   url: 'https://solcrestfilm.com/our-work.html',
   isPartOf: { '@id': 'https://solcrestfilm.com/#business' },
   about: { '@id': 'https://solcrestfilm.com/#business' },
-  hasPart: featuredProjects.map((project) => ({
+  hasPart: featuredProjects.filter((project) => project.img).map((project) => ({
     '@type': 'ImageObject',
     contentUrl: `https://solcrestfilm.com${project.img}`,
     name: project.title,

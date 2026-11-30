@@ -506,3 +506,42 @@
   justify-content: center;
   flex-wrap: wrap;
 }
+
+
+/* The portfolio map is intentionally approximate: it contains no address data. */
+.ow-project-layout { display: grid; grid-template-columns: minmax(0,1.13fr) minmax(0,1fr); gap: clamp(1rem,3vw,2.2rem); align-items: start; }
+.ow-project-results { min-width: 0; }
+.ow-project-controls { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: .75rem; }
+.ow-project-controls label { display: flex; flex-direction: column; align-items: stretch; gap: .45rem; font-size: .82rem; font-weight: 650; }
+.ow-project-controls select { width: 100%; min-height: 44px; border: 1px solid #b29d76; border-radius: .62rem; padding: 0 .65rem; color: #29251f; background: #faf7ef; font: inherit; cursor: pointer; }
+.ow-project-count { margin: .85rem 0 .55rem; font-size: .86rem; }
+.ow-project-layout [hidden] { display: none !important; }
+.ow-project-empty { border: 1px solid rgba(162,139,93,.5); border-radius: .85rem; padding: 1.05rem; }
+.ow-project-empty p { margin: 0 0 1rem; }
+.ow-project-empty > div { display: flex; flex-wrap: wrap; gap: .6rem; }
+.ow-project-map-panel { background: #faf7ee; border: 1px solid #dbd3bc; border-radius: 1rem; overflow: hidden; color: #29251f; }
+.ow-project-map-header { padding: 1.15rem 1.15rem .95rem; }
+.ow-project-map-kicker { text-transform: uppercase; letter-spacing: .14em; color: #785b2e; font-size: .67rem; font-weight: 750; }
+.ow-project-map-header h3 { font-size: clamp(1.2rem,2.6vw,1.65rem); margin: .24rem 0; color: #29251f; }
+.ow-project-map-header p { color: #595249; font-size: .8rem; line-height: 1.45; margin: 0; }
+.ow-project-map { position: relative; isolation: isolate; aspect-ratio: 620 / 415; min-height: 230px; border-block: 1px solid #b9c9c5; overflow: hidden; background: #c9dddf; }
+.ow-project-map svg { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+.ow-map-marker { position: absolute; left: var(--map-x); top: var(--map-y); transform: translate(-50%,-50%); z-index: 1; display: inline-flex; align-items: center; gap: .28rem; min-height: 35px; padding: .32rem .43rem; border: 1px solid #b3935d; border-radius: 3rem; color: #29251f; background: #fffdf7; font: 700 clamp(.6rem,1.25vw,.76rem)/1.05 system-ui,sans-serif; white-space: nowrap; cursor: pointer; box-shadow: 0 3px 10px #26332630; }
+.ow-map-marker:hover,.ow-map-marker[aria-pressed="true"] { background: #392e20; color: #fff8e8; z-index: 2; }
+.ow-map-marker:focus-visible,.ow-project-controls select:focus-visible { outline: 2px solid #173f51; outline-offset: 2px; }
+.ow-map-dot,.ow-project-map-legend i { display: inline-block; flex: none; width: 10px; height: 10px; border: 2px solid #805f27; background: #b08335; border-radius: 50%; }
+.ow-map-marker-service .ow-map-dot,.ow-project-map-legend span:nth-child(2) i { background: #fffdf7; border-style: dashed; }
+.ow-project-map-legend { color: #514a3e; display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1rem; padding: .65rem 1rem; font: 600 .71rem/1.35 system-ui,sans-serif; }
+.ow-project-map-legend span { display: inline-flex; align-items: center; gap: .3rem; }
+.ow-project-map-legend small { margin-left: auto; font-size: inherit; font-weight: 450; }
+.ow-mapped-cards { gap: .85rem; margin-top: 0; }
+.ow-mapped-cards .project-mini-body { padding: .9rem; }
+.ow-mapped-cards .project-mini-title { font-size: 1.05rem; }
+@media (max-width: 1020px) and (min-width: 761px) { .ow-mapped-cards { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .ow-project-layout { grid-template-columns: 1fr; }
+  .ow-project-map-panel { grid-row: 1; }
+  .ow-map-marker { font-size: .7rem; }
+}
+
+.ow-project-image-placeholder { aspect-ratio: 4 / 3; background: linear-gradient(145deg, #393329, #655840); border-bottom: 1px solid #d7ccb6; }
