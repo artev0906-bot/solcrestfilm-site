@@ -528,6 +528,7 @@ const servicePages = [
         h: 752,
         alt: 'Glass polishing and anti-graffiti film installation on a retail storefront in Hollywood, Los Angeles',
         title: 'Retail Storefront Restoration',
+        caseHref: '/hollywood-storefront-glass-restoration.html',
         area: 'Hollywood',
         tag: 'Glass Polishing + Anti-Graffiti Film',
         body: 'The existing storefront glass was polished to remove surface damage, then protected with a new replaceable layer of anti-graffiti film.',
@@ -998,6 +999,7 @@ const servicePages = [
         sizes: '(max-width: 640px) 71vw, (max-width: 900px) 85vw, 44vw',
         alt: 'Glass polishing and anti-graffiti film installation on a retail storefront in Hollywood, Los Angeles',
         title: 'Retail Storefront Protection',
+        caseHref: '/hollywood-storefront-glass-restoration.html',
         area: 'Hollywood',
         tag: 'Glass Polishing + Anti-Graffiti Film',
         body: 'The existing storefront glass was polished to remove surface damage, then protected with a new replaceable layer of anti-graffiti film.',
@@ -1314,7 +1316,7 @@ const projectsSection = page.projects
                   <div class="project-mini-body">
                     <h3 class="project-mini-title">${project.title}</h3>
                     <p class="project-mini-meta">${project.area} · ${project.tag}</p>
-                    <p>${project.body}</p>
+                    <p>${project.body}${project.caseHref ? ` <a href="${project.caseHref}">Read the Hollywood storefront case study</a>.` : ''}</p>
                   </div>
                 </article>
               `,
