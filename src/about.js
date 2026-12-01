@@ -10,7 +10,7 @@ const business = {
   phoneHref: 'tel:+12132143212',
   textHref: 'sms:+12132143212',
   email: 'info@solcrestfilm.com',
-  estimateFormAction: 'https://formspree.io/f/xdargbee',
+  estimateFormAction: '/api/contact',
 }
 
 const serviceMenuItems = [
@@ -629,7 +629,7 @@ contactForm?.addEventListener('submit', async (event) => {
   submitButton?.setAttribute('disabled', 'disabled')
 
   try {
-    const response = await fetch('/api/contact', {
+    const response = await fetch(business.estimateFormAction, {
       method: 'POST',
       body: formData,
     })
