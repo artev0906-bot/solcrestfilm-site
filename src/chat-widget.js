@@ -1,3 +1,4 @@
+import { leadAttribution } from './website-attribution.js'
 import { icon } from './icons.js'
 import { trackEvent, trackLead } from './analytics.js'
 
@@ -307,6 +308,7 @@ export function mountChatWidget() {
 
     const data = Object.fromEntries(new FormData(leadForm).entries())
     data.source = 'chat-widget'
+    Object.assign(data, leadAttribution('chat_widget'))
 
     // The chat collects a phone number but asks for no SMS consent, so it can
     // never be "Yes". Sending it explicitly rather than omitting it: a CRM rule
