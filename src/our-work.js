@@ -65,6 +65,20 @@ const heroHTML = `
 // below loads, and they are the only work here a crawler can actually read.
 const featuredProjects = [
   {
+    img: '/film-replacement-after.webp',
+    w: 960,
+    h: 1280,
+    alt: 'Original corner storefront glass with fresh clear anti-graffiti film',
+    title: 'Corner Storefront Film Replacement',
+    area: 'Los Angeles',
+    tag: 'Anti-Graffiti Film Replacement',
+    filmTypes: ['antigraffiti'],
+    body: 'A scratched protective layer was replaced while the original glass stayed in place. No glass polishing or replacement was needed.',
+    href: '/storefront-anti-graffiti-film-replacement.html',
+    linkLabel: 'See the before and after →',
+    caseStudy: true,
+  },
+  {
     img: '/storefront-project-1.jpg',
     srcset: '/storefront-project-1-560.jpg 560w, /storefront-project-1.jpg 1000w',
     w: 1000,
