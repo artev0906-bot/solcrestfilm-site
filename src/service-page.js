@@ -533,6 +533,10 @@ const servicePages = [
         body: 'The existing storefront glass was polished to remove surface damage, then protected with a new replaceable layer of anti-graffiti film.',
       },
     ],
+    projectsLink: {
+      href: '/storefront-anti-graffiti-film-replacement.html',
+      label: 'See how we replaced scratched film without replacing the glass',
+    },
     processTitle: 'Installation and replacement process',
     processSteps: [
       ['Assess the glass and existing film', 'We look at what the damage actually is — surface marks on a film layer, or damage that has reached the glass itself.'],
@@ -1322,6 +1326,7 @@ const projectsSection = page.projects
             .join('')}
         </div>
         ${page.projectsNote ? `<p class="projects-note">${page.projectsNote}</p>` : ''}
+        ${page.projectsLink ? `<p class="projects-note"><a class="text-link" href="${page.projectsLink.href}">${page.projectsLink.label}</a></p>` : ''}
       </section>
     `
   : ''
