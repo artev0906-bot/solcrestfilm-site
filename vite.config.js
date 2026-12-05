@@ -10,6 +10,7 @@ export default defineConfig({
       input: {
         main: 'index.html',
         about: 'about.html',
+        panoramicFilm: 'panoramic-window-film-home.html',
         residential: 'residential-window-film-los-angeles.html',
         commercial: 'commercial-window-film-los-angeles.html',
         safety: 'safety-security-window-film-los-angeles.html',
