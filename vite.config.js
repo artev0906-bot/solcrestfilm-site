@@ -18,6 +18,7 @@ export default defineConfig({
         smartfilm: 'smart-film-installation-los-angeles.html',
         storefront: 'storefront-window-protection-los-angeles.html',
         ourwork: 'our-work.html',
+        upstairsRoom: 'clear-window-film-upstairs-room.html',
         filmReplacement: 'storefront-anti-graffiti-film-replacement.html',
         hollywoodStorefront: 'hollywood-storefront-glass-restoration.html',
         privacy: 'privacy-policy.html',

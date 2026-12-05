@@ -65,6 +65,20 @@ const heroHTML = `
 // below loads, and they are the only work here a crawler can actually read.
 const featuredProjects = [
   {
+    img: '/case-upstairs/room-main.jpg',
+    w: 720,
+    h: 960,
+    alt: 'Upstairs corner windows seen from the terrace',
+    title: 'Clear Solar-Control Film for an Upstairs Room',
+    area: 'Los Angeles area',
+    tag: 'Clear Solar-Control Film',
+    filmTypes: ['solar'],
+    body: 'The homeowners wanted less solar heat and UV exposure without darkening the windows. See the installation and compare clear film options.',
+    href: '/clear-window-film-upstairs-room.html',
+    linkLabel: 'Read the project case study →',
+    caseStudy: true,
+  },
+  {
     img: '/film-replacement-after.webp',
     w: 960,
     h: 1280,
