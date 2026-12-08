@@ -8,6 +8,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        fadingGuide: 'window-film-interior-fading.html',
         main: 'index.html',
         about: 'about.html',
         panoramicFilm: 'panoramic-window-film-home.html',
