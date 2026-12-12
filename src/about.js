@@ -184,13 +184,13 @@ document.querySelector('#app').innerHTML = `
 
       <section class="section service-hero service-hero-split">
         <div class="service-hero-copy">
-          <p class="eyebrow">Los Angeles Window Film Company</p>
-          <h1>About Solcrest Film Co</h1>
+          <p class="eyebrow">Solcrest Film Co · Los Angeles &amp; Orange County</p>
+          <h1>What do you want to change about your windows?</h1>
           <p class="hero-text service-hero-text">
-            Solcrest Film Co LLC installs architectural window film across Los Angeles and surrounding areas — solar control, privacy, safety, anti-graffiti and switchable film for homes and commercial property.
+            I’m Artem, the founder and installer at Solcrest Film Co. Maybe the room gets too hot by three, or people on the sidewalk can see right through your storefront. Tell me what bothers you about the glass and what you want to keep.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Get a Fast Estimate</a>
+            <a class="button button-primary" href="#contact">Get an Estimate</a>
             <a class="button button-secondary" href="${business.phoneHref}">Call / Text Now</a>
           </div>
         </div>
@@ -209,17 +209,17 @@ document.querySelector('#app').innerHTML = `
 
       <section class="section info-block-section" id="artem">
         <div class="section-heading">
-          <p class="eyebrow">The installer</p>
-          <h2>Meet Artem, founder and installer at Solcrest Film Co</h2>
+          <p class="eyebrow">How I choose a film</p>
+          <h2>The corner windows were the best part of the room</h2>
         </div>
         <p class="info-block-intro">
-          I’m Artem, the founder and installer at Solcrest Film Co. I’ve spent more than 10 years installing window film on homes and businesses. I work across Los Angeles and Orange County and handle each project from the estimate through installation.
+          In one upstairs bedroom, the homeowners wanted less heat from the sun and less exposure on the wood floor and furniture. They also wanted the room to stay bright. I installed a clear solar-control film so they could keep the daylight and the view.
         </p>
         <p class="info-block-intro">
-          We match the film to the glass and the job. That can mean reducing afternoon glare at home, adding privacy to an office, or protecting a storefront. We work with quality American window films and select the right option for each project.
+          For a room like this, I compare two numbers: how much solar heat the film rejects and how much daylight it lets through. A film can be nearly clear and still help with heat. If glare is the bigger issue, I might show you a darker sample so you can see what you’d be giving up.
         </p>
         <p class="info-block-intro">
-          For an example of how I choose a film, see <a href="/clear-window-film-upstairs-room.html">this upstairs room where the goal was less heat without losing the daylight</a>.
+          I’ve spent more than 10 years fitting film to real windows, from a single pane to an entire storefront. <a href="/clear-window-film-upstairs-room.html">Watch how I installed the film in this room.</a>
         </p>
       </section>
 
