@@ -418,6 +418,7 @@ const servicePages = [
     formIntro:
       'Send photos of the glass and frames, approximate measurements and your ZIP code. We’ll recommend a film thickness and let you know whether an attachment system is worth adding.',
     serviceOptions: [
+      'Safety & Security',
       '8 Mil Safety Film',
       '12 Mil Safety Film',
       '16 Mil Safety Film',
@@ -1676,7 +1677,7 @@ const dropdownToggle = document.querySelector('.nav-dropdown-toggle')
 const contactForm = document.querySelector('#contact-form')
 // Project links carry only known service keys. Keep the field editable.
 const serviceFromProject = new Map([
-  ['solar', 'Solar Control'],
+  ['solar', 'Heat Control'],
   ['safety', 'Safety & Security'],
 ]).get(new URLSearchParams(window.location.search).get('service'))
 const serviceField = contactForm?.querySelector('select[name="Service"]')
