@@ -87,21 +87,12 @@ const processSteps = [
   ],
   [
     'Installation',
-    'Glass is prepared and the film is applied. Many homes and smaller commercial projects can be completed within a day, depending on the number of openings, access and project scope.',
+    'I protect the area, clean the glass right up to the frame, and trim the film to fit each pane. After I squeegee out the mounting solution, I check the corners and edges before I move on.',
   ],
   [
     'Curing and aftercare',
     'Film cures over days to a few weeks depending on thickness and weather. Some haze during that period is normal, and we explain what to expect and how to clean the glass afterwards.',
   ],
-]
-
-const reasons = [
-  'More than 10 years of hands-on experience',
-  'Owner-operated',
-  'Professional architectural film systems',
-  'Clean, precise installation',
-  'Residential and commercial',
-  'Fast, detailed estimates',
 ]
 
 const serviceAreas = [
@@ -319,12 +310,10 @@ document.querySelector('#app').innerHTML = `
 
       <section class="section benefits-section">
         <div class="section-heading">
-          <p class="eyebrow">Why Solcrest</p>
-          <h2>Built around clean execution and direct accountability</h2>
+          <p class="eyebrow">Film and warranty</p>
+          <h2>What goes on your glass, and what’s covered</h2>
         </div>
-        <ul class="benefits-list">
-          ${reasons.map((item) => `<li>${item}</li>`).join('')}
-        </ul>
+        <p class="info-block-intro">I work with U.S.-made window films. Select films carry a limited manufacturer’s warranty of 10 years or longer when the installation meets the manufacturer’s requirements. Before we start, I’ll tell you what’s covered for your film and whether the terms differ for an exterior installation.</p>
       </section>
 
       <section class="section info-block-section">
