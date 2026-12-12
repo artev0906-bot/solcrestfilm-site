@@ -96,7 +96,7 @@ const processSteps = [
 ]
 
 const reasons = [
-  '15+ years of hands-on experience',
+  'More than 10 years of hands-on experience',
   'Owner-operated',
   'Professional architectural film systems',
   'Clean, precise installation',
@@ -207,19 +207,19 @@ document.querySelector('#app').innerHTML = `
         />
       </section>
 
-      <section class="section info-block-section">
+      <section class="section info-block-section" id="artem">
         <div class="section-heading">
-          <p class="eyebrow">The company</p>
-          <h2>An owner-operated window film company in Los Angeles</h2>
+          <p class="eyebrow">The installer</p>
+          <h2>Meet Artem, founder and installer at Solcrest Film Co</h2>
         </div>
         <p class="info-block-intro">
-          Solcrest Film Co LLC is a window film installation company registered in California and working throughout Los Angeles and the surrounding areas. The company is owner-operated, and every project is managed with direct accountability from estimate through installation.
+          I’m Artem, the founder and installer at Solcrest Film Co. I’ve spent more than 10 years installing window film on homes and businesses. I work across Los Angeles and Orange County and handle each project from the estimate through installation.
         </p>
         <p class="info-block-intro">
           We match the film to the glass and the job. That can mean reducing afternoon glare at home, adding privacy to an office, or protecting a storefront. We work with quality American window films and select the right option for each project.
         </p>
         <p class="info-block-intro">
-          Behind that is 15+ years of hands-on experience with architectural window film — on single panes and full frontages, on new glazing and on glass that has already been through a previous installation.
+          For an example of how I choose a film, see <a href="/clear-window-film-upstairs-room.html">this upstairs room where the goal was less heat without losing the daylight</a>.
         </p>
       </section>
 
