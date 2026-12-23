@@ -42,14 +42,14 @@ const servicePages = [
     title: 'Residential Window Film in Los Angeles',
     serviceType: 'Residential window film installation',
     description:
-      'Reduce heat, glare, UV exposure and privacy issues for homes, bedrooms, bathrooms and living spaces across Los Angeles.',
+      'Window tint for your home, from a single sunny room to an entire house. Reduce heat, glare and UV exposure, or add privacy.',
     heroImage: {
       src: '/residential-hero.jpg',
       w: 1000,
       h: 1250,
       alt: 'Solar control film on floor-to-ceiling living room windows of a Los Angeles home',
     },
-    problemsTitle: 'Most residential film projects start with comfort and privacy problems.',
+    problemsTitle: 'What would you like to change about your windows?',
     problems: [
       'Rooms that overheat in the afternoon',
       'TV glare and harsh light on work surfaces',
@@ -74,13 +74,13 @@ const servicePages = [
       ['Protect interiors from UV fading', 'Clear or lightly tinted UV film'],
       ['Add protection for doors and accessible windows', 'Safety and security film'],
     ],
-    benefitsTitle: 'Benefits of residential window film',
+    benefitsTitle: 'What changes after installation',
     benefits: [
       'More comfortable rooms',
       'Less glare on screens',
       'Reduced UV exposure',
       'Improved daytime privacy',
-      'Cleaner appearance than curtains',
+      'Privacy options without curtains',
       'Additional glass protection',
     ],
     projectsTitle: 'Recent Residential Window Film Projects',
@@ -111,21 +111,21 @@ const servicePages = [
       'Skylight and exterior work depends on roof access, glass type and condition. We confirm what is possible, along with any limitations and warranty coverage, before work starts.',
     processTitle: 'How a residential installation works',
     processSteps: [
-      ['Send photos & goals', 'Share photos, rough measurements, your ZIP and what you want to fix — heat, privacy, fading or safety.'],
+      ['Send photos & goals', 'Share photos, rough measurements, your ZIP code and your main concern: heat, privacy, fading or safety.'],
       ['Get a recommendation', 'We suggest specific films based on your glass type, sun exposure and the look you want.'],
       ['Clean installation', 'Most homes are completed in a few hours to one day, with furniture and floors protected.'],
       ['Curing & aftercare', 'Film fully cures over days to a few weeks; we explain what to expect and how to care for it.'],
     ],
     faqTitle: 'Residential window film questions',
     faq: [
-      ['Will residential window film make my home dark?', 'Not necessarily. Light nano-ceramic films reduce heat and UV with very little visible darkening. Darker films are available when maximum glare control is the goal — we help you pick the light level that fits each room.'],
+      ['Will residential window film make my home dark?', 'Not necessarily. Some light ceramic films reduce heat and UV exposure with little darkening. Darker films cut more visible light.'],
       ['Does privacy film work at night?', 'Daytime reflective privacy film depends on it being brighter outside than inside, so its effect reverses at night with interior lights on. For privacy day and night, frosted or decorative film is the more reliable choice.'],
       ['Can window film damage dual-pane glass?', 'The wrong film on dual-pane (insulated) glass can create thermal stress. We check your glass type first and only install films rated for it, which is one of the main reasons to use a professional installer.'],
-      ['What film works best for heat reduction?', 'Nano-ceramic films offer the best balance of heat rejection and natural light. If glare is the bigger problem, a darker solar-control film cuts more visible light as well as heat.'],
+      ['What film works best for heat reduction?', 'Some lighter ceramic films reduce solar heat without much darkening. If glare is the main issue, consider a film with lower visible light transmission.'],
       ['How long does installation take?', 'Most homes take from a few hours to one day depending on the number and size of windows and access. We confirm the timeline after seeing photos and measurements.'],
-      ['Can film be installed on skylights?', 'Often yes, usually with exterior-rated film. It depends on access, the glass type and its condition — we confirm what is possible, along with any limitations and warranty coverage, before work starts.'],
+      ['Can film be installed on skylights?', 'Often yes, usually with exterior-rated film. It depends on access, the glass type and its condition. We confirm what is possible, along with any limitations and warranty coverage, before work starts.'],
       ['How long does residential window film last?', 'Quality architectural films typically last 10–15+ years on interior surfaces. Exterior films have shorter lifespans, which we explain up front for skylight and exterior projects.'],
-      ['Can the film be removed later?', 'Yes. Professionally installed film can be removed without damaging the glass, and old or failing film can be replaced with a newer product.'],
+      ['Can the film be removed later?', 'Old film can often be removed and replaced. Removal depends on the glass, film and adhesive condition.'],
     ],
     areasTitle: 'Residential Window Film Service Areas',
     areasNote:
@@ -148,7 +148,7 @@ const servicePages = [
     title: 'Commercial Window Film in Los Angeles',
     serviceType: 'Commercial window film installation',
     description:
-      'Window film for offices, retail, restaurants, schools, clinics and industrial buildings — solar control, privacy, safety and surface protection across commercial glazing.',
+      'Window film for offices, shops, restaurants, schools, clinics and industrial buildings. Reduce heat and glare, add privacy or protect glass.',
     layout: ['problems', 'filmTypes', 'chooser', 'info', 'benefits', 'projects', 'process', 'faq', 'areas'],
     heroImage: {
       src: '/commercial-hero.jpg',
@@ -156,13 +156,13 @@ const servicePages = [
       h: 675,
       alt: 'Solar control film installed on the glass frontage of a Los Angeles commercial building',
     },
-    problemsTitle: 'Commercial projects usually start with one of these.',
+    problemsTitle: 'Common reasons businesses tint their windows',
     problems: [
       'Staff working next to hot, glaring glass all day',
       'Meeting rooms and work areas that need privacy',
-      'Customer-facing glass that has to look maintained',
+      'Keeping showroom windows clean and presentable',
       'Exposed ground-floor glazing and entry doors',
-      'Repeated surface damage on street-level glass',
+      'Repeated scratches or graffiti on glass',
       'Large glazed areas that are expensive to replace',
     ],
     filmTypesTitle: 'Commercial Property Types We Work With',
@@ -174,7 +174,7 @@ const servicePages = [
       ],
       [
         'Retail Stores',
-        'Customer-facing glass that has to stay presentable while taking street-level wear. Solar control for comfort and merchandise, plus a sacrificial layer where the glass gets hit.',
+        'Solar film for heat and glare near display windows. Replaceable anti-graffiti film for glass that gets scratched or tagged.',
         { href: '/storefront-window-protection-los-angeles.html', label: 'Storefront Protection →' },
       ],
       [
@@ -184,21 +184,21 @@ const servicePages = [
       ],
       [
         'Schools',
-        'Ground-floor classroom glass, corridors and entry doors, where safety, heat control and privacy may all be important. Work can be scheduled after hours or around the school calendar.',
+        'Classroom windows, corridors and entry doors may need safety film, solar film or privacy film. We can plan work around the school calendar.',
         { href: '/safety-security-window-film-los-angeles.html', label: 'Safety & Security Film →' },
       ],
       [
         'Clinics & Medical Offices',
-        'Reception, consult rooms and interior glazing that need daytime privacy and a clean, non-clinical finish. Frosted and decorative finishes are the usual answer.',
+        'Frosted and decorative film for reception areas, consultation rooms and interior glass.',
         { href: '/decorative-privacy-window-film-los-angeles.html', label: 'Decorative & Privacy Film →' },
       ],
       [
         'Warehouses & Industrial',
-        'Large glazed areas, roof glazing and attached office spaces where heat, glare and accessible glass may require different film solutions.',
+        'Solar film for large windows, roof glazing and attached offices. We also review any safety concerns.',
         { href: '/safety-security-window-film-los-angeles.html', label: 'Safety & Security Film →' },
       ],
     ],
-    chooserTitle: 'Which service fits the problem',
+    chooserTitle: 'Which film does your building need?',
     chooserHeadLeft: 'Your problem',
     chooserHeadRight: 'Where to go next',
     chooser: [
@@ -214,35 +214,35 @@ const servicePages = [
         eyebrow: 'Scheduling',
         title: 'Working around your hours',
         intro:
-          'We can install outside your operating hours — evenings, early mornings or closed days. For retail, restaurants and schools that is the normal arrangement rather than the exception. Tell us your hours when you send photos and we will plan around them.',
+          'We can work before opening, after closing or on a closed day. Tell us your operating hours so we can plan the installation.',
       },
       {
         eyebrow: 'Paperwork',
         title: 'Paperwork for business accounts',
         intro:
-          'Commercial jobs are invoiced properly, and we can supply the documents your accounts team needs to set us up as a vendor.',
+          'We invoice the business and can provide a W-9 on request.',
         points: [
           'An official invoice is issued to the business.',
           'A W-9 is provided on request.',
           'Scope and line items are agreed in the estimate before work starts.',
-          'Leased premises may need landlord approval — worth confirming early.',
+          'Check whether your lease requires landlord approval before ordering film.',
         ],
       },
       {
         eyebrow: 'Larger sites',
-        title: 'Phased rollout on larger sites',
+        title: 'Installing film in stages',
         intro:
-          'A large building does not have to be done in one visit. Glazing can be split by floor, wing or elevation so the site keeps operating. Send photos and a glazing count and we will propose an order of work.',
+          'For larger buildings, we can work by floor, wing or side of the building so other areas stay in use. Send photos and the approximate window count.',
       },
     ],
-    benefitsEyebrow: 'Key benefits',
-    benefitsTitle: 'Benefits of Commercial Window Film',
+    benefitsEyebrow: 'Benefits',
+    benefitsTitle: 'Benefits for staff and tenants',
     benefits: [
       'Improved comfort near sun-exposed glass',
       'Less glare on screens and counters',
       'Privacy without rebuilding walls',
       'Protection on accessible glass',
-      'More cost-effective than replacing glazing',
+      'Keep existing glass where suitable',
       'Work scheduled around operations',
     ],
     projectsTitle: 'Recent Commercial Projects',
@@ -257,7 +257,7 @@ const servicePages = [
         title: 'Office Building Solar Control',
         area: 'Los Angeles Area',
         tag: 'Solar Control Film',
-        body: 'The old film was removed, the glass was cleaned and prepared, and new solar-control film was installed across 930 sq. ft. of office windows. The project was completed in three days.',
+        body: 'We removed the old film and installed new solar-control film across 930 sq. ft. of office windows in three days.',
       },
       {
         img: '/commercial-project-2.jpg',
@@ -276,22 +276,22 @@ const servicePages = [
     processSteps: [
       ['Send photos and a glazing count', 'Share photos of the frontage and interior glass, rough sizes and what the building is used for.'],
       ['Site review', 'We look at glass type, sun exposure, access, and which glazing is yours versus the landlord’s.'],
-      ['Match film to each area', 'Different areas usually need different answers — perimeter glass, partitions, entry doors and ground-floor glazing.'],
+      ['Match film to each area', 'We select films separately for exterior windows, partitions and entry doors.'],
       ['Schedule around operations', 'Outside trading hours where needed, and split into phases on larger sites.'],
-      ['Installation, curing and paperwork', 'Film is installed, curing guidance is given, and the invoice — plus a W-9 on request — follows.'],
+      ['Installation, curing and paperwork', 'We install the film, explain aftercare and issue the invoice. A W-9 is available on request.'],
     ],
     faqTitle: 'Commercial window film questions',
     faq: [
-      ['Can you work outside business hours?', 'Yes. Evenings, early mornings and closed days are all workable, and for retail, restaurants and schools that is usually how it is done. Tell us your operating hours when you send photos and we will schedule around them.'],
-      ['Do you provide an invoice and W-9?', 'Yes. Commercial work is invoiced to the business, and a W-9 is provided on request so your accounts team can set us up as a vendor. Scope and line items are agreed in the estimate before anything starts.'],
-      ['Do we need landlord approval?', 'For leased premises, often yes — many leases cover alterations to the glazing. It is worth checking early, because approval can take longer than the installation. We can supply product details for the request.'],
+      ['Can you work outside business hours?', 'Yes. Let us know your business hours. We can plan an evening, early morning or closed-day installation.'],
+      ['Do you provide an invoice and W-9?', 'Yes. The estimate shows the agreed scope and line items. We invoice the business and provide a W-9 if requested.'],
+      ['Do we need landlord approval?', 'Often yes. Check your lease before ordering film. We can supply details for the landlord if needed.'],
       ['Can film be installed on dual-pane commercial glass?', 'Often, but not with every film. The wrong film on insulated glass can create thermal stress, and it may affect the glazing warranty. We confirm the glass type first and use films rated for it.'],
-      ['How long does a commercial installation take?', 'It depends on the glazing count, panel sizes and access — a small office suite is very different from a full frontage or roof glazing. We give a timeline once we have seen photos and a count.'],
-      ['Can a large building be done in phases?', 'Yes, and on bigger sites it is usually the sensible approach. Work can be split by floor, wing or elevation so the building stays in use. We propose an order of work based on the glazing plan.'],
-      ['Which film is right for an office versus a storefront?', 'Offices usually combine solar control on the perimeter with frosted or switchable film on interior partitions. Storefronts lean toward solar control plus a sacrificial anti-graffiti layer on the glass that gets hit. The property-type section above points to each one.'],
-      ['Does window film reduce cooling costs?', 'Solar-control film reduces the heat coming through the glass, which is why glazed areas feel more comfortable. Whether that shows up as a measurable saving depends on the building, the HVAC and how much of the load comes through glass — we do not quote a figure without a specific product spec and a calculation.'],
-      ['Is the film visible from outside?', 'It depends on the film. Clear safety and UV films leave the glass looking essentially unchanged. Solar-control and decorative films are visible by design, and on a commercial frontage that is often the point — we show samples before anything is ordered.'],
-      ['Do you work with schools and clinics?', 'Yes. Both come with their own constraints — term calendars and after-hours access for schools, privacy and a clean finish in reception and consult rooms for clinics — and we plan the work around them.'],
+      ['How long does a commercial installation take?', 'The number and size of panes and access determine the schedule. Send photos and a count for an estimate of the installation time.'],
+      ['Can a large building be done in phases?', 'Yes. We can work by floor, wing or side of the building to keep other areas open.'],
+      ['Which film is right for an office versus a storefront?', 'Offices usually combine solar control on the perimeter with frosted or switchable film on interior partitions. Storefronts may need solar control and a replaceable anti-graffiti layer on exposed glass.'],
+      ['Does window film reduce cooling costs?', 'Solar-control film can reduce heat gain through the glass. Cooling savings depend on the building, air conditioning and film. We need product data and a calculation to estimate savings.'],
+      ['Is the film visible from outside?', 'It depends on the film. Clear safety and UV films leave the glass looking essentially unchanged. Solar and decorative films can change how the glass looks. We show samples before you order.'],
+      ['Do you work with schools and clinics?', 'Yes. We can schedule around school hours and review privacy needs for clinic reception and consultation rooms.'],
     ],
     areasTitle: 'Commercial Window Film Service Areas',
     areasNote:
@@ -315,36 +315,36 @@ const servicePages = [
     title: 'Safety & Security Window Film in Los Angeles',
     serviceType: 'Safety and security window film installation',
     description:
-      'Strengthen vulnerable glass, help hold shattered glass together and add resistance against impact and forced-entry attempts.',
+      'Help keep broken glass together on windows and doors. A compatible security film and frame attachment system may also help delay forced entry.',
     heroImage: {
       src: '/safety-hero.jpg',
       w: 1000,
       h: 1250,
       alt: 'Safety film installed on a full-height sliding glass wall in a Los Angeles home',
     },
-    problemsTitle: 'Security-focused projects usually start with vulnerable glass.',
+    problemsTitle: 'When to consider safety film',
     problems: [
       'Concern about shattered glass after impact',
       'Break-in risk at storefronts or exposed entry points',
-      'Need for a stronger hold on damaged glass',
-      'Safety upgrades for residential or commercial properties',
+      'Keep shattered glass together after breakage',
+      'Safety film for homes and businesses',
     ],
     filmTypesTitle: 'Safety Film Thickness Options',
     filmTypes: [
-      ['8 Mil Safety Film', 'A strong entry-level security film that holds shattered glass together and significantly increases the time and effort needed to break through the opening. A practical option for residential doors, accessible windows and lower-risk storefront applications.'],
-      ['12 Mil Safety Film', 'A heavier security film that provides greater resistance to repeated impact and is commonly recommended when forced-entry deterrence is the main goal. Suitable for storefronts, entry doors and exposed ground-floor glazing.'],
-      ['16 Mil Safety Film', 'A high-strength security film designed for projects that need more resistance to sustained impact and repeated forced-entry attempts. Often selected for higher-risk storefronts, commercial entries and vulnerable residential glass.', { href: '/storefront-window-protection-los-angeles.html', label: 'Storefront Window Film →' }],
-      ['21–24 Mil Security Film', 'The heaviest architectural security-film options for elevated protection requirements. These films provide the greatest resistance within the film system, but final performance depends heavily on the glass, frame condition and attachment system.'],
-      ['Clear Safety Film', 'Optically clear at any of the above thicknesses — the glass keeps its appearance and light level, with no tint or visible change.'],
-      ['Safety + Solar Control Film', 'Combines the safety interlayer with a solar-control layer, so one install handles both heat and glare and the protection goal.', { href: '/residential-window-film-los-angeles.html', label: 'Solar Control Film →' }],
+      ['8 Mil Safety Film', 'Helps hold broken glass together. An option for residential doors, windows and storefronts when the film and glazing are compatible.'],
+      ['12 Mil Safety Film', 'A thicker option for entry doors, storefronts and ground-floor glazing. We review the glass and frame before recommending it.'],
+      ['16 Mil Safety Film', 'A heavier security film option for homes, commercial entries and storefronts. The glass, frame and any attachment system determine what the installed film can do.', { href: '/storefront-window-protection-los-angeles.html', label: 'Storefront Window Film →' }],
+      ['21–24 Mil Security Film', 'Thicker security film options for projects that need added resistance. Performance depends on the product, glass, frame and attachment system, not thickness alone.'],
+      ['Clear Safety Film', 'Clear options are nearly transparent and preserve the view and natural light. The exact appearance depends on the film and glass.'],
+      ['Safety + Solar Control Film', 'Some security films also reduce heat and glare. We check solar and safety ratings separately.', { href: '/residential-window-film-los-angeles.html', label: 'Solar Control Film →' }],
     ],
     attachmentTitle: 'Wet Glaze Attachment System',
     attachmentIntro:
-      'Structural silicone connects the filmed glass to the frame, helping the glazing system remain together longer after impact. This applies at any film thickness: film holds the glass together, but without attachment the pane itself can still be pushed out of the frame, so a heavier film is not a substitute for proper frame attachment.',
+      'A compatible structural silicone attachment connects the filmed glass to its frame, helping retain the pane after breakage. Heavier film is not a substitute for an attachment system when one is specified.',
     attachmentPoints: [
       'Whether it is needed depends on the frame, the glass and the protection goal.',
       'When specified, structural silicone is typically installed on a return visit after the film has cured. Timing depends on the film thickness, weather, glass size and site conditions.',
-      'It is not required on every project — plenty of safety installs do not call for it.',
+      'The need for attachment depends on the film system and the purpose of the installation.',
       'The final decision comes after we inspect the glass and frame in person.',
     ],
     whereBestTitle: 'Where safety film works best',
@@ -356,12 +356,12 @@ const servicePages = [
       'Retail and commercial glass',
       'High-traffic interior glazing',
     ],
-    doesTitle: 'What safety film does — and does not do',
+    doesTitle: 'Safety film performance and limitations',
     doesList: [
       'Helps hold shattered glass together after breakage',
-      'Increases the time and effort needed to get through the glass',
+      'A compatible security system can help delay forced entry',
       'Reduces flying shards and dangerous fallout',
-      'Reinforces the glazing you already have, without replacing it',
+      'Can be installed on suitable existing glass',
     ],
     doesNotList: [
       'Does not make glass unbreakable, bulletproof or bullet-resistant',
@@ -380,7 +380,7 @@ const servicePages = [
         title: 'Residential Entry Door & Sidelights',
         area: 'Los Angeles',
         tag: 'Clear Safety Film',
-        body: 'Clear safety film applied to the door glass and both sidelights — the most accessible glass on the house — with no change to how the entry looks.',
+        body: 'Clear safety film was installed on the door glass and both sidelights. The entry kept its clear appearance.',
       },
       {
         img: '/safety-project-2.jpg',
@@ -390,29 +390,29 @@ const servicePages = [
         title: 'Sliding Doors, Heat + Safety',
         area: 'Los Angeles',
         tag: 'Solar Control + Safety Film',
-        body: 'Protective anti-vandal film on the sliding doors with solar control film across the rest of the home — heat and glare handled in the same install as the protection layer.',
+        body: 'Protective film on the sliding doors and solar-control film on the rest of the windows.',
       },
     ],
     processTitle: 'How a safety film installation works',
     processSteps: [
-      ['Send photos & measurements', 'Share photos of the glass and frames, rough sizes and what you are protecting against — accidental breakage, storm debris or forced entry.'],
-      ['Review glass, frame and risk', 'We check the glass type, the frame depth and how exposed each opening is. Dual-pane and older frames change what is appropriate.'],
-      ['Select thickness and attachment', 'Pick the film thickness for the risk level, and decide whether a wet glaze attachment system is worth adding.'],
+      ['Send photos & measurements', 'Share photos of the glass and frames, rough sizes and what you are protecting against: accidental breakage, storm debris or forced entry.'],
+      ['Review glass, frame and risk', 'We inspect the glass and frames, including insulated units and older glazing, before selecting film.'],
+      ['Select thickness and attachment', 'Choose a compatible film and frame attachment, if needed.'],
       ['Installation and curing', 'Film is installed and then cures over days to a few weeks depending on thickness and weather. Some haze during curing is normal.'],
       ['Optional structural silicone', 'When specified, structural silicone is typically installed on a return visit after the film has cured. Timing depends on the film thickness, weather, glass size and site conditions.'],
     ],
     faqTitle: 'Safety & security film questions',
     faq: [
-      ['Does security film stop a break-in?', 'No film guarantees that. What it does is make the glass much harder to get through quickly — an intruder who expects one hit to clear the pane instead has to keep working at it, in the open, making noise. Deterrence and delay are the realistic goals, not prevention.'],
-      ['What thickness is best for forced-entry protection?', '8 mil can already provide meaningful forced-entry deterrence by holding broken glass together and increasing the time and effort required to create an opening. 12 mil is a common choice when stronger resistance to repeated impact is the main goal, while 16 mil and thicker options may be recommended for higher-risk or more demanding applications. The final recommendation depends on the glass, frame, opening size and whether an attachment system is used.'],
-      ['What is the difference between 8 mil, 12 mil and 16 mil?', '8 mil already adds meaningful resistance to break-through attempts while holding shattered glass together. 12 mil and 16 mil provide progressively greater resistance to repeated impact and sustained forced-entry attempts. Thicker film is generally stiffer and more difficult to penetrate, but overall performance also depends on the glass, frame and attachment system.'],
-      ['Does safety film need structural silicone?', 'Not always. Film keeps the glass together, but on a hard enough hit the whole pane can still leave the frame. A wet glaze attachment system bonds the filmed glass to the frame to resist that. Whether it is worth adding depends on the frame, the glass and your protection goal — we advise after seeing them.'],
+      ['Does security film stop a break-in?', 'No. Security film helps hold broken glass together. A compatible film and frame attachment system can help delay forced entry, but it does not make glass unbreakable or replace locks and alarms.'],
+      ['What thickness is best for forced-entry protection?', 'We offer 8, 12, 16 mil and thicker options. The best choice depends on the film’s tested performance, glass, frame, pane size and attachment system. We assess those before recommending a security setup.'],
+      ['What is the difference between 8 mil, 12 mil and 16 mil?', 'The mil rating measures thickness. It is not a security rating. Compare the tested film system, glass, frame and attachment together.'],
+      ['Does safety film need structural silicone?', 'For fragment retention alone, attachment may not be required. For security applications, follow the selected system’s specifications. Structural silicone can help retain the filmed glass in a compatible frame after breakage.'],
       ['Can safety film be installed on dual-pane glass?', 'Often yes, but not with every film. The wrong film on insulated glass can create thermal stress, so we confirm the glass type first and use films rated for it. This is one of the main reasons to have it installed professionally.'],
-      ['Is security film visible?', 'Clear safety film is optically clear — the glass keeps its appearance and light level, and most people cannot tell it is there. If you also want heat or glare control, a tinted or solar-control version is available.'],
+      ['Is security film visible?', 'Clear safety film is nearly transparent. If you want heat or glare reduction too, ask about safety films with solar control.'],
       ['How long does installation take?', 'Most homes and small storefronts take from a few hours to one day, depending on the number and size of openings and access. Thicker security films are slower to work with than standard film.'],
       ['How long does the film take to cure?', 'Installation moisture takes days to a few weeks to fully evaporate, longer for thicker films and in cooler weather. Slight haze or small water pockets during that period are normal and clear on their own.'],
-      ['Can safety film also reduce heat?', 'Yes. Safety film is available with a solar-control layer, so a single install can handle heat and glare alongside the protection goal — that is the Safety + Solar Control option above.'],
-      ['Does it protect against bullets?', 'No. Standard architectural safety and security film is not bullet-resistant glazing and should never be treated as such. Bullet resistance requires purpose-built laminated or ballistic glazing systems, which are a different product entirely.'],
+      ['Can safety film also reduce heat?', 'Yes. Some safety films also provide solar control. Check each product’s safety and solar ratings.'],
+      ['Does it protect against bullets?', 'No. Standard architectural safety film is not bullet-resistant glazing.'],
     ],
     areasTitle: 'Safety & Security Film Service Areas',
     areasNote:
@@ -444,24 +444,24 @@ const servicePages = [
       h: 707,
       alt: 'Combined solar control and anti-graffiti film on the glass frontage of a Los Angeles commercial storefront',
     },
-    problemsTitle: 'Anti-graffiti projects usually start with exposed storefront glass.',
+    problemsTitle: 'Help protect storefront glass from surface damage',
     problems: [
       'Frequent scratches or vandalism on street-facing glass',
       'Costly replacement of damaged storefront panels',
       'Need for a sacrificial protective layer',
-      'High-traffic commercial zones with repeated abuse',
+      'Frequent wear on commercial glass',
     ],
     infoBlocks: [
       {
         eyebrow: 'The basics',
         title: 'What Anti-Graffiti Film Is',
         intro:
-          'Anti-graffiti film is an optically clear layer applied over the existing glass. It is designed to be damaged — scratching, tagging and etching land on the film instead of the pane underneath, and the film is what gets replaced afterwards. The glass itself stays where it is.',
+          'Clear anti-graffiti film adds a replaceable layer over existing glass. If scratches or graffiti damage only the film, we can remove it and fit a fresh layer without replacing the pane.',
         points: [
-          'It goes over glass you already have — no panel removal, no reglazing.',
+          'Fits suitable existing glass without removing the pane.',
           'Clear versions leave the storefront looking unchanged.',
           'It suits storefront glass, entry doors, display windows and interior commercial glazing.',
-          'It changes what damage costs you; it does not stop damage from happening.',
+          'It can reduce repair costs, but cannot prevent vandalism.',
         ],
         link: {
           href: '/storefront-window-protection-los-angeles.html',
@@ -470,9 +470,9 @@ const servicePages = [
       },
       {
         eyebrow: 'How it works',
-        title: 'The Sacrificial Replaceable Layer',
+        title: 'When to replace anti-graffiti film',
         intro:
-          'There is no fixed replacement interval. The film is changed when it needs changing — once scratches, graffiti, etching or hazing become noticeable enough to affect how the storefront looks. Replacing that layer is normally faster and cheaper than replacing the whole glass panel.',
+          'Replace the film when damage or haze affects the appearance of the window. If the pane underneath is sound, a film replacement is generally faster and less expensive than replacing the glass.',
         points: [
           'Damage is assessed on the glass and on the existing film.',
           'The old sacrificial layer is removed and the glass cleaned and prepared.',
@@ -485,8 +485,8 @@ const servicePages = [
     filmTypes: [
       ['4 Mil Anti-Graffiti Film', 'The standard, practical option for most storefronts, doors and commercial glass. Creates a replaceable sacrificial layer that takes on scratches and surface damage.'],
       ['7 Mil Anti-Graffiti Film', 'A thicker protective layer for sites with repeated vandalism, deeper scratching or an elevated risk of damage.'],
-      ['Choosing between them', 'A thicker layer gives more material to absorb damage, but it does not make deep damage impossible. The final choice depends on the site and the condition of the glass, which is why we look before recommending.'],
-      ['When the glass is already damaged', 'If the pane itself is scratched or etched, we assess polishing and restoration before any new film goes on. Some deeper damage cannot be removed completely — we say so before quoting.'],
+      ['Choosing between them', '7 mil offers more material to absorb scratches than 4 mil, but neither prevents all damage. We check the existing glass before recommending a film.'],
+      ['When the glass is already damaged', 'If the glass itself is scratched or etched, polishing may help. We check the damage first because deep marks may not come out completely.'],
     ],
     chooserTitle: 'Scratches, Tagging and Acid Etching',
     chooserHeadLeft: 'Type of damage',
@@ -494,14 +494,14 @@ const servicePages = [
     chooser: [
       ['Key marks, tool damage and street-level abrasion', 'Lands in the sacrificial layer, not the pane'],
       ['Spray paint and marker tagging', 'Sits on the film; the layer is replaced if cleaning falls short'],
-      ['Acid etching', 'Attacks the film first — protection, not immunity to every compound'],
+      ['Chemical etching', 'Can help protect glass; performance depends on the substance'],
       ['Hazing and general wear on the layer', 'Replaced when it becomes noticeable'],
       ['Damage that reached the glass itself', 'Polishing assessed first; some depths cannot be fully removed'],
     ],
-    benefitsEyebrow: 'Key benefits',
-    benefitsTitle: 'Benefits of Anti-Graffiti Film',
+    benefitsEyebrow: 'Benefits',
+    benefitsTitle: 'Advantages of a replaceable layer',
     benefits: [
-      'Damage lands on film, not glass',
+      'A replaceable layer over the glass',
       'Cheaper than replacing a panel',
       'Less downtime for the business',
       'Clear film keeps the storefront look',
@@ -537,7 +537,7 @@ const servicePages = [
     ],
     processTitle: 'Installation and replacement process',
     processSteps: [
-      ['Assess the glass and existing film', 'We look at what the damage actually is — surface marks on a film layer, or damage that has reached the glass itself.'],
+      ['Assess the glass and existing film', 'We check whether the damage is in the old film or in the glass.'],
       ['Remove the old sacrificial layer', 'Any previous anti-graffiti film is taken off so the pane underneath can be seen and worked on.'],
       ['Clean and prepare the glass', 'The surface is cleaned down so the new layer bonds properly and no debris is trapped underneath.'],
       ['Polish or restore where needed', 'If the glass is marked or etched, we assess polishing first. Some deeper damage cannot be fully removed, and we tell you before starting.'],
@@ -546,15 +546,15 @@ const servicePages = [
     ],
     faqTitle: 'Anti-graffiti film questions',
     faq: [
-      ['Does anti-graffiti film prevent vandalism?', 'No. It does not stop anyone from scratching or tagging the glass. What it changes is the outcome: the damage lands on a replaceable layer instead of the pane, so you replace film rather than a storefront panel.'],
+      ['Does anti-graffiti film prevent vandalism?', 'No. If the damage stays in the film, you can replace that layer rather than the window.'],
       ['What is the difference between 4 mil and 7 mil?', '4 mil is the standard, practical option for most storefronts, doors and commercial glass. 7 mil is a thicker protective layer for sites with repeated vandalism, deeper scratching or elevated risk. The final choice depends on the site and the condition of the glass.'],
-      ['Does 7 mil stop deep scratches completely?', 'No, and we would not claim that. A thicker layer gives more material to absorb damage, but deep enough damage can still go through. It is a matter of how much it takes, not whether it is possible.'],
-      ['Does it protect against acid etching?', 'It gives the etching something to attack other than the glass — the sacrificial layer takes it instead. How much protection you get depends on the substance and how long it sits, so this is protection rather than a guarantee against every compound and depth.'],
-      ['Can the film be replaced without replacing the glass?', 'Yes, and that is the whole point of it. The damaged layer comes off, the glass is cleaned and prepared, and a new layer goes on. The original pane stays in place.'],
-      ['How often does the film need replacing?', 'There is no fixed interval. It is replaced when it needs to be — when scratches, graffiti, etching or hazing have become noticeable enough to matter. Some storefronts go years; heavily targeted ones go sooner.'],
-      ['What if the glass underneath is already damaged?', 'We assess whether polishing or restoration can bring it back before any new film goes on. Some deeper scratches and etching cannot be removed completely, and we tell you that up front rather than after the fact.'],
+      ['Does 7 mil stop deep scratches completely?', 'No. 7 mil adds thickness, but deep scratches can still damage the glass.'],
+      ['Does it protect against acid etching?', 'It can protect against some chemical damage. Results depend on the product and exposure. No film is a guarantee against all chemicals.'],
+      ['Can the film be replaced without replacing the glass?', 'Yes, if the glass underneath is undamaged. We remove the old film, clean the glass and install new film.'],
+      ['How often does the film need replacing?', 'There is no fixed schedule. Replace it when scratches, graffiti or haze become noticeable.'],
+      ['What if the glass underneath is already damaged?', 'We assess polishing or restoration before installing new film. Some deep scratches and etching cannot be removed completely.'],
       ['Can anti-graffiti film be combined with solar-control film?', 'Yes. On some commercial storefronts, solar-control film and anti-graffiti film can be used as a combined system to address heat, glare and surface damage. The correct film order and compatibility depend on the glass, film products and installation conditions, so the system is confirmed after the glass is reviewed.'],
-      ['Is anti-graffiti film visible?', 'Clear anti-graffiti film leaves the storefront looking essentially unchanged — the glass keeps its appearance and light level. In most applications it is difficult to notice during normal viewing, though edges, reflections or certain lighting can still reveal it.'],
+      ['Is anti-graffiti film visible?', 'Clear film is difficult to notice in most installations. Edges and reflections may be visible in certain lighting.'],
       ['How long does installation take?', 'Many storefront installations can be completed within one day, depending on the number and size of panels, access and whether removal or polishing is required. We confirm the timeline once we have seen photos and a panel count.'],
       ['Can it be installed outside business hours?', 'Yes, and it is a common request for retail and restaurants. Tell us your trading hours when you send photos and we will schedule around them.'],
     ],
@@ -585,18 +585,18 @@ const servicePages = [
       h: 1342,
       alt: 'Frosted privacy film installed on a floor-to-ceiling office glass partition in Los Angeles',
     },
-    problemsTitle: 'Decorative and privacy projects usually start with exposed interior glass.',
+    problemsTitle: 'Privacy options for glass doors and partitions',
     problems: [
       'Bathrooms and entries that need privacy',
       'Conference rooms and offices with exposed glass',
-      'Luxury interiors needing a cleaner design statement',
-      'Need for decorative or branding-oriented glass treatments',
+      'A more private living space',
+      'Custom patterns or business logos on glass',
     ],
     filmTypesTitle: 'Types of Decorative & Privacy Film',
     filmTypes: [
-      ['Frosted Privacy Film', 'The most common choice — an even etched-glass look that blocks the view while still letting daylight through, day and night.'],
-      ['Blackout Film', 'Fully opaque film designed to block visibility and significantly reduce light transmission.'],
-      ['Whiteout Film', 'Opaque white film that conceals storage, equipment and work areas while maintaining a clean, bright appearance.'],
+      ['Frosted Privacy Film', 'An etched-glass look that obscures the view while letting daylight through. Silhouettes may be visible, depending on the film and lighting.'],
+      ['Blackout Film', 'Opaque film for maximum privacy and light blocking. Check the specific product for light transmission.'],
+      ['Whiteout Film', 'White privacy film for screening storage, equipment and work areas. Light transmission varies by product.'],
       ['Gradient Film', 'A graded fade from frosted to clear, used to cover sightlines at seated height while leaving the upper glass open.'],
       ['Patterned Decorative Film', 'Bands, geometric patterns and textured finishes that add design to plain glass and mark it as visible.'],
       ['Custom Printed / Branded Film', 'Cut logos, lettering and printed graphics applied to glass for storefronts, offices and interior branding.', { href: '/storefront-window-protection-los-angeles.html', label: 'Storefront Window Film →' }],
@@ -612,7 +612,7 @@ const servicePages = [
       'Storefront branding',
       'Interior glass walls',
     ],
-    benefitsTitle: 'Benefits of Decorative & Privacy Film',
+    benefitsTitle: 'Privacy and appearance',
     benefits: [
       'Privacy without losing daylight',
       'No curtains, blinds or hardware',
@@ -646,21 +646,21 @@ const servicePages = [
     ],
     processTitle: 'How a decorative film installation works',
     processSteps: [
-      ['Send photos & goals', 'Share photos of the glass, rough measurements and what you need — privacy, blackout, branding or a design finish.'],
+      ['Send photos & goals', 'Share photos of the glass, rough measurements and what you need: privacy, blackout, branding or a design finish.'],
       ['Pick the finish', 'We show samples so you can compare frosted, whiteout, gradient and patterned options against your glass and lighting.'],
       ['Template & cut', 'Panels are measured and cut to fit each pane, including any logos, bands or custom patterns.'],
       ['Clean installation', 'Glass is cleaned and the film applied wet, then squeegeed out. Most interior jobs finish within a day.'],
     ],
     faqTitle: 'Decorative & privacy film questions',
     faq: [
-      ['Does frosted privacy film work at night?', 'Yes. Unlike reflective daytime privacy film, frosted and other opaque decorative films diffuse the glass itself, so they obscure the view in both directions regardless of the lighting.'],
-      ['Will frosted film make the room dark?', 'No. Frosted film scatters light rather than blocking it, so rooms stay bright while the view through the glass is obscured. Blackout and whiteout films are the ones that stop light.'],
-      ['Can I still see out through decorative film?', 'Not with frosted, whiteout or blackout film — they obscure the view both ways. Gradient film keeps part of the glass clear, so you keep a view above or below the frosted band.'],
-      ['Can you cut a logo or custom design into the film?', 'Yes. Logos, lettering, bands and patterns can be cut from frosted or coloured film, and full-colour graphics can be printed. Send artwork and we will confirm what works at your glass size.'],
+      ['Does frosted privacy film work at night?', 'Frosted film obscures the view day and night, although silhouettes can remain visible when someone is close to the glass or backlit.'],
+      ['Will frosted film make the room dark?', 'Frosted film lets in diffused light. For a darker room, ask about blackout film and compare its actual light transmission. Whiteout film is not always a complete blackout.'],
+      ['Can I still see out through decorative film?', 'Frosted, whiteout and blackout films obscure the view in both directions. Gradient film leaves part of the glass clear.'],
+      ['Can you cut a logo or custom design into the film?', 'Yes. Logos, lettering, bands and patterns can be cut from frosted or colored film, and full-color graphics can be printed. Send artwork and we will confirm what works at your glass size.'],
       ['Can decorative film go on shower glass?', 'Yes, and it is a common request. We use films suited to wet areas and apply them to the dry outer face of the glass where the layout allows.'],
-      ['Is it cheaper than replacing the glass with frosted glass?', 'In most cases yes, and it is far less disruptive — the existing glass stays in place and there is no removal, disposal or refitting.'],
+      ['Is it cheaper than replacing the glass with frosted glass?', 'Often, yes. If the existing glass is suitable, it can stay in place during installation.'],
       ['How long does decorative film last?', 'Interior decorative films typically last many years, since they are not exposed to weather or direct sun the way exterior applications are. We confirm the manufacturer warranty for the specific film used.'],
-      ['Can the film be removed or changed later?', 'Yes. Decorative film can be removed without damaging the glass, which makes it practical for leased spaces, rebrands or changing a design.'],
+      ['Can the film be removed or changed later?', 'Many decorative films are removable. Removal depends on the product, adhesive and glass surface.'],
     ],
     areasTitle: 'Decorative & Privacy Film Service Areas',
     areasNote:
@@ -684,7 +684,7 @@ const servicePages = [
     title: 'Smart Film & Switchable Privacy Film in Los Angeles',
     serviceType: 'Smart film and switchable privacy film installation',
     description:
-      'PDLC switchable film that changes between transparent and private modes using electrical power — for offices, conference rooms, clinics and homes across Los Angeles.',
+      'Switchable privacy film for offices, meeting rooms, clinics and homes. Use a switch or controller to change the glass between a clearer and frosted appearance.',
     // Real projects are not published yet; the section returns once we have
     // confirmed photos of a job in both transparent and private modes. Until
     // then the hero photo is a demonstration of the system, and the modes
@@ -720,38 +720,38 @@ const servicePages = [
       desktop: { src: '/smartfilm-modes.svg', w: 1000, h: 560 },
       mobile: { src: '/smartfilm-modes-mobile.svg', w: 600, h: 1120 },
       alt: 'Diagram of one glazed partition drawn in transparent mode and in private mode, with a single ON/OFF switch between the two states',
-      note: 'Illustrative example — final appearance depends on the selected Smart Film system, glass and lighting conditions.',
+      note: 'Illustration. Final appearance depends on the film, glass and lighting.',
     },
-    problemsTitle: 'Smart film projects usually start with glass that needs privacy only part of the time.',
+    problemsTitle: 'Privacy only when you need it',
     problems: [
-      'Meeting rooms that are open one hour and confidential the next',
+      'Meeting rooms that sometimes need privacy',
       'Consult rooms that need privacy without losing daylight',
       'Glass walls where frosted film would make the change permanent',
-      'Interiors where blinds and curtains do not suit the design',
-      'Spaces where the privacy requirement changes through the day',
+      'Glass partitions where blinds are not practical',
+      'Rooms that switch between open and private use',
     ],
     infoBlocks: [
       {
         eyebrow: 'The basics',
         title: 'Transparent and Private Modes',
         intro:
-          'Switchable film can change between transparent and private modes using electrical power. The default state and powered state depend on the selected film system: standard PDLC is typically private when unpowered and clearer when powered, while reverse configurations can operate in the opposite way.',
+          'Standard PDLC is usually frosted without power and clearer when switched on. Reverse systems can work the other way around.',
         points: [
-          'In private mode the glass is translucent — daylight still passes through, but the view through it is obscured.',
+          'Private mode lets light through and obscures the view. It does not black out the room.',
           'In transparent mode the glass returns to a clear or near-clear view, depending on the film system.',
           'Switching is immediate and can be repeated as often as the room needs.',
-          'The right system depends on which state the glass should hold when nothing is switched on, including if the power is interrupted.',
+          'Choose which appearance the glass should have when the power is off.',
         ],
       },
       {
         eyebrow: 'Power',
         title: 'Transformer, Controller and Power Supply',
         intro:
-          'Smart film is an electrical system, not only a film. It requires power, a transformer or power supply unit, and a control method, and that side of the project is planned before installation rather than after.',
+          'Smart film requires a compatible power supply and control. We plan the wiring and equipment locations before ordering film.',
         points: [
-          'Every panel is connected, so the equipment locations are part of the design rather than an afterthought.',
-          'The transformer or power supply and the controller need a position that stays accessible for service and is close enough to the glass for the cable run.',
-          'The control method for the room is agreed at the same time as the equipment locations.',
+          'The equipment location must work with the wiring for each panel.',
+          'Choose an accessible location for the power supply and controller that suits the cable route.',
+          'Confirm how the film will be switched.',
           'Equipment positions and cable routing are confirmed before material is ordered.',
         ],
       },
@@ -759,10 +759,10 @@ const servicePages = [
         eyebrow: 'Electrical',
         title: 'Wiring and Electrical Work',
         intro:
-          'The film has to be connected to power, and that work is planned around the building rather than around the glass. Cable routing, the position of the equipment and the switch, and who carries out the connection are all settled before installation starts.',
+          'Confirm the cable route, power supply location and who handles the electrical connection before installation.',
         points: [
-          'Cable routing is simplest when the wall or ceiling is still open, so new builds and remodels are the easiest case.',
-          'On existing partitions the cable has to reach the frame or mullion without becoming visible, and that is usually what decides the layout.',
+          'New construction and remodels may make it easier to conceal wiring before walls and ceilings are closed.',
+          'On existing partitions, we review the cable path to the glass edge to minimize visible wiring.',
           'Electrical connection may need to be completed or coordinated with a qualified electrician, depending on the project.',
           'Electrical work is estimated separately from the film and its installation.',
         ],
@@ -771,12 +771,12 @@ const servicePages = [
         eyebrow: 'Limitations',
         title: 'Glass and Installation Limitations',
         intro:
-          'Smart film is more constrained than standard architectural film, and the limits are worth knowing before the design is fixed. Panel size, seams, glass compatibility and installation conditions depend on the selected smart film system and are confirmed before material is ordered.',
+          'We check panel size, seams, glass compatibility and installation conditions before ordering smart film.',
         points: [
-          'Wider glass can require more than one piece, so where a seam would fall is reviewed against the panel layout.',
+          'Wide glass may need a seam. We confirm its location before ordering.',
           'The glass has to be clean, flat and in sound condition, which is checked before anything is ordered.',
           'The electrical connection sits at the edge of the film, so the frame or mullion has to be able to conceal it.',
-          'Where a room does not suit a switchable system, a fixed privacy finish is often the better answer.',
+          'Fixed frosted film is another option if the room is not suitable for smart film.',
         ],
         link: {
           href: '/decorative-privacy-window-film-los-angeles.html',
@@ -787,10 +787,10 @@ const servicePages = [
         eyebrow: 'Cost',
         title: 'What Smart Film Costs',
         intro:
-          'Smart film installation starts from $60 per sq ft. Electrical work is not included. It sits in a different price bracket from standard architectural film because it is an electrical product rather than a film alone.',
+          'Smart film installation starts from $60 per sq ft. Electrical work is not included.',
         points: [
           'The final cost depends on the panel sizes, the system selected, the number of panels, the control method and the electrical work involved.',
-          'Electrical work is estimated separately, because it depends on the building rather than on the glass.',
+          'Electrical work is quoted separately based on the site.',
           'We confirm the figure for a specific project after seeing photos and panel sizes.',
         ],
       },
@@ -799,19 +799,19 @@ const servicePages = [
     filmTypes: [
       [
         'Standard PDLC Film',
-        'Private when unpowered, clearer when powered. The glass holds its private state by default and is switched toward transparent when the room needs to open up, which suits spaces that are private most of the time.',
+        'Usually frosted with the power off and clearer with the power on.',
       ],
       [
         'Reverse Switchable Film',
-        'Transparent when unpowered, private when powered. The glass stays clear by default and is switched to private on demand, which suits spaces that are open most of the day and need privacy only for part of it.',
+        'Usually clearer with the power off and frosted when powered.',
       ],
       [
         'Choosing between them',
-        'The practical question is which state the glass should hold when nothing is switched on, including what happens if power is interrupted. Neither sequence suits every project, so we confirm it for the specific system before anything is ordered.',
+        'Decide whether you want the glass frosted or clear during a power outage, then select the system.',
       ],
       [
         'What both have in common',
-        'Both change between transparent and private modes electrically, and both need a power supply and a control method at every panel. The default state is what separates them.',
+        'Both require power and controls. Their unpowered appearance is different.',
       ],
     ],
     chooserTitle: 'Which operating sequence fits the space',
@@ -825,52 +825,52 @@ const servicePages = [
       ['Bathroom, ensuite or permanently private glass', 'Standard PDLC'],
       ['Not sure which state should be the default', 'Decided from how the room is used'],
     ],
-    solutionsTitle: 'What smart film solves in each space',
+    solutionsTitle: 'Smart film for offices and homes',
     solutions: [
       [
         'Offices',
-        'Interior partitions and perimeter offices that need to look open most of the time and close down for part of it. The film goes onto the partition glass, so the layout of the office does not change.',
+        'Switch privacy on for calls or meetings using existing glass partitions.',
       ],
       [
         'Conference Rooms',
-        'The most common request. The glass stays clear in normal use and switches to private for confidential meetings and presentations — no blinds to pull and nothing added to the design.',
+        'Keep the room open when not in use, and switch to the frosted setting for meetings or presentations.',
       ],
       [
         'Clinics and Medical Offices',
-        'Consult rooms, reception glazing and interior windows that need privacy at specific moments while keeping daylight and a clean, non-clinical finish.',
+        'Consult rooms and interior windows that need privacy at selected times.',
       ],
       [
         'Residential',
-        'Bathrooms, ensuites, street-facing glass and interior glass walls in homes where fixed frosting would be permanent and blinds would not suit the space.',
+        'Interior glass in homes, including partitions and suitable dry-area bathroom glazing. Compatibility and exposure to moisture must be checked.',
       ],
     ],
-    doesTitle: 'What smart film does — and does not do',
+    doesTitle: 'Smart film features and limitations',
     doesList: [
       'Switches between transparent and private modes on demand',
       'Keeps daylight in the room in both modes',
-      'Replaces blinds, curtains and fixed frosted film',
+      'Can replace some blinds or fixed frosting for visual privacy',
       'Leaves the existing glass and layout in place',
     ],
     doesNotList: [
-      'Does not black the room out — private mode is translucent, not opaque',
+      'Private mode lets light through; it is not blackout film',
       'Does not operate without power and a working control system',
       'Is not a solar-control or heat-rejection product on its own',
       'Does not add sound insulation between rooms',
       'Does not change its default state after the system is selected',
     ],
-    benefitsEyebrow: 'Key benefits',
-    benefitsTitle: 'Benefits of Smart Film',
+    benefitsEyebrow: 'Benefits',
+    benefitsTitle: 'What switchable film adds',
     benefits: [
       'Privacy on demand',
       'Daylight kept in both modes',
-      'No blinds, curtains or hardware',
+      'No separate blinds or curtains needed for suitable applications',
       'Existing glass and layout unchanged',
-      'Clean, minimal finish',
-      'Switched as often as the room needs',
+      'Fits suitable existing glass',
+      'Switch the appearance as needed',
     ],
     processTitle: 'How a smart film project works',
     processSteps: [
-      ['Send photos, sizes and how the room is used', 'Share the glass or partition, rough width and height per panel, and what the space is used for. How the room is used is what decides the operating sequence.'],
+      ['Send photos, sizes and how the room is used', 'Send a photo, panel widths and heights, and how you plan to use the room.'],
       ['Choose the system and operating sequence', 'Standard PDLC or a reverse configuration, based on which state the glass should hold by default and what should happen if power is interrupted.'],
       ['Plan power and controls', 'Equipment locations, cable routing and the control method for the room are agreed before anything is ordered.'],
       ['Arrange the electrical connection', 'Electrical connection may need to be completed or coordinated with a qualified electrician, depending on the project. It is estimated separately from the film.'],
@@ -879,15 +879,15 @@ const servicePages = [
     ],
     faqTitle: 'Smart film questions',
     faq: [
-      ['How does smart film switch between transparent and private?', 'Switchable film can change between transparent and private modes using electrical power. The default state and powered state depend on the selected film system: standard PDLC is typically private when unpowered and clearer when powered, while reverse configurations can operate in the opposite way. The switch itself is immediate and can be repeated as often as the room needs.'],
-      ['What is the difference between standard PDLC and reverse switchable film?', 'The default state. Standard PDLC is typically private when unpowered and clearer when powered, so the glass holds its private state unless it is switched. A reverse configuration works the other way — transparent when unpowered, private when powered. Neither suits every project, so which one is right depends on how the room is used and which state the glass should hold by default.'],
-      ['What happens if the power goes out?', 'The film returns to its unpowered state, and which state that is depends on the system: standard PDLC goes to its private state, while a reverse configuration goes to its transparent state. That is one of the main reasons the operating sequence is decided before anything is ordered.'],
-      ['Does private mode make the room dark?', 'No. Private mode is translucent rather than opaque — the view through the glass is obscured while daylight still passes through. If the goal is to block light or black a room out, that is a decorative or blackout film rather than smart film.'],
-      ['Can smart film be installed on existing glass?', 'In many cases, yes. The final recommendation depends on the glass condition, size, wiring access, controller location, and whether the project is residential, office, clinic, conference room or commercial space. Panel size, seams, glass compatibility and installation conditions depend on the selected smart film system and are confirmed before material is ordered.'],
-      ['Is smart film a heat or glare product?', 'No. Smart film is a privacy product — it changes what can be seen through the glass, not how much heat comes through it. Where heat and glare are the problem, solar-control film is the right answer, and the two are specified separately.'],
-      ['Where is smart film normally used?', 'Offices and interior partitions, conference rooms, clinics and medical offices, and residential glass such as bathrooms, ensuites and interior glass walls. The common thread is glass that needs privacy for part of the time rather than all of it.'],
+      ['How does smart film switch between transparent and private?', 'Standard PDLC is usually frosted without power and clearer when switched on. Reverse systems can work the other way around. The switch itself is immediate and can be repeated as often as the room needs.'],
+      ['What is the difference between standard PDLC and reverse switchable film?', 'Standard PDLC is usually frosted when the power is off. Reverse film typically stays clearer when off. Confirm the operating states of the selected film.'],
+      ['What happens if the power goes out?', 'It returns to its usual unpowered appearance. Standard PDLC is typically frosted; reverse film can be clear.'],
+      ['Does private mode make the room dark?', 'No. The frosted setting lets light through. If you need a dark room, choose suitable blackout film instead.'],
+      ['Can smart film be installed on existing glass?', 'Often, yes. We check the glass, panel size, wiring path and moisture exposure against the selected system before ordering.'],
+      ['Is smart film a heat or glare product?', 'Standard smart film is designed for privacy, not heat control. If heat or glare is the main issue, compare solar-control products and their ratings.'],
+      ['Where is smart film normally used?', 'Offices, meeting rooms, consultation rooms and suitable interior glass in homes.'],
       ['How much does smart film cost?', 'Smart film installation starts from $60 per sq ft. Electrical work is not included. The final cost depends on the panel sizes, the system selected, the number of panels, the control method and the electrical work involved, so we confirm the figure after seeing photos and sizes.'],
-      ['Do I need an electrician?', 'Smart film requires power, a transformer or power supply unit and a control method, so there is an electrical side to every project. Electrical connection may need to be completed or coordinated with a qualified electrician, depending on the project. We confirm what is involved once the equipment locations and cable routing are agreed.'],
+      ['Do I need an electrician?', 'A qualified electrician may be needed for the power connection. We confirm the equipment location and cable path before installation.'],
     ],
     areasTitle: 'Smart Film Service Areas',
     areasNote:
@@ -919,21 +919,21 @@ const servicePages = [
       h: 1250,
       alt: 'Solar control film installed on the storefront glass of a Los Angeles retail business',
     },
-    problemsTitle: 'Storefront projects usually combine several problems at once.',
+    problemsTitle: 'Protect the glass and keep your storefront visible',
     problems: [
       'Scratches, vandalism or graffiti on exterior glass',
       'Heat and glare in customer-facing spaces',
       'Security concerns on exposed entry glass',
-      'Storefront appearance and presentation',
+      'A uniform appearance across the storefront',
     ],
     filmTypesTitle: 'Storefront Film Solutions',
     filmTypes: [
-      ['Anti-Graffiti Film', 'A replaceable sacrificial layer that protects storefront glass from scratches, acid etching and vandalism.', { href: '/anti-graffiti-window-film-los-angeles.html', label: 'Anti-Graffiti Window Film →' }],
+      ['Anti-Graffiti Film', 'A replaceable layer that can help protect storefront glass from surface damage and graffiti.', { href: '/anti-graffiti-window-film-los-angeles.html', label: 'Anti-Graffiti Window Film →' }],
       ['Solar Control Film', 'Reduces heat and glare in customer-facing spaces while helping protect displays and interior finishes.'],
-      ['Safety & Security Film', 'Helps hold shattered glass together and increases the time and effort required to create an opening.', { href: '/safety-security-window-film-los-angeles.html', label: 'Safety & Security Film →' }],
+      ['Safety & Security Film', 'Helps hold broken glass together. A compatible security system may also help delay forced entry.', { href: '/safety-security-window-film-los-angeles.html', label: 'Safety & Security Film →' }],
       ['Clear UV Film', 'Provides nearly invisible UV protection for merchandise, displays and interior finishes.'],
       ['Decorative & Branded Film', 'Adds privacy, logos, patterns or visual separation to storefront and interior commercial glass.', { href: '/decorative-privacy-window-film-los-angeles.html', label: 'Decorative & Privacy Film →' }],
-      ['Combined Film Packages', 'Combines compatible film solutions when the storefront needs heat control, glass protection and security support.'],
+      ['Combined Film Options', 'Where compatible, choose films for more than one need: heat, glass safety or surface protection.'],
     ],
     chooserTitle: 'Choose a Storefront Film by Goal',
     chooser: [
@@ -949,11 +949,11 @@ const servicePages = [
         eyebrow: 'Vandalism',
         title: 'Anti-Graffiti Film for Storefront Glass',
         intro:
-          'Anti-graffiti film acts as a replaceable sacrificial layer over the glass. When the film takes scratching, tagging or etching, it can usually be removed and replaced without replacing the original glass — which is normally the cheaper and far less disruptive path for a working storefront.',
+          'If scratches or graffiti damage only the anti-graffiti layer, we can replace it without changing the glass. That is generally faster and less costly than replacing the pane.',
         points: [
           '4 mil is a practical standard option for everyday storefront exposure.',
           '7 mil provides more material thickness and is generally preferred where deeper scratches or heavier damage are a concern.',
-          'It reduces the cost and disruption of damage — it does not prevent vandalism from happening.',
+          'It can reduce repair costs and downtime; it cannot prevent vandalism.',
           'Final suitability depends on the glass condition, access and the goals for the project.',
         ],
       },
@@ -961,7 +961,7 @@ const servicePages = [
         eyebrow: 'Security',
         title: 'Storefront Safety Film',
         intro:
-          'Safety and security film helps hold broken glass together and can meaningfully increase the time and effort required to penetrate a damaged storefront opening. 8 mil is a practical entry-level option, while 12 mil, 16 mil and thicker systems provide progressively greater resistance to repeated impact. Overall performance depends on the glass, frame and attachment system.',
+          'Safety film helps keep broken glass together. A compatible security film and attachment system can also help delay forced entry. We offer 8, 12, 16 mil and thicker options; the correct selection depends on the glass, frame and tested system.',
         link: {
           href: '/safety-security-window-film-los-angeles.html',
           label: 'See the full Safety & Security Film page →',
@@ -971,7 +971,7 @@ const servicePages = [
         eyebrow: 'Comfort',
         title: 'Solar Control for Storefronts',
         intro:
-          'Solar-control film addresses the heat and light side of a storefront, which matters most where staff work all day next to the glass and where merchandise sits in direct sun.',
+          'Use solar-control film where counters, workstations or merchandise receive direct sun.',
         points: [
           'Reduces heat build-up in customer-facing space.',
           'Reduces glare on displays, screens and counters.',
@@ -981,14 +981,14 @@ const servicePages = [
         ],
       },
     ],
-    benefitsTitle: 'Benefits of Storefront Window Film',
+    benefitsTitle: 'Benefits for your storefront',
     benefits: [
       'Lower glass-replacement risk',
       'Easier removal of vandalism damage',
       'Improved staff and customer comfort',
-      'Added delay against forced entry',
+      'Potential delay of forced entry with a compatible system',
       'Cleaner storefront appearance',
-      'Flexible solutions for different glass areas',
+      'Different films for displays, doors and interior glass',
     ],
     projectsTitle: 'Recent Storefront Protection Projects',
     projects: [
@@ -1027,15 +1027,15 @@ const servicePages = [
     ],
     faqTitle: 'Storefront window film questions',
     faq: [
-      ['What is the best film for storefront vandalism?', 'Anti-graffiti film, because it is designed to be sacrificial — the film takes the scratching or etching instead of the glass, and the film is what gets replaced. It does not prevent vandalism from happening; it changes what the damage costs you.'],
+      ['What is the best film for storefront vandalism?', 'Anti-graffiti film adds a replaceable layer. If the damage stays on the film, you can replace that layer instead of the glass.'],
       ['What is the difference between 4 mil and 7 mil anti-graffiti film?', 'Material thickness. 4 mil is a practical standard for everyday storefront exposure, while 7 mil gives more material to absorb deeper scratches and heavier damage. Which one suits a given storefront depends on how exposed the glass is and how often it has been hit before.'],
-      ['Can anti-graffiti film be replaced without replacing the glass?', 'That is the point of it. In most cases the damaged film is removed and a new layer applied, leaving the original glass in place — normally far cheaper and quicker than replacing a storefront panel. If the damage went through to the glass itself, the glass still needs attention.'],
+      ['Can anti-graffiti film be replaced without replacing the glass?', 'Yes, if the glass underneath is sound. Scratches or damage in the glass itself require a separate assessment.'],
       ['Can storefront film reduce heat and glare?', 'Yes. Solar-control film reduces heat build-up and glare in the customer-facing space and helps limit UV exposure to merchandise and finishes. How much depends on the specific film selected and the glass it goes on, so we confirm the product before quoting numbers.'],
-      ['Can solar-control and safety film be combined?', 'Often yes — some films carry both a solar-control layer and a safety interlayer, and in other cases products can be layered. Compatibility has to be confirmed for the specific glass and products first, since the wrong combination can create thermal stress on the glass.'],
-      ['Does security film stop a break-in?', 'No film guarantees that entry is impossible. What safety film does is hold the broken glass together so the opening does not clear in one hit, which increases the time, effort and noise involved. Standard architectural film is also not bullet-resistant glazing.'],
+      ['Can solar-control and safety film be combined?', 'Often yes. Some films offer both safety and solar control. Any layered system needs a compatibility check to avoid thermal stress.'],
+      ['Does security film stop a break-in?', 'No. It helps hold broken glass together, and a compatible security system may help delay forced entry. Standard architectural film is not bullet-resistant.'],
       ['Is storefront film visible?', 'It depends on the film. Clear safety and clear UV films are close to invisible and leave the storefront looking unchanged. Solar-control and decorative films are visible by design, since the tint or finish is doing the work.'],
       ['How long does storefront installation take?', 'Many storefronts are completed within a day, depending on the number and size of panels, the film type and access. Thicker security films are slower to work with. We confirm the timeline once we have seen photos and panel counts.'],
-      ['Can installation be completed outside business hours?', 'Yes, and it is a common request for retail and restaurants. Scheduling evenings or early mornings keeps the storefront clear during trading hours — tell us your hours when you send photos and we will work around them.'],
+      ['Can installation be completed outside business hours?', 'Yes. We can plan early morning or evening installation around your business hours.'],
       ['How long does storefront film last?', 'It varies by product, how exposed the glass is, whether the film is interior or exterior and how it is maintained. Anti-graffiti film is intended to be replaced periodically by design. We confirm the manufacturer warranty for the specific film used on your project.'],
     ],
     areasTitle: 'Storefront Window Film Service Areas',
@@ -1073,11 +1073,11 @@ const projectImageByPage = {
   },
   'commercial-window-film-los-angeles.html': {
     alt: 'Commercial window film Los Angeles office and storefront solar control film installation',
-    text: 'Commercial film applications for storefronts, offices, glare control and cleaner building presentation.',
+    text: 'Commercial film applications for storefronts, offices, glare control and an even exterior appearance.',
   },
   'safety-security-window-film-los-angeles.html': {
     alt: 'Safety security window film Los Angeles protection film on storefront glass and entry glazing',
-    text: 'Safety and security film helps strengthen vulnerable glazing and hold shattered glass together after impact.',
+    text: 'Safety film helps hold shattered glass together after impact.',
   },
   'anti-graffiti-window-film-los-angeles.html': {
     alt: 'Anti graffiti window film Los Angeles storefront glass protection installation',
@@ -1085,11 +1085,11 @@ const projectImageByPage = {
   },
   'decorative-privacy-window-film-los-angeles.html': {
     alt: 'Decorative privacy window film Los Angeles frosted film on office and interior glass',
-    text: 'Decorative and privacy film for offices, bathrooms, conference rooms and luxury interior glass.',
+    text: 'Decorative and privacy film for offices, bathrooms, conference rooms and interior glass.',
   },
   'smart-film-installation-los-angeles.html': {
     alt: 'Smart film installation Los Angeles switchable privacy film on office conference room glass',
-    text: 'Switchable smart film for modern privacy control in clinics, offices and luxury interiors.',
+    text: 'Switchable smart film for switchable privacy in clinics, offices and homes.',
   },
   'storefront-window-protection-los-angeles.html': {
     alt: 'Storefront window protection Los Angeles anti graffiti and safety film on retail glass',
@@ -1143,7 +1143,7 @@ const doesDoesNotSection = page.doesList
   ? `
       <section class="section">
         <div class="section-heading">
-          <p class="eyebrow">Setting expectations</p>
+          <p class="eyebrow">Performance</p>
           <h2>${page.doesTitle}</h2>
         </div>
         <div class="does-grid">
@@ -1152,7 +1152,7 @@ const doesDoesNotSection = page.doesList
             <ul>${page.doesList.map((item) => `<li>${item}</li>`).join('')}</ul>
           </div>
           <div class="does-col does-col-no">
-            <h3>What it does not do</h3>
+            <h3>Limitations</h3>
             <ul>${page.doesNotList.map((item) => `<li>${item}</li>`).join('')}</ul>
           </div>
         </div>
@@ -1164,7 +1164,7 @@ const whereBestSection = page.whereBest
   ? `
       <section class="section">
         <div class="section-heading">
-          <p class="eyebrow">Best applications</p>
+          <p class="eyebrow">Where to install</p>
           <h2>${page.whereBestTitle}</h2>
         </div>
         <ul class="benefits-list where-best-list">
@@ -1178,7 +1178,7 @@ const benefitsSection = page.benefits
   ? `
       <section class="section benefits-section">
         <div class="section-heading">
-          <p class="eyebrow">${page.benefitsEyebrow ?? 'Why homeowners install it'}</p>
+          <p class="eyebrow">${page.benefitsEyebrow ?? 'Benefits'}</p>
           <h2>${page.benefitsTitle}</h2>
         </div>
         <ul class="benefits-list">
@@ -1194,7 +1194,7 @@ const solutionsSection = page.solutions
   ? `
       <section class="section">
         <div class="section-heading">
-          <p class="eyebrow">What this service solves</p>
+          <p class="eyebrow">Common applications</p>
           <h2>${page.solutionsTitle}</h2>
         </div>
         <div class="card-grid two-up">
@@ -1391,7 +1391,7 @@ const proofSection = page.filmTypes
       <section class="section service-proof-section">
         <div class="section-heading">
           <p class="eyebrow">Project fit</p>
-          <h2>What this film can do for your property</h2>
+          <h2>Film on existing glass</h2>
           <p>${pageImage.text}</p>
         </div>
       </section>
@@ -1427,7 +1427,7 @@ const heroSection = `
 const problemsSection = `
       <section class="section split-section">
         <div>
-          <p class="eyebrow">Common reasons clients reach out</p>
+          <p class="eyebrow">Your windows</p>
           <h2>${page.problemsTitle}</h2>
         </div>
         <div class="luxury-list">

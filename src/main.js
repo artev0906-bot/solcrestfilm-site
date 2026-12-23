@@ -53,7 +53,7 @@ const serviceCards = [
   {
     iconName: 'shield',
     title: 'Safety & Security Film',
-    text: 'Help strengthen glass and hold shattered glass together after impact.',
+    text: 'Clear and tinted film that helps hold broken glass together.',
     href: '/safety-security-window-film-los-angeles.html',
     linkLabel: 'View Safety Film',
     photo: '/card-safety.jpg',
@@ -61,7 +61,7 @@ const serviceCards = [
   {
     iconName: 'sprayCan',
     title: 'Anti-Graffiti Film',
-    text: 'Protect storefront glass from scratches, vandalism and costly replacement.',
+    text: 'A replaceable layer that helps protect storefront glass from surface damage.',
     href: '/anti-graffiti-window-film-los-angeles.html',
     linkLabel: 'View Anti-Graffiti',
     photo: '/card-antigraffiti.jpg',
@@ -69,7 +69,7 @@ const serviceCards = [
   {
     iconName: 'eyeOff',
     title: 'Decorative & Privacy Film',
-    text: 'Frosted, blackout, gradient and custom privacy solutions.',
+    text: 'Frosted, blackout, gradient and custom privacy films.',
     href: '/decorative-privacy-window-film-los-angeles.html',
     linkLabel: 'View Decorative Film',
     photo: '/card-decorative.jpg',
@@ -87,7 +87,7 @@ const serviceCards = [
 const partnerServiceCard = {
   iconName: 'sparkles',
   title: 'Glass Polishing & Restoration',
-  text: 'Scratch removal and glass restoration handled by our trusted partner team — ask us about it alongside your film estimate.',
+  text: 'Our glass restoration partner can assess scratched glass. Ask about this with your film estimate.',
   href: '#contact',
   linkLabel: 'Ask About This Service',
   photo: '/card-glasspolish.jpg',
@@ -147,14 +147,14 @@ const renderValueStrip = () =>
 // Single source for the FAQ block and its FAQPage markup, so the two cannot
 // drift apart.
 const homeFaq = [
-  ['How much does window film cost?', 'Most residential solar, privacy, frosted, and decorative films start around $7–$10 per sq ft depending on the film type, window size, access, and total project scope. Safety, security, anti-graffiti, exterior, and specialty films are priced based on material thickness, installation difficulty, and whether extra preparation is needed. The fastest way to get an accurate estimate is to send photos, rough measurements, and your main goal.'],
-  ['How long does installation take?', 'Small residential projects can often be completed in a few hours. Larger homes, storefronts, commercial glass, exterior installations, safety film, or smart film projects may take longer depending on glass size, access, preparation, and scheduling. After we review photos and measurements, we can give you a more accurate timeline.'],
-  ['Can window film reduce heat?', 'Yes. Solar control window film can help reduce heat, glare, and UV exposure, making rooms more comfortable during the day. It can also help protect floors, furniture, artwork, and interior finishes from sun damage. The best film depends on how much heat reduction, light, privacy, and appearance you want.'],
-  ['Does privacy film work at night?', 'Privacy film depends on lighting. Some reflective privacy films work best during the day when it is brighter outside than inside. At night, if the lights are on inside, visibility can change. For stronger privacy, we may recommend frosted, blackout, decorative, or specialty privacy film depending on the location and your goal.'],
-  ['What is safety film?', 'Safety and security film is a thicker protective film designed to help hold shattered glass together after impact. It can add another layer of protection for glass doors, storefronts, windows, and vulnerable entry points. It does not make glass unbreakable, but it can make break-ins, impact, and glass failure more difficult and less dangerous.'],
-  ['Is anti-graffiti film replaceable?', 'Yes. Anti-graffiti film is designed as a sacrificial protective layer for glass. If the surface gets scratched, tagged, etched, or damaged, the film can often be removed and replaced without replacing the actual glass. This is especially useful for storefronts, elevators, commercial glass, and high-traffic areas.'],
-  ['Can smart film be installed on existing glass?', 'In many cases, yes. Smart film switches between transparent and private modes using electrical power. The operating sequence depends on the selected film system. The final recommendation depends on the glass condition, size, wiring access, controller location, and whether the project is residential, office, clinic, conference room, or commercial space.'],
-  ['Do I need photos and measurements for an estimate?', 'Yes. Photos and rough measurements help us provide a faster and more accurate estimate. Clear photos of the glass, approximate width and height, location, and your main goal — heat reduction, privacy, safety, anti-graffiti, decorative, or smart film — are usually enough to start. For larger or more complex projects, we may recommend an in-person visit.'],
+  ['How much does window film cost?', 'Most residential solar, privacy, frosted and decorative films start around $7–$10 per sq ft. Safety, anti-graffiti, exterior and specialty films vary in price. Send photos and rough measurements so we can account for size, access, film and preparation.'],
+  ['How long does installation take?', 'Small residential jobs often take a few hours. Larger projects, difficult access, old film removal and thicker security film can take longer. We confirm the schedule once we know the size and scope.'],
+  ['Can window film reduce heat?', 'Yes. Solar film can reduce heat, glare and UV exposure. It can slow fading of floors and furniture, but does not stop fading completely. The product and glass determine how much heat and visible light are blocked.'],
+  ['Does privacy film work at night?', 'Reflective film is more effective when it is brighter outdoors. At night with the lights on inside, it may not provide privacy. For privacy day and night, consider frosted or opaque film.'],
+  ['What is safety film?', 'Safety film helps keep broken glass together. Clear versions are nearly transparent. A compatible security film and frame attachment system may also help delay forced entry. It cannot make glass unbreakable.'],
+  ['Is anti-graffiti film replaceable?', 'Yes. If the scratches or graffiti are limited to the film, we can replace that layer without replacing the glass. Damage to the pane itself needs a separate review.'],
+  ['Can smart film be installed on existing glass?', 'Often, yes. Smart film changes between clearer and frosted modes using power. Before ordering, we review the glass, panel sizes and wiring.'],
+  ['Do I need photos and measurements for an estimate?', 'Photos, approximate width and height, your ZIP code and the reason for tinting are enough for a first estimate. Larger or complex jobs may need an on-site visit.'],
 ]
 
 // The before/after slider is a fixed 4/3 box that spans the content column.
@@ -170,7 +170,7 @@ const baPair = (slug, beforeW, afterW = beforeW) => ({
 })
 
 const certifications = [
-  { iconName: 'shieldCheck', label: 'Licensed & Insured' },
+  { iconName: 'ruler', label: 'Owner-operated' },
   { iconName: 'mapPin', label: 'Los Angeles Local' },
 ]
 
@@ -190,8 +190,8 @@ const renderCertifications = () =>
 
 const estimateChecklist = [
   'Send photos, measurements, and your main goal.',
-  "We'll confirm details and recommend the best film for your needs.",
-  'Get your estimate quickly and move forward with confidence.',
+  "We’ll check your glass and suggest suitable films.",
+  'We’ll confirm what the estimate includes.',
 ]
 
 const renderEstimateChecklist = () =>
@@ -252,7 +252,7 @@ const processSteps = [
   {
     iconName: 'wrench',
     title: 'Schedule installation',
-    text: 'Once the scope is confirmed, we schedule the installation window.',
+    text: 'Once you approve the estimate, we agree on an installation date.',
   },
   {
     iconName: 'shieldCheck',
@@ -361,11 +361,11 @@ document.querySelector('#app').innerHTML = `
       <section class="hero-photo" id="hero">
         <div class="hero-photo-inner">
           <div class="hero-photo-content">
-            <span class="hero-badge">${icon('shieldCheck')}Licensed &amp; Insured</span>
+            <span class="hero-badge">${icon('ruler')}Owner-operated</span>
             <p class="eyebrow">Solar Control, Privacy &amp; Glass Protection</p>
             <h1>Window Film Installation in Los Angeles for Homes &amp; Businesses</h1>
             <p class="hero-photo-text">
-              Reduce heat and glare, add privacy, or help protect your glass. We help you choose the right film and install it with care.
+              We install solar film, privacy film and protective film on existing windows and doors in Los Angeles and Orange County. Send a photo of your glass to get started.
             </p>
             <div class="hero-chip-row">
               <a class="hero-chip" href="/residential-window-film-los-angeles.html">Solar Control</a>
@@ -385,7 +385,7 @@ document.querySelector('#app').innerHTML = `
 
           <div class="hero-trust-bar">
             <div class="hero-trust-item">
-              <span class="hero-trust-value">15+</span>
+              <span class="hero-trust-value">10+</span>
               <span class="hero-trust-label">Years in the Trade</span>
             </div>
             <div class="hero-trust-item">
@@ -393,12 +393,12 @@ document.querySelector('#app').innerHTML = `
               <span class="hero-trust-label">Installations Done</span>
             </div>
             <div class="hero-trust-item">
-              <span class="hero-trust-value">200+</span>
-              <span class="hero-trust-label">Film Options</span>
+              <span class="hero-trust-value hero-trust-value-icon">${icon('sun')}</span>
+              <span class="hero-trust-label">Clear &amp; Tinted Film</span>
             </div>
             <div class="hero-trust-item">
-              <span class="hero-trust-value hero-trust-value-icon">${icon('shieldCheck')}</span>
-              <span class="hero-trust-label">Licensed &amp; Insured</span>
+              <span class="hero-trust-value hero-trust-value-icon">${icon('mapPin')}</span>
+              <span class="hero-trust-label">LA &amp; Orange County</span>
             </div>
           </div>
         </div>
@@ -418,7 +418,7 @@ document.querySelector('#app').innerHTML = `
             <p class="eyebrow">Recent Projects / Before & After</p>
             <h2>See our window film installations across Los Angeles</h2>
             <p>
-              Browse our latest solar control, privacy, anti-graffiti, safety film and decorative projects across Los Angeles.
+              See photos and videos from our recent installations.
             </p>
           </div>
           <div class="ig-feed-grid" id="instagram-feed-grid">
@@ -434,8 +434,8 @@ document.querySelector('#app').innerHTML = `
       <section class="before-after-section" aria-label="Before and after">
         <div class="ba-inner">
           <div class="section-heading" style="text-align:center;margin-bottom:2.5rem;">
-            <p class="eyebrow">Transformation</p>
-            <h2>See the difference window film makes.</h2>
+            <p class="eyebrow">Before and after</p>
+            <h2>Compare the same glass before and after</h2>
             <p>Drag the slider to compare. Use arrows to see more projects.</p>
           </div>
           <div class="ba-slider" id="ba-slider">
@@ -468,7 +468,7 @@ document.querySelector('#app').innerHTML = `
             <p class="eyebrow">Services</p>
             <h2>Window film for homes, offices, and storefronts</h2>
             <p>
-              Cut glare in a sunny room, add privacy to an office, or help protect storefront glass. Compare the options below to find a film that fits your project.
+              Choose a film for heat and glare, privacy, glass safety or surface protection.
             </p>
           </div>
           <div class="card-grid services-grid">
@@ -487,7 +487,7 @@ document.querySelector('#app').innerHTML = `
             <div>
               <p class="eyebrow">Getting an Estimate</p>
               <h2>What to send for a free estimate</h2>
-              <p>Tell us what you'd like the film to do. Photos and rough measurements help, but you can start without them.</p>
+              <p>Tell us what you’d like to change. Photos and rough measurements help, but you can start without them.</p>
               <ul class="checklist">
                 ${renderEstimateChecklist()}
               </ul>
@@ -511,9 +511,9 @@ document.querySelector('#app').innerHTML = `
         <div class="why-solcrest-panel split-section">
           <div>
             <p class="eyebrow">Why Solcrest</p>
-            <h2>The right film for your glass, installed with care</h2>
+            <h2>How we install window film</h2>
             <p>
-              We work with quality American window films and recommend options based on your glass and what you want to achieve. We measure each pane, prepare the glass, and fit the film with clean, even edges.
+              We measure each pane, check film compatibility, clean the glass and fit the film to the edges. We work with American window film brands.
             </p>
           </div>
           <div class="luxury-list">
@@ -523,7 +523,7 @@ document.querySelector('#app').innerHTML = `
             </article>
             <article class="luxury-item">
               <img class="luxury-icon" src="/icon-materials.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
-              <div>Film selected for your glass and goals</div>
+              <div>Film matched to your glass</div>
             </article>
             <article class="luxury-item">
               <img class="luxury-icon" src="/icon-finish.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
@@ -531,7 +531,7 @@ document.querySelector('#app').innerHTML = `
             </article>
             <article class="luxury-item">
               <img class="luxury-icon" src="/icon-solutions.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
-              <div>Solutions for heat, privacy, security, vandalism and smart glass needs</div>
+              <div>Solar, privacy, safety, anti-graffiti and smart film</div>
             </article>
             <article class="luxury-item">
               <img class="luxury-icon" src="/icon-property.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
@@ -546,16 +546,15 @@ document.querySelector('#app').innerHTML = `
         <div class="residential-panel split-section">
           <div>
             <p class="eyebrow">Residential Window Film</p>
-            <h2>For homes that need better comfort, privacy, and UV protection.</h2>
+            <h2>Less heat and glare at home</h2>
             <p>
-              Residential projects usually start with heat reduction, glare, privacy, UV protection, or comfort issues in bedrooms,
-              living rooms, bathrooms, entries, and home offices.
+              We install film on bedroom and living room windows, home offices, entry glass and suitable skylights.
             </p>
             <a class="button button-primary inline-cta" href="/residential-window-film-los-angeles.html">Residential Window Film in Los Angeles</a>
           </div>
           <div class="card-grid two-up compact-grid">
             <article class="service-card"><h3>Heat reduction</h3><p>Cooler rooms and less afternoon discomfort.</p></article>
-            <article class="service-card"><h3>Privacy</h3><p>Cleaner privacy without heavy coverings.</p></article>
+            <article class="service-card"><h3>Privacy</h3><p>Privacy without curtains on suitable glass.</p></article>
             <article class="service-card"><h3>UV protection</h3><p>Help protect floors, finishes and furniture.</p></article>
             <article class="service-card"><h3>Comfort</h3><p>Reduce glare on TVs, desks and everyday living spaces.</p></article>
           </div>
@@ -568,18 +567,17 @@ document.querySelector('#app').innerHTML = `
           <div class="commercial-panel split-section">
             <div class="commercial-copy">
               <p class="eyebrow">Commercial Window Film</p>
-              <h2>For storefronts, offices, mixed-use buildings and customer-facing glass.</h2>
+              <h2>Window film for your business</h2>
               <p>
-                Commercial work often involves anti-graffiti protection, safety film, privacy, glare control, branding support,
-                or a cleaner exterior presentation for the property.
+                Solar film for windows near desks and counters, frosted film for partitions, or replaceable film to help protect storefront glass.
               </p>
               <a class="button button-primary inline-cta" href="/commercial-window-film-los-angeles.html">Commercial Window Film in Los Angeles</a>
             </div>
             <div class="card-grid two-up compact-grid">
-              <article class="service-card"><h3>Storefront protection</h3><p>Stronger presentation and anti-graffiti solutions.</p></article>
+              <article class="service-card"><h3>Storefront protection</h3><p>Replaceable film for scratches and graffiti.</p></article>
               <article class="service-card"><h3>Office privacy</h3><p>Conference rooms, interior glass, and work zones.</p></article>
               <article class="service-card"><h3>Safety film</h3><p>Help hold glass together after impact or breakage.</p></article>
-              <article class="service-card"><h3>Consistent appearance</h3><p>A clean, consistent finish across the storefront.</p></article>
+              <article class="service-card"><h3>Consistent appearance</h3><p>Match the tint across the glass frontage.</p></article>
             </div>
           </div>
         </div>
@@ -590,13 +588,13 @@ document.querySelector('#app').innerHTML = `
         <div class="process-panel">
           <div class="section-heading">
             <p class="eyebrow">Process</p>
-            <h2>Simple, fast, and clean from first message to final installation.</h2>
+            <h2>From an estimate to installation</h2>
           </div>
           <div class="steps">
             ${renderSteps()}
           </div>
         </div>
-        <div class="certifications-panel" aria-label="Certifications">
+        <div class="certifications-panel" aria-label="About Solcrest Film">
           ${renderCertifications()}
         </div>
       </section>
@@ -637,7 +635,7 @@ document.querySelector('#app').innerHTML = `
         <div class="faq-panel">
         <div class="section-heading">
           <p class="eyebrow">FAQ</p>
-          <h2>Questions people ask before requesting an estimate.</h2>
+          <h2>Common window film questions</h2>
         </div>
         <div class="faq-list">
           ${homeFaq
@@ -1018,7 +1016,7 @@ async function loadInstagramFeed() {
       // Update heading
       const h2 = grid.closest('.projects-panel')?.querySelector('h2')
       const eyebrow = grid.closest('.projects-panel')?.querySelector('.eyebrow')
-      if (h2) h2.textContent = 'Our Work — By Service Type'
+      if (h2) h2.textContent = 'Our Work by Film Type'
       if (eyebrow) eyebrow.textContent = 'Featured Projects'
     } else {
       // Plain feed. Prefer what the store already gave us; the Instagram list

@@ -5,43 +5,43 @@ import { trackEvent, trackLead } from './analytics.js'
 const faqItems = [
   {
     q: 'How much does window film cost?',
-    a: 'Most residential solar, privacy, frosted, and decorative films start around $7–$10 per sq ft depending on the film type, window size, access, and total project scope. Safety, security, anti-graffiti, exterior, and specialty films are priced based on material thickness, installation difficulty, and whether extra preparation is needed. The fastest way to get an accurate estimate is to send photos, rough measurements, and your main goal.',
+    a: 'Most residential solar, privacy, frosted and decorative films start around $7–$10 per sq ft. Safety, anti-graffiti, exterior and specialty films vary in price. Send photos and rough measurements so we can account for size, access, film and preparation.',
   },
   {
     q: 'How long does installation take?',
-    a: 'Small residential projects can often be completed in a few hours. Larger homes, storefronts, commercial glass, exterior installations, safety film, or smart film projects may take longer depending on glass size, access, preparation, and scheduling. After we review photos and measurements, we can give you a more accurate timeline.',
+    a: 'Small residential jobs often take a few hours. Larger projects, difficult access, old film removal and thicker security film can take longer. We confirm the schedule once we know the size and scope.',
   },
   {
     q: 'Can window film reduce heat?',
-    a: 'Yes. Solar control window film can help reduce heat, glare, and UV exposure, making rooms more comfortable during the day. It can also help protect floors, furniture, artwork, and interior finishes from sun damage. The best film depends on how much heat reduction, light, privacy, and appearance you want.',
+    a: 'Yes. Solar film can reduce heat, glare and UV exposure. It can slow fading of floors and furniture, but does not stop fading completely. The product and glass determine how much heat and visible light are blocked.',
   },
   {
     q: 'Does privacy film work at night?',
-    a: 'Privacy film depends on lighting. Some reflective privacy films work best during the day when it is brighter outside than inside. At night, if the lights are on inside, visibility can change. For stronger privacy, we may recommend frosted, blackout, decorative, or specialty privacy film depending on the location and your goal.',
+    a: 'Reflective film is more effective when it is brighter outdoors. At night with the lights on inside, it may not provide privacy. For privacy day and night, consider frosted or opaque film.',
   },
   {
     q: 'What is safety film?',
-    a: 'Safety and security film is a thicker protective film designed to help hold shattered glass together after impact. It can add another layer of protection for glass doors, storefronts, windows, and vulnerable entry points. It does not make glass unbreakable, but it can make break-ins, impact, and glass failure more difficult and less dangerous.',
+    a: 'Safety film helps keep broken glass together. Clear versions are nearly transparent. A compatible security film and frame attachment system may also help delay forced entry. It cannot make glass unbreakable.',
   },
   {
     q: 'Is anti-graffiti film replaceable?',
-    a: 'Yes. Anti-graffiti film is designed as a sacrificial protective layer for glass. If the surface gets scratched, tagged, etched, or damaged, the film can often be removed and replaced without replacing the actual glass. This is especially useful for storefronts, elevators, commercial glass, and high-traffic areas.',
+    a: 'Yes. If the scratches or graffiti are limited to the film, we can replace that layer without replacing the glass. Damage to the pane itself needs a separate review.',
   },
   {
     q: 'Can smart film be installed on existing glass?',
-    a: 'In many cases, yes. Smart film switches between transparent and private modes using electrical power. The operating sequence depends on the selected film system. The final recommendation depends on the glass condition, size, wiring access, controller location, and whether the project is residential, office, clinic, conference room, or commercial space.',
+    a: 'Often, yes. Smart film changes between clearer and frosted modes using power. Before ordering, we review the glass, panel sizes and wiring.',
   },
   {
     q: 'Do I need photos and measurements for an estimate?',
-    a: 'Yes. Photos and rough measurements help us provide a faster and more accurate estimate. Clear photos of the glass, approximate width and height, location, and your main goal — heat reduction, privacy, safety, anti-graffiti, decorative, or smart film — are usually enough to start. For larger or more complex projects, we may recommend an in-person visit.',
+    a: 'Photos, approximate width and height, your ZIP code and the reason for tinting are enough for a first estimate. Larger or complex jobs may need an on-site visit.',
   },
 ]
 
-const GREETING = 'Hi! I can help with pricing, film selection, or a free estimate.'
-const GREETING_PROMPT = 'What would you like help with?'
+const GREETING = 'Hi! Here are quick answers about window film and estimates.'
+const GREETING_PROMPT = 'Choose a question or send us your details.'
 const MORE_QUESTIONS_PROMPT =
-  "Looks like you have more questions — leave your info below and we'll get back to you personally."
-const GENERIC_ACK = "Thanks for the question — we'll make sure to cover that when we follow up with you."
+  "Leave your contact information and we'll follow up."
+const GENERIC_ACK = "We'll review your question when we follow up."
 
 /**
  * Only these three questions are offered up front — the full list read as a FAQ
@@ -83,8 +83,8 @@ export function mountChatWidget() {
         <div class="chat-panel-heading">
           <span class="chat-status-dot" aria-hidden="true"></span>
           <div>
-            <p class="chat-panel-title">Chat Assistant</p>
-            <p class="chat-panel-subtitle">Online</p>
+            <p class="chat-panel-title">Window Film FAQ</p>
+            <p class="chat-panel-subtitle">Quick answers</p>
           </div>
         </div>
         <button type="button" class="chat-close" id="chat-close" aria-label="Close chat">${icon('x')}</button>
@@ -329,7 +329,7 @@ export function mountChatWidget() {
       .then((r) => {
         if (!r.ok) throw new Error('Failed')
         leadFormStatus.textContent = "Thanks! We'll get back to you soon."
-        addBubble("Thanks — we'll get back to you soon!", 'assistant')
+        addBubble("Thanks! We'll get back to you soon.", 'assistant')
         trackLead('chat_widget')
       })
       .catch(() => {

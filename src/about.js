@@ -32,7 +32,7 @@ const CONTENT_SIZES = '(max-width: 900px) 92vw, 42vw'
 const serviceCards = [
   [
     'Residential Window Film',
-    'Heat, glare, UV exposure and daytime privacy in homes — from a single room to full glazing, including skylights where access allows.',
+    'Solar film, UV control and daytime privacy for a room or a whole house, including suitable skylights.',
     '/residential-window-film-los-angeles.html',
   ],
   [
@@ -47,12 +47,12 @@ const serviceCards = [
   ],
   [
     'Safety & Security Film',
-    'Thicker film that helps hold shattered glass together and increases the time and effort needed to get through an opening.',
+    'Clear or tinted protective film that helps hold broken glass together. A compatible attached system may also help delay forced entry.',
     '/safety-security-window-film-los-angeles.html',
   ],
   [
     'Anti-Graffiti Film',
-    'A replaceable sacrificial layer over storefront glass, so scratching, tagging and etching land on film instead of the pane.',
+    'Replaceable film that helps protect storefront glass from scratches and tagging.',
     '/anti-graffiti-window-film-los-angeles.html',
   ],
   [
@@ -75,19 +75,19 @@ const serviceCards = [
 const processSteps = [
   [
     'Send photos and rough sizes',
-    'Photos of the glass, approximate width and height, your ZIP code and what you want to fix. That is usually enough for a first recommendation.',
+    'Send photos, approximate width and height, your ZIP code and what you want the film to do.',
   ],
   [
     'Match the film to the glass',
-    'Glass type, orientation and how the space is used decide the film. Dual-pane and older frames change what is appropriate, and we confirm before quoting.',
+    'We check glass type, frame condition and sun exposure before recommending film.',
   ],
   [
     'Agree scope and schedule',
-    'What goes where, what it costs and when it happens, in writing before anything starts.',
+    'We agree on the film, price and installation schedule before work starts.',
   ],
   [
     'Installation',
-    'Glass is prepared and the film is applied. Many homes and smaller commercial projects can be completed within a day, depending on the number of openings, access and project scope.',
+    'We clean the glass and fit the film to each pane. Small jobs often take less than a day.',
   ],
   [
     'Curing and aftercare',
@@ -96,12 +96,12 @@ const processSteps = [
 ]
 
 const reasons = [
-  '15+ years of hands-on experience',
+  'Installing window film since 2015',
   'Owner-operated',
-  'Professional architectural film systems',
-  'Clean, precise installation',
+  'Film selected to suit your glass',
+  'Measured and trimmed to fit',
   'Residential and commercial',
-  'Fast, detailed estimates',
+  'Written estimates',
 ]
 
 const serviceAreas = [
@@ -184,10 +184,10 @@ document.querySelector('#app').innerHTML = `
 
       <section class="section service-hero service-hero-split">
         <div class="service-hero-copy">
-          <p class="eyebrow">Los Angeles Window Film Company</p>
-          <h1>About Solcrest Film Co</h1>
+          <p class="eyebrow">Window film in Los Angeles</p>
+          <h1>About Solcrest Film</h1>
           <p class="hero-text service-hero-text">
-            Solcrest Film Co LLC installs architectural window film across Los Angeles and surrounding areas — solar control, privacy, safety, anti-graffiti and switchable film for homes and commercial property.
+            We install solar-control, privacy, safety, anti-graffiti and smart film for homes and businesses across Los Angeles and Orange County.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#contact">Get a Fast Estimate</a>
@@ -210,16 +210,16 @@ document.querySelector('#app').innerHTML = `
       <section class="section info-block-section">
         <div class="section-heading">
           <p class="eyebrow">The company</p>
-          <h2>An owner-operated window film company in Los Angeles</h2>
+          <h2>Meet Artem, our installer and owner</h2>
         </div>
         <p class="info-block-intro">
-          Solcrest Film Co LLC is a window film installation company registered in California and working throughout Los Angeles and the surrounding areas. The company is owner-operated, and every project is managed with direct accountability from estimate through installation.
+          I’m Artem, the owner of Solcrest Film. I started installing window film in 2015. I work on homes, offices and storefronts across Los Angeles and nearby areas.
         </p>
         <p class="info-block-intro">
-          We match the film to the glass and the job. That can mean reducing afternoon glare at home, adding privacy to an office, or protecting a storefront. We work with quality American window films and select the right option for each project.
+          We look at the glass first, then choose a film based on what you need: less heat and glare, privacy or glass protection. We work with American window film brands.
         </p>
         <p class="info-block-intro">
-          Behind that is 15+ years of hands-on experience with architectural window film — on single panes and full frontages, on new glazing and on glass that has already been through a previous installation.
+          We fit film to individual panes and full glass frontages, including windows that need old film removed first.
         </p>
       </section>
 
@@ -248,7 +248,7 @@ document.querySelector('#app').innerHTML = `
           <p class="eyebrow">Homes</p>
           <h2>Residential work</h2>
           <p class="info-block-intro">
-            Most residential projects start with a room that is too hot in the afternoon, glare on a screen, a window someone can see straight into, or floors and furniture fading in the sun. Many residential projects can be completed within a day, depending on the number of windows, access and installation conditions. Furniture and floors are protected, and we explain curing and aftercare before we leave.
+            We tint home windows for afternoon heat, glare, privacy and UV exposure. Many home projects take less than a day. We protect furniture and floors during the installation and explain how to care for the film afterward.
           </p>
           <p class="card-link"><a href="/residential-window-film-los-angeles.html">Residential Window Film →</a></p>
         </div>
@@ -270,7 +270,7 @@ document.querySelector('#app').innerHTML = `
           <p class="eyebrow">Commercial property</p>
           <h2>Commercial work</h2>
           <p class="info-block-intro">
-            Commercial glazing rarely has one answer. Perimeter glass, meeting rooms, entry doors and street-level frontage each carry their own problem, and the specification is built area by area. Work is planned around how the building operates — outside trading hours where that is what the site needs, and split into phases on larger buildings.
+            We choose film separately for exterior windows, meeting rooms, entry doors and storefronts. Work can be scheduled outside business hours or split into stages on larger buildings.
           </p>
           <p class="card-link"><a href="/commercial-window-film-los-angeles.html">Commercial Window Film →</a></p>
         </div>
@@ -290,7 +290,7 @@ document.querySelector('#app').innerHTML = `
       <section class="section split-section about-split">
         <div>
           <p class="eyebrow">Process</p>
-          <h2>How a project runs</h2>
+          <h2>How we work</h2>
           <div class="luxury-list about-process-list">
             ${processSteps
               .map(
@@ -320,7 +320,7 @@ document.querySelector('#app').innerHTML = `
       <section class="section benefits-section">
         <div class="section-heading">
           <p class="eyebrow">Why Solcrest</p>
-          <h2>Built around clean execution and direct accountability</h2>
+          <h2>What you can expect</h2>
         </div>
         <ul class="benefits-list">
           ${reasons.map((item) => `<li>${item}</li>`).join('')}
@@ -333,7 +333,7 @@ document.querySelector('#app').innerHTML = `
           <h2>Working with businesses</h2>
         </div>
         <p class="info-block-intro">
-          Commercial work comes with paperwork and scheduling constraints that residential work does not. Both are handled as part of the job rather than left to the end.
+          We can provide an invoice and a W-9 for your business. Confirm access, operating hours and any landlord approval before installation.
         </p>
         <ul class="info-block-list">
           <li>Official invoices are available.</li>
@@ -361,7 +361,7 @@ document.querySelector('#app').innerHTML = `
           <p class="eyebrow">Next step</p>
           <h2>Tell us about your glass</h2>
           <p>
-            Send photos, approximate measurements and your ZIP code. Tell us what you are trying to fix — heat, glare, privacy, safety or appearance — and we will recommend a film and confirm what the work involves.
+            Send photos, approximate measurements and your ZIP code. Tell us whether you need less heat or glare, privacy, safety or a different appearance. We’ll recommend a suitable film and explain the work.
           </p>
           <div class="contact-block">
             <a href="${business.phoneHref}">${business.phoneDisplay}</a>
