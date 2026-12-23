@@ -51,9 +51,9 @@ const heroHTML = `
   <section class="ow-hero">
     <div class="ow-hero-overlay"></div>
     <div class="ow-hero-content">
-      <p class="eyebrow" style="color:rgba(255,255,255,0.8)">Solcrest Film Co — Los Angeles</p>
+      <p class="eyebrow" style="color:rgba(255,255,255,0.8)">Solcrest Film Co | Los Angeles</p>
       <h1>Our Window Film Work in Los Angeles</h1>
-      <p class="ow-hero-sub">Window film projects completed across Los Angeles — storefronts, offices, homes and interior glass. The featured projects below show the work completed and the film systems used; the gallery underneath is updated with more of our work.</p>
+      <p class="ow-hero-sub">Window film projects completed across Los Angeles on storefronts, offices, homes and interior glass. The featured projects below show the work completed and the film systems used; the gallery underneath is updated with more of our work.</p>
       <a class="button button-primary" href="/#contact">${icon('badgeCheck')}Get Free Estimate</a>
     </div>
   </section>
@@ -175,7 +175,7 @@ const featuredProjects = [
     area: 'Los Angeles',
     tag: 'Clear Safety Film',
     filmTypes: ['safety'],
-    body: 'Clear safety film on the door glass and both sidelights — the most accessible glass on the house — with no change to how the entry looks.',
+    body: 'Clear safety film on the door glass and both sidelights with no change to how the entry looks.',
     href: '/safety-security-window-film-los-angeles.html',
     linkLabel: 'Safety & Security Film →',
   },
@@ -349,9 +349,9 @@ const galleryHTML = `
 const ctaHTML = `
   <section class="ow-cta">
     <div class="ow-cta-inner">
-      <p class="eyebrow">Ready to transform your glass?</p>
+      <p class="eyebrow">Planning a project?</p>
       <h2>Get a Free Estimate Today</h2>
-      <p>Call, text or send photos — we'll get back to you fast.</p>
+      <p>Call, text or send photos for an estimate.</p>
       <div class="cta-row">
         <a class="button button-primary" href="/#contact">${icon('badgeCheck')}Get Free Estimate</a>
         <a class="button button-secondary" href="sms:+12132143212">${icon('smartphone')}Text Us Photos</a>
@@ -825,7 +825,7 @@ loadGallery()
 const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Our Work — Window Film Projects in Los Angeles',
+  name: 'Our Work | Window Film Projects in Los Angeles',
   url: 'https://solcrestfilm.com/our-work.html',
   isPartOf: { '@id': 'https://solcrestfilm.com/#business' },
   about: { '@id': 'https://solcrestfilm.com/#business' },
@@ -833,7 +833,7 @@ const collectionSchema = {
     '@type': 'ImageObject',
     contentUrl: `https://solcrestfilm.com${project.img}`,
     name: project.title,
-    caption: `${project.title} — ${project.area} · ${project.tag}`,
+    caption: `${project.title} | ${project.area} · ${project.tag}`,
     description: project.body,
     width: project.w,
     height: project.h,
