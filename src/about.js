@@ -186,7 +186,7 @@ document.querySelector('#app').innerHTML = `
       <section class="about-intro" aria-labelledby="about-title">
         <div class="about-intro-copy">
           <p class="eyebrow">Los Angeles · Orange County</p>
-          <h1 id="about-title">About Solcrest<br class="about-desktop-break" /> Film</h1>
+          <h1 id="about-title">About<br class="about-desktop-break" /> Solcrest Film</h1>
           <p class="about-lead">Architectural window film for homes and businesses, installed with care by a local, owner-operated team.</p>
           <div class="about-action-row">
             <a class="button button-primary" href="#contact">Get an Estimate</a>
