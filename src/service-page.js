@@ -84,6 +84,7 @@ const servicePages = [
       'Additional glass protection',
     ],
     projectsTitle: 'Recent Residential Window Film Projects',
+    caseStudyLink: { href: '/clear-window-film-upstairs-room.html', label: 'See how clear solar-control film preserves daylight in a sun-filled upstairs room' },
     projects: [
       {
         img: '/residential-project-1.jpg',
@@ -179,7 +180,7 @@ const servicePages = [
       [
         'Restaurants',
         'Afternoon sun on dining areas, glare at window seats, and entry glass in constant use. Work is usually scheduled outside service hours.',
-        { href: '/residential-window-film-los-angeles.html', label: 'Solar Control Film →' },
+        { href: '#contact', label: 'Get a Restaurant Tint Estimate →' },
       ],
       [
         'Schools',
@@ -369,6 +370,7 @@ const servicePages = [
       'Results depend on the glass, the frame, the film thickness and the attachment system',
     ],
     projectsTitle: 'Recent Safety & Security Film Projects',
+    caseStudyLink: { href: '/panoramic-window-film-home.html', label: 'See a real home with reflective 8-mil security film on panoramic glass' },
     projects: [
       {
         img: '/safety-project-1.jpg',
@@ -1322,6 +1324,7 @@ const projectsSection = page.projects
             .join('')}
         </div>
         ${page.projectsNote ? `<p class="projects-note">${page.projectsNote}</p>` : ''}
+        ${page.caseStudyLink ? `<p class="projects-note"><a href="${page.caseStudyLink.href}">${page.caseStudyLink.label} →</a></p>` : ''}
       </section>
     `
   : ''
