@@ -227,34 +227,40 @@ document.querySelector('#app').innerHTML = `
 
       <section class="about-editorial about-projects" aria-labelledby="about-project-title">
         <div class="about-section-head">
-          <div><p class="eyebrow">Homes &amp; commercial properties</p><h2 id="about-project-title">Our work, on real glass.</h2></div>
+          <div><p class="eyebrow">Residential &amp; commercial</p><h2 id="about-project-title">Selected projects</h2></div>
           <a class="about-text-link" href="/our-work.html">View all projects <span aria-hidden="true">↗</span></a>
         </div>
         <div class="about-project-grid">
           <article class="about-project">
-            <img src="/residential-project-1.jpg" srcset="/residential-project-1-560.jpg 560w, /residential-project-1.jpg 1000w"
-              sizes="${CONTENT_SIZES}" alt="Solar control film on sliding glass doors of a Los Angeles home" loading="lazy" decoding="async" width="1000" height="714" />
+            <a class="about-project-photo" href="/clear-window-film-upstairs-room.html" aria-label="View the upstairs room solar film project">
+              <img src="/case-upstairs/room-main.jpg" alt="Upstairs corner windows seen from the terrace" loading="lazy" decoding="async" />
+            </a>
             <div class="about-project-copy">
-              <p class="eyebrow">Residential</p><h3>More comfortable homes</h3>
-              <p>Heat, glare, privacy and fading. Many home projects can be completed in a day, depending on access and the number of windows.</p>
-              <a class="about-text-link" href="/residential-window-film-los-angeles.html">Residential window film <span aria-hidden="true">↗</span></a>
+              <p class="eyebrow">Solar control · Residential</p><h3>Sun-filled upstairs room</h3>
+              <p>Clear solar film to reduce heat and UV exposure without adding a dark tint.</p>
+              <a class="about-text-link" href="/clear-window-film-upstairs-room.html">View project <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="about-project">
-            <img src="/commercial-project-1.jpg" srcset="/commercial-project-1-560.jpg 560w, /commercial-project-1.jpg 1000w"
-              sizes="${CONTENT_SIZES}" alt="Solar control film on the windows of a two-story office building" loading="lazy" decoding="async" width="1000" height="750" />
+            <a class="about-project-photo" href="/panoramic-window-film-home.html" aria-label="View the panoramic windows security film project">
+              <img src="/case-panoramic/terrace.jpg" alt="Panoramic glass doors with a reflective finish seen from the terrace" loading="lazy" decoding="async" width="750" height="1000" />
+            </a>
             <div class="about-project-copy">
-              <p class="eyebrow">Commercial</p><h3>Film selected for each space</h3>
-              <p>Offices, shops, restaurants and storefronts. We plan work around building operations, including after hours or in phases.</p>
-              <a class="about-text-link" href="/commercial-window-film-los-angeles.html">Commercial window film <span aria-hidden="true">↗</span></a>
+              <p class="eyebrow">Safety &amp; security · Residential</p><h3>Panoramic glass doors</h3>
+              <p>Reflective 8-mil security film to help retain broken glass and provide daytime privacy.</p>
+              <a class="about-text-link" href="/panoramic-window-film-home.html">View project <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-        </div>
-        <div class="about-case-links">
-          <span>Project stories</span>
-          <a href="/clear-window-film-upstairs-room.html">Clear solar film in an upstairs room ↗</a>
-          <a href="/panoramic-window-film-home.html">Security film on panoramic windows ↗</a>
-          <a href="/hollywood-storefront-glass-restoration.html">Storefront restoration in Hollywood ↗</a>
+          <article class="about-project">
+            <a class="about-project-photo" href="/hollywood-storefront-glass-restoration.html" aria-label="View the Hollywood storefront restoration project">
+              <img src="/storefront-project-1.jpg" srcset="/storefront-project-1-560.jpg 560w, /storefront-project-1.jpg 1000w" sizes="(max-width:760px) 92vw, 33vw" alt="Street-facing glass of the restored Hollywood storefront" loading="lazy" decoding="async" width="1000" height="752" />
+            </a>
+            <div class="about-project-copy">
+              <p class="eyebrow">Glass protection · Commercial</p><h3>Hollywood storefront</h3>
+              <p>Glass polishing followed by protective film, keeping the existing panes in place.</p>
+              <a class="about-text-link" href="/hollywood-storefront-glass-restoration.html">View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
         </div>
       </section>
 
