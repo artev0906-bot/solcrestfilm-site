@@ -144,7 +144,7 @@ document.querySelector('#app').innerHTML = `
       <a class="brand" href="/" aria-label="Solcrest Film Co home">
         <img
           class="brand-logo"
-          src="/solcrest-logo-header-dark.png"
+          src="/solcrest-logo-light.png"
           alt="Solcrest Film Co logo"
         />
       </a>
