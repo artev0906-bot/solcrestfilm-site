@@ -196,14 +196,14 @@ document.querySelector('#app').innerHTML = `
         </div>
         <img
           class="service-hero-photo"
-          src="/hero-building-sunset-960.jpg"
-          srcset="/hero-building-sunset-560.jpg 560w, /hero-building-sunset-960.jpg 960w, /hero-building-sunset-1440.jpg 1440w, /hero-building-sunset.jpg 2400w"
+          src="/artem-window-film-installation-960.jpg"
+          srcset="/artem-window-film-installation-560.jpg 560w, /artem-window-film-installation-960.jpg 960w, /artem-window-film-installation-1440.jpg 1440w"
           sizes="${HERO_SIZES}"
-          alt="Sunlit glass frontage of a Los Angeles building at dusk"
+          alt="Artem applying window film to storefront glass"
           fetchpriority="high"
           decoding="async"
-          width="2400"
-          height="1350"
+          width="1440"
+          height="810"
         />
       </section>
 
