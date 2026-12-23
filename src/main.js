@@ -170,7 +170,7 @@ const baPair = (slug, beforeW, afterW = beforeW) => ({
 })
 
 const certifications = [
-  { iconName: 'shieldCheck', label: 'Licensed & Insured' },
+  { iconName: 'ruler', label: 'Owner-operated' },
   { iconName: 'mapPin', label: 'Los Angeles Local' },
 ]
 
@@ -361,7 +361,7 @@ document.querySelector('#app').innerHTML = `
       <section class="hero-photo" id="hero">
         <div class="hero-photo-inner">
           <div class="hero-photo-content">
-            <span class="hero-badge">${icon('shieldCheck')}Licensed &amp; Insured</span>
+            <span class="hero-badge">${icon('ruler')}Owner-operated</span>
             <p class="eyebrow">Solar Control, Privacy &amp; Glass Protection</p>
             <h1>Window Film Installation in Los Angeles for Homes &amp; Businesses</h1>
             <p class="hero-photo-text">
@@ -385,7 +385,7 @@ document.querySelector('#app').innerHTML = `
 
           <div class="hero-trust-bar">
             <div class="hero-trust-item">
-              <span class="hero-trust-value">15+</span>
+              <span class="hero-trust-value">10+</span>
               <span class="hero-trust-label">Years in the Trade</span>
             </div>
             <div class="hero-trust-item">
@@ -397,8 +397,8 @@ document.querySelector('#app').innerHTML = `
               <span class="hero-trust-label">Film Options</span>
             </div>
             <div class="hero-trust-item">
-              <span class="hero-trust-value hero-trust-value-icon">${icon('shieldCheck')}</span>
-              <span class="hero-trust-label">Licensed &amp; Insured</span>
+              <span class="hero-trust-value hero-trust-value-icon">${icon('mapPin')}</span>
+              <span class="hero-trust-label">LA &amp; Orange County</span>
             </div>
           </div>
         </div>
@@ -596,7 +596,7 @@ document.querySelector('#app').innerHTML = `
             ${renderSteps()}
           </div>
         </div>
-        <div class="certifications-panel" aria-label="Certifications">
+        <div class="certifications-panel" aria-label="About Solcrest Film">
           ${renderCertifications()}
         </div>
       </section>

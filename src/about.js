@@ -96,7 +96,7 @@ const processSteps = [
 ]
 
 const reasons = [
-  '15+ years of hands-on experience',
+  'Installing window film since 2015',
   'Owner-operated',
   'Professional architectural film systems',
   'Clean, precise installation',
@@ -219,7 +219,7 @@ document.querySelector('#app').innerHTML = `
           We match the film to the glass and the job. That can mean reducing afternoon glare at home, adding privacy to an office, or protecting a storefront. We work with quality American window films and select the right option for each project.
         </p>
         <p class="info-block-intro">
-          Behind that is 15+ years of hands-on experience with architectural window film — on single panes and full frontages, on new glazing and on glass that has already been through a previous installation.
+          Behind that are more than 10 years of hands-on experience with architectural window film — on single panes and full frontages, on new glazing and on glass that has already been through a previous installation.
         </p>
       </section>
 
