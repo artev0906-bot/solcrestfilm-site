@@ -20,6 +20,7 @@ export default defineConfig({
         storefront: 'storefront-window-protection-los-angeles.html',
         ourwork: 'our-work.html',
         upstairsRoom: 'clear-window-film-upstairs-room.html',
+        backyardSafetyGuide: 'safety-security-film-backyard-windows-patio-doors.html',
         filmReplacement: 'storefront-anti-graffiti-film-replacement.html',
         hollywoodStorefront: 'hollywood-storefront-glass-restoration.html',
         privacy: 'privacy-policy.html',
