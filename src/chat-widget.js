@@ -33,15 +33,15 @@ const faqItems = [
   },
   {
     q: 'Do I need photos and measurements for an estimate?',
-    a: 'Yes. Photos and rough measurements help us provide a faster and more accurate estimate. Clear photos of the glass, approximate width and height, location, and your main goal — heat reduction, privacy, safety, anti-graffiti, decorative, or smart film — are usually enough to start. For larger or more complex projects, we may recommend an in-person visit.',
+    a: 'Yes. Photos and rough measurements help us provide a faster and more accurate estimate. Clear photos of the glass, approximate width and height, location, and your main goal (heat reduction, privacy, safety, anti-graffiti, decorative, or smart film) are usually enough to start. For larger or more complex projects, we may recommend an in-person visit.',
   },
 ]
 
 const GREETING = 'Hi! I can help with pricing, film selection, or a free estimate.'
 const GREETING_PROMPT = 'What would you like help with?'
 const MORE_QUESTIONS_PROMPT =
-  "Looks like you have more questions — leave your info below and we'll get back to you personally."
-const GENERIC_ACK = "Thanks for the question — we'll make sure to cover that when we follow up with you."
+  "Looks like you have more questions. Leave your info below and we'll get back to you personally."
+const GENERIC_ACK = "Thanks for the question. We'll cover that when we follow up."
 
 /**
  * Only these three questions are offered up front — the full list read as a FAQ
@@ -329,7 +329,7 @@ export function mountChatWidget() {
       .then((r) => {
         if (!r.ok) throw new Error('Failed')
         leadFormStatus.textContent = "Thanks! We'll get back to you soon."
-        addBubble("Thanks — we'll get back to you soon!", 'assistant')
+        addBubble("Thanks! We'll get back to you soon!", 'assistant')
         trackLead('chat_widget')
       })
       .catch(() => {

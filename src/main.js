@@ -87,7 +87,7 @@ const serviceCards = [
 const partnerServiceCard = {
   iconName: 'sparkles',
   title: 'Glass Polishing & Restoration',
-  text: 'Scratch removal and glass restoration handled by our trusted partner team — ask us about it alongside your film estimate.',
+  text: 'Scratch removal and glass restoration by our partner team. Ask about it with your film estimate.',
   href: '#contact',
   linkLabel: 'Ask About This Service',
   photo: '/card-glasspolish.jpg',
@@ -154,7 +154,7 @@ const homeFaq = [
   ['What is safety film?', 'Safety and security film is a thicker protective film designed to help hold shattered glass together after impact. It can add another layer of protection for glass doors, storefronts, windows, and vulnerable entry points. It does not make glass unbreakable, but it can make break-ins, impact, and glass failure more difficult and less dangerous.'],
   ['Is anti-graffiti film replaceable?', 'Yes. Anti-graffiti film is designed as a sacrificial protective layer for glass. If the surface gets scratched, tagged, etched, or damaged, the film can often be removed and replaced without replacing the actual glass. This is especially useful for storefronts, elevators, commercial glass, and high-traffic areas.'],
   ['Can smart film be installed on existing glass?', 'In many cases, yes. Smart film switches between transparent and private modes using electrical power. The operating sequence depends on the selected film system. The final recommendation depends on the glass condition, size, wiring access, controller location, and whether the project is residential, office, clinic, conference room, or commercial space.'],
-  ['Do I need photos and measurements for an estimate?', 'Yes. Photos and rough measurements help us provide a faster and more accurate estimate. Clear photos of the glass, approximate width and height, location, and your main goal — heat reduction, privacy, safety, anti-graffiti, decorative, or smart film — are usually enough to start. For larger or more complex projects, we may recommend an in-person visit.'],
+  ['Do I need photos and measurements for an estimate?', 'Yes. Photos and rough measurements help us provide a faster and more accurate estimate. Clear photos of the glass, approximate width and height, location, and your main goal (heat reduction, privacy, safety, anti-graffiti, decorative, or smart film) are usually enough to start. For larger or more complex projects, we may recommend an in-person visit.'],
 ]
 
 // The before/after slider is a fixed 4/3 box that spans the content column.
@@ -191,7 +191,7 @@ const renderCertifications = () =>
 const estimateChecklist = [
   'Send photos, measurements, and your main goal.',
   "We'll confirm details and recommend the best film for your needs.",
-  'Get your estimate quickly and move forward with confidence.',
+  'Get your estimate and review the options.',
 ]
 
 const renderEstimateChecklist = () =>
@@ -434,7 +434,7 @@ document.querySelector('#app').innerHTML = `
       <section class="before-after-section" aria-label="Before and after">
         <div class="ba-inner">
           <div class="section-heading" style="text-align:center;margin-bottom:2.5rem;">
-            <p class="eyebrow">Transformation</p>
+            <p class="eyebrow">Before and after</p>
             <h2>See the difference window film makes.</h2>
             <p>Drag the slider to compare. Use arrows to see more projects.</p>
           </div>
@@ -555,7 +555,7 @@ document.querySelector('#app').innerHTML = `
           </div>
           <div class="card-grid two-up compact-grid">
             <article class="service-card"><h3>Heat reduction</h3><p>Cooler rooms and less afternoon discomfort.</p></article>
-            <article class="service-card"><h3>Privacy</h3><p>Cleaner privacy without heavy coverings.</p></article>
+            <article class="service-card"><h3>Privacy</h3><p>Privacy without heavy coverings.</p></article>
             <article class="service-card"><h3>UV protection</h3><p>Help protect floors, finishes and furniture.</p></article>
             <article class="service-card"><h3>Comfort</h3><p>Reduce glare on TVs, desks and everyday living spaces.</p></article>
           </div>
@@ -576,7 +576,7 @@ document.querySelector('#app').innerHTML = `
               <a class="button button-primary inline-cta" href="/commercial-window-film-los-angeles.html">Commercial Window Film in Los Angeles</a>
             </div>
             <div class="card-grid two-up compact-grid">
-              <article class="service-card"><h3>Storefront protection</h3><p>Stronger presentation and anti-graffiti solutions.</p></article>
+              <article class="service-card"><h3>Storefront protection</h3><p>Anti-graffiti protection for storefront glass.</p></article>
               <article class="service-card"><h3>Office privacy</h3><p>Conference rooms, interior glass, and work zones.</p></article>
               <article class="service-card"><h3>Safety film</h3><p>Help hold glass together after impact or breakage.</p></article>
               <article class="service-card"><h3>Consistent appearance</h3><p>A clean, consistent finish across the storefront.</p></article>
@@ -590,7 +590,7 @@ document.querySelector('#app').innerHTML = `
         <div class="process-panel">
           <div class="section-heading">
             <p class="eyebrow">Process</p>
-            <h2>Simple, fast, and clean from first message to final installation.</h2>
+            <h2>From your first message to installation</h2>
           </div>
           <div class="steps">
             ${renderSteps()}
@@ -1018,7 +1018,7 @@ async function loadInstagramFeed() {
       // Update heading
       const h2 = grid.closest('.projects-panel')?.querySelector('h2')
       const eyebrow = grid.closest('.projects-panel')?.querySelector('.eyebrow')
-      if (h2) h2.textContent = 'Our Work — By Service Type'
+      if (h2) h2.textContent = 'Our Work by Service Type'
       if (eyebrow) eyebrow.textContent = 'Featured Projects'
     } else {
       // Plain feed. Prefer what the store already gave us; the Instagram list
