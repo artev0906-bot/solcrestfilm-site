@@ -179,7 +179,7 @@ const servicePages = [
       [
         'Restaurants',
         'Afternoon sun on dining areas, glare at window seats, and entry glass in constant use. Work is usually scheduled outside service hours.',
-        { href: '/residential-window-film-los-angeles.html', label: 'Solar Control Film →' },
+        { href: '#contact', label: 'Get a Restaurant Tint Estimate →' },
       ],
       [
         'Schools',
