@@ -1,5 +1,6 @@
 import { leadAttribution } from './website-attribution.js'
 import './style.css'
+import './about.css'
 import { icon } from './icons.js'
 import { mountChatWidget } from './chat-widget.js'
 import { smsConsentFields, mountSmsConsent } from './sms-consent.js'
@@ -25,7 +26,7 @@ const serviceMenuItems = [
 
 // The hero photo shares the split grid with the copy; the content photos below
 // take the wider of the two columns.
-const HERO_SIZES = '(max-width: 900px) 92vw, 40vw'
+const HERO_SIZES = '(max-width: 760px) 92vw, (max-width: 1300px) 50vw, 650px'
 const CONTENT_SIZES = '(max-width: 900px) 92vw, 42vw'
 
 // Every service page linked from the body copy, not just from the nav
@@ -138,7 +139,7 @@ const serviceSelectOptions = serviceOptions
   .join('')
 
 document.querySelector('#app').innerHTML = `
-  <div class="site-shell service-page-shell">
+  <div class="site-shell service-page-shell about-page">
     <header class="topbar" id="topbar">
       <a class="brand" href="/" aria-label="Solcrest Film Co home">
         <img
@@ -182,178 +183,109 @@ document.querySelector('#app').innerHTML = `
         <span aria-current="page">About</span>
       </nav>
 
-      <section class="section service-hero service-hero-split">
-        <div class="service-hero-copy">
-          <p class="eyebrow">Los Angeles Window Film Company</p>
-          <h1>About Solcrest Film Co</h1>
-          <p class="hero-text service-hero-text">
-            Solcrest Film Co LLC installs architectural window film across Los Angeles and surrounding areas: solar control, privacy, safety, anti-graffiti and switchable film for homes and commercial property.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Get a Fast Estimate</a>
-            <a class="button button-secondary" href="${business.phoneHref}">Call / Text Now</a>
+      <section class="about-intro" aria-labelledby="about-title">
+        <div class="about-intro-copy">
+          <p class="eyebrow">Los Angeles · Orange County</p>
+          <h1 id="about-title">About Solcrest<br class="about-desktop-break" /> Film</h1>
+          <p class="about-lead">Architectural window film for homes and businesses, installed with care by a local, owner-operated team.</p>
+          <div class="about-action-row">
+            <a class="button button-primary" href="#contact">Get an Estimate</a>
+            <a class="about-call" href="${business.phoneHref}">Call / Text Now <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <img
-          class="service-hero-photo"
-          src="/artem-window-film-installation-960.jpg"
-          srcset="/artem-window-film-installation-560.jpg 560w, /artem-window-film-installation-960.jpg 960w, /artem-window-film-installation-1440.jpg 1440w"
-          sizes="${HERO_SIZES}"
-          alt="Artem applying window film to storefront glass"
-          fetchpriority="high"
-          decoding="async"
-          width="1440"
-          height="810"
-        />
-      </section>
-
-      <section class="section info-block-section" id="artem">
-        <div class="section-heading">
-          <p class="eyebrow">The installer</p>
-          <h2>Meet Artem, owner and installer</h2>
-        </div>
-        <p class="info-block-intro">
-          I’m Artem, the owner of Solcrest Film. I started installing window film in 2015. I’ve worked on more than 1,000 projects, from residential windows to storefronts and panoramic glass. Today we work throughout Los Angeles and Orange County.
-        </p>
-        <p class="info-block-intro">
-          I look at the type of glass and what the customer needs before recommending film. A room that gets too hot, a partition that needs privacy and a storefront that needs glass protection call for different products.
-        </p>
-        <p class="info-block-intro">
-          Here are a few examples of our work: <a href="/clear-window-film-upstairs-room.html">clear solar film in an upstairs room</a>, <a href="/panoramic-window-film-home.html">security film on panoramic windows</a>, and <a href="/hollywood-storefront-glass-restoration.html">storefront glass restoration in Hollywood</a>.
-        </p>
-      </section>
-
-      <section class="section">
-        <div class="section-heading">
-          <p class="eyebrow">Services</p>
-          <h2>What we install</h2>
-        </div>
-        <div class="card-grid two-up">
-          ${serviceCards
-            .map(
-              ([title, body, href]) => `
-                <article class="service-card">
-                  <h3>${title}</h3>
-                  <p>${body}</p>
-                  <p class="card-link"><a href="${href}">${title} →</a></p>
-                </article>
-              `,
-            )
-            .join('')}
+        <figure class="about-hero-figure">
+          <img
+            src="/artem-window-film-installation-960.jpg"
+            srcset="/artem-window-film-installation-560.jpg 560w, /artem-window-film-installation-960.jpg 960w, /artem-window-film-installation-1440.jpg 1440w"
+            sizes="${HERO_SIZES}"
+            alt="Artem applying window film to storefront glass"
+            fetchpriority="high"
+            decoding="async"
+            width="1440" height="810"
+          />
+          <figcaption><strong>Artem</strong><span>Owner &amp; window film installer</span></figcaption>
+        </figure>
+        <div class="about-facts" aria-label="Our experience">
+          <div><strong>Since 2015</strong><span>Window film installation</span></div>
+          <div><strong>1,000+</strong><span>Projects completed</span></div>
+          <div><strong>Local</strong><span>Los Angeles &amp; Orange County</span></div>
         </div>
       </section>
 
-      <section class="section split-section about-split">
+      <section class="about-editorial about-profile" id="artem">
         <div>
-          <p class="eyebrow">Homes</p>
-          <h2>Residential work</h2>
-          <p class="info-block-intro">
-            Most residential projects start with a room that is too hot in the afternoon, glare on a screen, a window someone can see straight into, or floors and furniture fading in the sun. Many residential projects can be completed within a day, depending on the number of windows, access and installation conditions. Furniture and floors are protected, and we explain curing and aftercare before we leave.
-          </p>
-          <p class="card-link"><a href="/residential-window-film-los-angeles.html">Residential Window Film →</a></p>
+          <p class="eyebrow">Meet the owner</p>
+          <h2>I'm Artem.</h2>
+          <p class="about-subhead">Owner and installer, Solcrest Film</p>
         </div>
-        <img
-          class="about-photo"
-          src="/residential-project-1.jpg"
-          srcset="/residential-project-1-560.jpg 560w, /residential-project-1.jpg 1000w"
-          sizes="${CONTENT_SIZES}"
-          alt="Solar control film installed on the sliding glass doors of a Los Angeles home"
-          loading="lazy"
-          decoding="async"
-          width="1000"
-          height="714"
-        />
+        <div class="about-prose">
+          <p>I started installing window film in 2015. I've worked on more than 1,000 projects, from residential windows to storefronts and panoramic glass.</p>
+          <p>I look at the type of glass and what the customer needs before recommending film. A room that gets too hot, a partition that needs privacy and a storefront that needs glass protection call for different products.</p>
+          <a class="about-text-link" href="/our-work.html">See our work <span aria-hidden="true">↗</span></a>
+        </div>
       </section>
 
-      <section class="section split-section about-split">
-        <div>
-          <p class="eyebrow">Commercial property</p>
-          <h2>Commercial work</h2>
-          <p class="info-block-intro">
-            Commercial glazing rarely has one answer. Perimeter glass, meeting rooms, entry doors and street-level frontage each carry their own problem, and the specification is built area by area. Work is planned around how the building operates, including outside business hours or in phases on larger buildings.
-          </p>
-          <p class="card-link"><a href="/commercial-window-film-los-angeles.html">Commercial Window Film →</a></p>
+      <section class="about-editorial about-projects" aria-labelledby="about-project-title">
+        <div class="about-section-head">
+          <div><p class="eyebrow">Homes &amp; commercial properties</p><h2 id="about-project-title">Our work, on real glass.</h2></div>
+          <a class="about-text-link" href="/our-work.html">View all projects <span aria-hidden="true">↗</span></a>
         </div>
-        <img
-          class="about-photo"
-          src="/commercial-project-1.jpg"
-          srcset="/commercial-project-1-560.jpg 560w, /commercial-project-1.jpg 1000w"
-          sizes="${CONTENT_SIZES}"
-          alt="Solar control film installed across the windows of a two-story office building in the Los Angeles area"
-          loading="lazy"
-          decoding="async"
-          width="1000"
-          height="750"
-        />
+        <div class="about-project-grid">
+          <article class="about-project">
+            <img src="/residential-project-1.jpg" srcset="/residential-project-1-560.jpg 560w, /residential-project-1.jpg 1000w"
+              sizes="${CONTENT_SIZES}" alt="Solar control film on sliding glass doors of a Los Angeles home" loading="lazy" decoding="async" width="1000" height="714" />
+            <div class="about-project-copy">
+              <p class="eyebrow">Residential</p><h3>More comfortable homes</h3>
+              <p>Heat, glare, privacy and fading. Many home projects can be completed in a day, depending on access and the number of windows.</p>
+              <a class="about-text-link" href="/residential-window-film-los-angeles.html">Residential window film <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="about-project">
+            <img src="/commercial-project-1.jpg" srcset="/commercial-project-1-560.jpg 560w, /commercial-project-1.jpg 1000w"
+              sizes="${CONTENT_SIZES}" alt="Solar control film on the windows of a two-story office building" loading="lazy" decoding="async" width="1000" height="750" />
+            <div class="about-project-copy">
+              <p class="eyebrow">Commercial</p><h3>Film selected for each space</h3>
+              <p>Offices, shops, restaurants and storefronts. We plan work around building operations, including after hours or in phases.</p>
+              <a class="about-text-link" href="/commercial-window-film-los-angeles.html">Commercial window film <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="about-case-links">
+          <span>Project stories</span>
+          <a href="/clear-window-film-upstairs-room.html">Clear solar film in an upstairs room ↗</a>
+          <a href="/panoramic-window-film-home.html">Security film on panoramic windows ↗</a>
+          <a href="/hollywood-storefront-glass-restoration.html">Storefront restoration in Hollywood ↗</a>
+        </div>
       </section>
 
-      <section class="section split-section about-split">
-        <div>
-          <p class="eyebrow">Process</p>
-          <h2>How a project runs</h2>
-          <div class="luxury-list about-process-list">
-            ${processSteps
-              .map(
-                ([title, body], index) => `
-                  <div>
-                    <strong><span class="process-step-num">${index + 1}.</span> ${title}</strong>
-                    <span>${body}</span>
-                  </div>
-                `,
-              )
-              .join('')}
-          </div>
+      <section class="about-editorial about-services" aria-labelledby="about-service-title">
+        <div><p class="eyebrow">Services</p><h2 id="about-service-title">One team.<br />Different films.</h2><p class="about-prose">The right choice depends on the glass, the conditions and what you want the film to do.</p></div>
+        <div class="about-service-list">
+          ${serviceCards.slice(2).map(([title, body, href]) => `
+            <article><a href="${href}"><h3>${title}</h3><span aria-hidden="true">↗</span></a><p>${body}</p></article>
+          `).join('')}
         </div>
-        <img
-          class="about-photo"
-          src="/antigraffiti-project-1.jpg"
-          srcset="/antigraffiti-project-1-560.jpg 560w, /antigraffiti-project-1.jpg 1000w"
-          sizes="${CONTENT_SIZES}"
-          alt="Installer applying protective film to commercial storefront glass in Los Angeles"
-          loading="lazy"
-          decoding="async"
-          width="1000"
-          height="752"
-        />
       </section>
 
-      <section class="section benefits-section">
-        <div class="section-heading">
-          <p class="eyebrow">Why Solcrest</p>
-          <h2>What you can expect</h2>
+      <section class="about-editorial about-process" aria-labelledby="about-process-title">
+        <div class="about-section-head"><div><p class="eyebrow">From estimate to installation</p><h2 id="about-process-title">How a project runs.</h2></div></div>
+        <div class="about-process-grid">
+          ${processSteps.map(([title, body], index) => `
+            <article><span class="about-step-number">0${index+1}</span><h3>${title}</h3><p>${body}</p></article>
+          `).join('')}
         </div>
-        <ul class="benefits-list">
-          ${reasons.map((item) => `<li>${item}</li>`).join('')}
-        </ul>
       </section>
 
-      <section class="section info-block-section">
-        <div class="section-heading">
-          <p class="eyebrow">For business accounts</p>
-          <h2>Working with businesses</h2>
+      <section class="about-editorial about-details" aria-label="Business information and service areas">
+        <div><p class="eyebrow">Business accounts</p><h2>Working with businesses</h2>
+          <p>Official invoices and a W-9 are available upon request. Work can be scheduled outside normal business hours, and larger projects can be completed in phases.</p>
+          <a class="about-text-link" href="/commercial-window-film-los-angeles.html">Commercial window film ↗</a>
         </div>
-        <p class="info-block-intro">
-          Commercial work comes with paperwork and scheduling constraints that residential work does not. Both are handled as part of the job rather than left to the end.
-        </p>
-        <ul class="info-block-list">
-          <li>Official invoices are available.</li>
-          <li>A W-9 is available upon request.</li>
-          <li>Work can be scheduled outside normal business hours.</li>
-          <li>Larger projects can be completed in phases.</li>
-        </ul>
-        <p class="info-block-link"><a href="/commercial-window-film-los-angeles.html">See Commercial Window Film →</a></p>
-      </section>
-
-      <section class="section service-areas-note">
-        <div class="section-heading">
-          <p class="eyebrow">Where we work</p>
-          <h2>Los Angeles and surrounding areas</h2>
+        <div><p class="eyebrow">Service area</p><h2>Los Angeles &amp; beyond</h2>
+          <p>Serving Los Angeles and surrounding areas, including:</p>
+          <ul class="about-area-list">${serviceAreas.map((area) => `<li>${area}</li>`).join('')}</ul>
+          <p>Outside this list? Send us your ZIP code and we’ll confirm.</p>
         </div>
-        <p>We travel throughout Los Angeles and the surrounding areas, including:</p>
-        <ul class="benefits-list about-areas-list">
-          ${serviceAreas.map((area) => `<li>${area}</li>`).join('')}
-        </ul>
-        <p>If your property is outside this list, send the details anyway and we will tell you whether we can reach it.</p>
       </section>
 
       <section class="section contact-section contact-section-form" id="contact">
