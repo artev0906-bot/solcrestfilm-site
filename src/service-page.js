@@ -85,6 +85,7 @@ const servicePages = [
     ],
     projectsTitle: 'Recent Residential Window Film Projects',
     caseStudyLink: { href: '/clear-window-film-upstairs-room.html', label: 'See how clear solar-control film preserves daylight in a sun-filled upstairs room' },
+    guideLink: { href: '/window-film-interior-fading.html', label: 'How window film helps slow interior fading' },
     projects: [
       {
         img: '/residential-project-1.jpg',
@@ -371,6 +372,7 @@ const servicePages = [
     ],
     projectsTitle: 'Recent Safety & Security Film Projects',
     caseStudyLink: { href: '/panoramic-window-film-home.html', label: 'See a real home with reflective 8-mil security film on panoramic glass' },
+    guideLink: { href: '/safety-security-film-backyard-windows-patio-doors.html', label: 'Safety film for backyard windows and patio doors' },
     projects: [
       {
         img: '/safety-project-1.jpg',
@@ -1325,6 +1327,7 @@ const projectsSection = page.projects
         </div>
         ${page.projectsNote ? `<p class="projects-note">${page.projectsNote}</p>` : ''}
         ${page.caseStudyLink ? `<p class="projects-note"><a href="${page.caseStudyLink.href}">${page.caseStudyLink.label} →</a></p>` : ''}
+        ${page.guideLink ? `<p class="projects-note"><a href="${page.guideLink.href}">${page.guideLink.label} →</a></p>` : ''}
       </section>
     `
   : ''
