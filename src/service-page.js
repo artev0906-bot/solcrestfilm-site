@@ -422,6 +422,7 @@ const servicePages = [
     formIntro:
       'Send photos of the glass and frames, approximate measurements and your ZIP code. We’ll recommend a film thickness and let you know whether an attachment system is worth adding.',
     serviceOptions: [
+      'Safety & Security',
       '8 Mil Safety Film',
       '12 Mil Safety Film',
       '16 Mil Safety Film',
@@ -1540,7 +1541,7 @@ document.querySelector('#app').innerHTML = `
           <p class="eyebrow">Next step</p>
           <h2>${page.formIntro ? 'Not sure which film you need?' : 'Request an estimate for this service.'}</h2>
           <p>
-            ${page.formIntro ?? 'Send your ZIP, service type, measurements and photos if you have them. Leave either a phone number or an email so we can get back to you.'}
+            ${page.formIntro ?? 'Share what you’d like to improve. Include measurements, photos or your ZIP if you have them. Leave either a phone number or an email so we can get back to you.'}
           </p>
           <div class="contact-block">
             <a href="${business.phoneHref}">${business.phoneDisplay}</a>
@@ -1576,8 +1577,8 @@ document.querySelector('#app').innerHTML = `
               <input type="email" name="Email" autocomplete="email" />
             </label>
             <label>
-              ZIP Code
-              <input type="text" name="ZIP" autocomplete="postal-code" required />
+              ZIP Code (optional)
+              <input type="text" name="ZIP" autocomplete="postal-code" />
             </label>
           </div>
 
@@ -1680,6 +1681,16 @@ const menuToggle = document.querySelector('.menu-toggle')
 const navShell = document.querySelector('.nav-shell')
 const dropdownToggle = document.querySelector('.nav-dropdown-toggle')
 const contactForm = document.querySelector('#contact-form')
+// Project links carry only known service keys. Keep the field editable.
+const serviceFromProject = new Map([
+  ['solar', 'Heat Control'],
+  ['safety', 'Safety & Security'],
+]).get(new URLSearchParams(window.location.search).get('service'))
+const serviceField = contactForm?.querySelector('select[name="Service"]')
+if (serviceFromProject && serviceField) {
+  const option = Array.from(serviceField.options).find((item) => item.value === serviceFromProject)
+  if (option) option.selected = true
+}
 const formStatus = document.querySelector('#form-status')
 const replyToField = contactForm?.querySelector('input[name="_replyto"]')
 const fileUploadInput = contactForm?.querySelector('.file-upload-input')

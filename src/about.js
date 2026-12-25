@@ -87,21 +87,12 @@ const processSteps = [
   ],
   [
     'Installation',
-    'Glass is prepared and the film is applied. Many homes and smaller commercial projects can be completed within a day, depending on the number of openings, access and project scope.',
+    'I protect the area, clean the glass right up to the frame, and trim the film to fit each pane. After I squeegee out the mounting solution, I check the corners and edges before I move on.',
   ],
   [
     'Curing and aftercare',
     'Film cures over days to a few weeks depending on thickness and weather. Some haze during that period is normal, and we explain what to expect and how to clean the glass afterwards.',
   ],
-]
-
-const reasons = [
-  '15+ years of hands-on experience',
-  'Owner-operated',
-  'Professional architectural film systems',
-  'Clean, precise installation',
-  'Residential and commercial',
-  'Fast, detailed estimates',
 ]
 
 const serviceAreas = [
@@ -184,13 +175,13 @@ document.querySelector('#app').innerHTML = `
 
       <section class="section service-hero service-hero-split">
         <div class="service-hero-copy">
-          <p class="eyebrow">Los Angeles Window Film Company</p>
-          <h1>About Solcrest Film Co</h1>
+          <p class="eyebrow">Solcrest Film Co · Los Angeles &amp; Orange County</p>
+          <h1>What do you want to change about your windows?</h1>
           <p class="hero-text service-hero-text">
-            Solcrest Film Co LLC installs architectural window film across Los Angeles and surrounding areas — solar control, privacy, safety, anti-graffiti and switchable film for homes and commercial property.
+            I’m Artem, the founder and installer at Solcrest Film Co. Maybe the room gets too hot by three, or people on the sidewalk can see right through your storefront. Tell me what bothers you about the glass and what you want to keep.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Get a Fast Estimate</a>
+            <a class="button button-primary" href="#contact">Get an Estimate</a>
             <a class="button button-secondary" href="${business.phoneHref}">Call / Text Now</a>
           </div>
         </div>
@@ -207,19 +198,19 @@ document.querySelector('#app').innerHTML = `
         />
       </section>
 
-      <section class="section info-block-section">
+      <section class="section info-block-section" id="artem">
         <div class="section-heading">
-          <p class="eyebrow">The company</p>
-          <h2>An owner-operated window film company in Los Angeles</h2>
+          <p class="eyebrow">How I choose a film</p>
+          <h2>The corner windows were the best part of the room</h2>
         </div>
         <p class="info-block-intro">
-          Solcrest Film Co LLC is a window film installation company registered in California and working throughout Los Angeles and the surrounding areas. The company is owner-operated, and every project is managed with direct accountability from estimate through installation.
+          In one upstairs bedroom, the homeowners wanted less heat from the sun and less exposure on the wood floor and furniture. They also wanted the room to stay bright. I installed a clear solar-control film so they could keep the daylight and the view.
         </p>
         <p class="info-block-intro">
-          We match the film to the glass and the job. That can mean reducing afternoon glare at home, adding privacy to an office, or protecting a storefront. We work with quality American window films and select the right option for each project.
+          For a room like this, I compare two numbers: how much solar heat the film rejects and how much daylight it lets through. A film can be nearly clear and still help with heat. If glare is the bigger issue, I might show you a darker sample so you can see what you’d be giving up.
         </p>
         <p class="info-block-intro">
-          Behind that is 15+ years of hands-on experience with architectural window film — on single panes and full frontages, on new glazing and on glass that has already been through a previous installation.
+          I’ve spent more than 10 years fitting film to real windows, from a single pane to an entire storefront. <a href="/clear-window-film-upstairs-room.html">Watch how I installed the film in this room.</a>
         </p>
       </section>
 
@@ -319,12 +310,10 @@ document.querySelector('#app').innerHTML = `
 
       <section class="section benefits-section">
         <div class="section-heading">
-          <p class="eyebrow">Why Solcrest</p>
-          <h2>Built around clean execution and direct accountability</h2>
+          <p class="eyebrow">Film and warranty</p>
+          <h2>What goes on your glass, and what’s covered</h2>
         </div>
-        <ul class="benefits-list">
-          ${reasons.map((item) => `<li>${item}</li>`).join('')}
-        </ul>
+        <p class="info-block-intro">I work with U.S.-made window films. Select films carry a limited manufacturer’s warranty of 10 years or longer when the installation meets the manufacturer’s requirements. Before we start, I’ll tell you what’s covered for your film and whether the terms differ for an exterior installation.</p>
       </section>
 
       <section class="section info-block-section">
