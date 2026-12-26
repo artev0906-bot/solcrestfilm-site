@@ -39,10 +39,10 @@ const servicePages = [
     file: 'residential-window-film-los-angeles.html',
     eyebrow: 'Window Film for Homes',
     breadcrumb: 'Residential Window Film',
-    title: 'Residential Window Film in Los Angeles',
+    title: 'Home Window Tinting & Window Film in Los Angeles',
     serviceType: 'Residential window film installation',
     description:
-      'Reduce heat, glare, UV exposure and privacy issues for homes, bedrooms, bathrooms and living spaces across Los Angeles.',
+      'Window tinting for home windows, sliding glass doors and skylights in Los Angeles and Orange County. Choose film to reduce heat, TV glare and UV exposure or add daytime privacy.',
     heroImage: {
       src: '/residential-hero.jpg',
       w: 1000,
@@ -119,6 +119,7 @@ const servicePages = [
     ],
     faqTitle: 'Residential window film questions',
     faq: [
+      ['How much does home window tinting cost?', 'It depends on the glass area, number of panes, film type and installation access. Send photos, approximate measurements and your ZIP code for an estimate. Small individual panes, old film removal and difficult access can affect the cost.'],
       ['Will residential window film make my home dark?', 'Not necessarily. Light nano-ceramic films reduce heat and UV with very little visible darkening. Darker films are available when maximum glare control is the goal — we help you pick the light level that fits each room.'],
       ['Does privacy film work at night?', 'Daytime reflective privacy film depends on it being brighter outside than inside, so its effect reverses at night with interior lights on. For privacy day and night, frosted or decorative film is the more reliable choice.'],
       ['Can window film damage dual-pane glass?', 'The wrong film on dual-pane (insulated) glass can create thermal stress. We check your glass type first and only install films rated for it, which is one of the main reasons to use a professional installer.'],
@@ -130,7 +131,7 @@ const servicePages = [
     ],
     areasTitle: 'Residential Window Film Service Areas',
     areasNote:
-      'We serve Los Angeles and surrounding communities, including Beverly Hills, Glendale, Burbank, Woodland Hills, West Hills and Porter Ranch.',
+      'We serve Los Angeles and Orange County, including Beverly Hills, Glendale, Burbank, Woodland Hills, West Hills and Porter Ranch. Send your ZIP code to confirm service for your property.',
     formIntro:
       'Send photos, approximate measurements and your ZIP code. We’ll recommend suitable options based on heat, privacy, appearance and glass type.',
     serviceOptions: [
