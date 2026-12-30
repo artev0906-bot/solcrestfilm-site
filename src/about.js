@@ -96,7 +96,7 @@ const processSteps = [
 ]
 
 const reasons = [
-  '15+ years of hands-on experience',
+  'Hands-on experience since 2015',
   'Owner-operated',
   'Professional architectural film systems',
   'Clean, precise installation',
@@ -169,7 +169,7 @@ document.querySelector('#app').innerHTML = `
           <a href="#contact">Contact</a>
         </nav>
         <div class="nav-actions">
-          <a class="nav-cta nav-cta-secondary" href="${business.phoneHref}">Call / Text Now</a>
+          <a class="nav-cta nav-cta-secondary" href="${business.phoneHref}">Call Now</a>
           <a class="nav-cta" href="#contact">Get Estimate</a>
         </div>
       </div>
@@ -182,28 +182,30 @@ document.querySelector('#app').innerHTML = `
         <span aria-current="page">About</span>
       </nav>
 
-      <section class="section service-hero service-hero-split">
+      <section class="section service-hero service-hero-split about-hero">
         <div class="service-hero-copy">
-          <p class="eyebrow">Los Angeles Window Film Company</p>
-          <h1>About Solcrest Film Co</h1>
+          <p class="eyebrow">About Solcrest Film</p>
+          <h1>Window Film Expertise Since 2015</h1>
           <p class="hero-text service-hero-text">
-            Solcrest Film Co LLC installs architectural window film across Los Angeles and surrounding areas — solar control, privacy, safety, anti-graffiti and switchable film for homes and commercial property.
+            Solcrest Film is an owner-operated architectural window film business serving homes and commercial properties across Los Angeles and Orange County. Our owner, Artem, has worked with window film since 2015.
           </p>
+          <div class="about-hero-facts"><div><strong>2015</strong><span>Entered the trade</span></div><div><strong>1,000+</strong><span>Projects completed by our owner</span></div></div>
           <div class="hero-actions">
             <a class="button button-primary" href="#contact">Get a Fast Estimate</a>
-            <a class="button button-secondary" href="${business.phoneHref}">Call / Text Now</a>
+            <a class="button button-secondary" href="${business.textHref}">Text Us Window Photos</a>
           </div>
+          <p class="about-hero-work"><a href="/our-work.html">View our completed projects →</a></p>
         </div>
         <img
           class="service-hero-photo"
-          src="/hero-building-sunset-960.jpg"
-          srcset="/hero-building-sunset-560.jpg 560w, /hero-building-sunset-960.jpg 960w, /hero-building-sunset-1440.jpg 1440w, /hero-building-sunset.jpg 2400w"
+          src="/antigraffiti-project-1.jpg"
+          srcset="/antigraffiti-project-1-560.jpg 560w, /antigraffiti-project-1.jpg 1000w"
           sizes="${HERO_SIZES}"
-          alt="Sunlit glass frontage of a Los Angeles building at dusk"
+          alt="Window film installer applying protective film to storefront glass"
           fetchpriority="high"
           decoding="async"
-          width="2400"
-          height="1350"
+          width="1000"
+          height="752"
         />
       </section>
 
@@ -219,28 +221,8 @@ document.querySelector('#app').innerHTML = `
           We match the film to the glass and the job. That can mean reducing afternoon glare at home, adding privacy to an office, or protecting a storefront. We work with quality American window films and select the right option for each project.
         </p>
         <p class="info-block-intro">
-          Behind that is 15+ years of hands-on experience with architectural window film — on single panes and full frontages, on new glazing and on glass that has already been through a previous installation.
+          Our experience includes single panes, full storefronts, sliding doors, skylights and replacing old window film. Explore our project photos to see the range of finished work.
         </p>
-      </section>
-
-      <section class="section">
-        <div class="section-heading">
-          <p class="eyebrow">Services</p>
-          <h2>What we install</h2>
-        </div>
-        <div class="card-grid two-up">
-          ${serviceCards
-            .map(
-              ([title, body, href]) => `
-                <article class="service-card">
-                  <h3>${title}</h3>
-                  <p>${body}</p>
-                  <p class="card-link"><a href="${href}">${title} →</a></p>
-                </article>
-              `,
-            )
-            .join('')}
-        </div>
       </section>
 
       <section class="section split-section about-split">
@@ -287,6 +269,26 @@ document.querySelector('#app').innerHTML = `
         />
       </section>
 
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>What we install</h2>
+        </div>
+        <div class="card-grid two-up">
+          ${serviceCards
+            .map(
+              ([title, body, href]) => `
+                <article class="service-card">
+                  <h3>${title}</h3>
+                  <p>${body}</p>
+                  <p class="card-link"><a href="${href}">${title} →</a></p>
+                </article>
+              `,
+            )
+            .join('')}
+        </div>
+      </section>
+
       <section class="section split-section about-split">
         <div>
           <p class="eyebrow">Process</p>
@@ -306,10 +308,10 @@ document.querySelector('#app').innerHTML = `
         </div>
         <img
           class="about-photo"
-          src="/antigraffiti-project-1.jpg"
-          srcset="/antigraffiti-project-1-560.jpg 560w, /antigraffiti-project-1.jpg 1000w"
+          src="/storefront-project-2.jpg"
+          srcset="/storefront-project-2-560.jpg 560w, /storefront-project-2.jpg 1000w"
           sizes="${CONTENT_SIZES}"
-          alt="Installer applying protective film to commercial storefront glass in Los Angeles"
+          alt="Finished reflective window film on a commercial storefront"
           loading="lazy"
           decoding="async"
           width="1000"
@@ -365,6 +367,7 @@ document.querySelector('#app').innerHTML = `
           </p>
           <div class="contact-block">
             <a href="${business.phoneHref}">${business.phoneDisplay}</a>
+            <a href="${business.textHref}">Text window photos</a>
             <a href="mailto:${business.email}">${business.email}</a>
             <a class="text-link" href="/">Back to Homepage</a>
           </div>
