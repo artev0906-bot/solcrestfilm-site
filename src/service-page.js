@@ -659,8 +659,8 @@ const servicePages = [
     ],
     faqTitle: 'Decorative & privacy film questions',
     faq: [
-      ['Does frosted privacy film work at night?', 'Yes. Unlike reflective daytime privacy film, frosted and other opaque decorative films diffuse the glass itself, so they obscure the view in both directions regardless of the lighting.'],
-      ['Will frosted film make the room dark?', 'No. Frosted film scatters light rather than blocking it, so rooms stay bright while the view through the glass is obscured. Blackout and whiteout films are the ones that stop light.'],
+      ['Does frosted privacy film work at night?', 'Yes. Frosted film obscures the view in both directions, unlike reflective daytime privacy film. The level of privacy depends on the film, lighting and distance from the glass; close silhouettes can still be visible.'],
+      ['Will frosted film make the room dark?', 'Not necessarily. Frosted films diffuse daylight, and the amount of light depends on the film. If you need to block light completely, choose a product with verified 0% visible light transmission. Some white privacy films still let light through.'],
       ['Can I still see out through decorative film?', 'Not with frosted, whiteout or blackout film — they obscure the view both ways. Gradient film keeps part of the glass clear, so you keep a view above or below the frosted band.'],
       ['Can you cut a logo or custom design into the film?', 'Yes. Logos, lettering, bands and patterns can be cut from frosted or coloured film, and full-colour graphics can be printed. Send artwork and we will confirm what works at your glass size.'],
       ['Can decorative film go on shower glass?', 'Yes, and it is a common request. We use films suited to wet areas and apply them to the dry outer face of the glass where the layout allows.'],
