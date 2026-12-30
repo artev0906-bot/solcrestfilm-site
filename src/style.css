@@ -4429,3 +4429,26 @@ a.chooser-pick:focus-visible {
   border-color: var(--accent-gold);
   box-shadow: 0 0 0 2px rgba(169, 120, 53, 0.35);
 }
+
+/* About: a focused introduction using existing brand colors and job photography. */
+.about-hero {
+  background: #1c1a17;
+  color: #f6f2ea;
+  border-color: rgba(216, 192, 154, .32);
+}
+.about-hero h1 { color: #fffaf0; }
+.about-hero .eyebrow { color: #d8c09a; }
+.about-hero .service-hero-text { color: #e5e0d6; }
+.about-hero .button-secondary { color: #fffaf0; border-color: #d8c09a; }
+.about-hero .button-secondary:hover { background: rgba(216, 192, 154, .12); }
+.about-hero-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+.about-hero-facts > div { border-top: 1px solid rgba(216, 192, 154, .36); padding-top: 12px; display: grid; gap: 4px; }
+.about-hero-facts strong { color: #dfbd83; font: 600 clamp(1.7rem, 4vw, 2.5rem)/1.15 var(--font-serif); }
+.about-hero-facts span { color: #e5e0d6; font-size: .87rem; }
+.about-hero-work { margin: 16px 0 0; }
+.about-hero-work a { color: #e3c998; text-decoration: underline; text-underline-offset: 4px; }
+.about-hero .service-hero-photo { border-color: rgba(216, 192, 154, .32); }
+@media (max-width: 520px) {
+  .about-hero-facts { gap: 12px; }
+  .about-hero .hero-actions .button { width: 100%; }
+}
