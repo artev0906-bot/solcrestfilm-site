@@ -147,10 +147,10 @@ const servicePages = [
   {
     file: 'commercial-window-film-los-angeles.html',
     eyebrow: 'Commercial Window Film',
-    title: 'Commercial Window Film in Los Angeles',
+    title: 'Commercial Window Tinting in Los Angeles',
     serviceType: 'Commercial window film installation',
     description:
-      'Window film for offices, retail, restaurants, schools, clinics and industrial buildings — solar control, privacy, safety and surface protection across commercial glazing.',
+      'Commercial window film and building window tinting for offices, storefronts, restaurants and other businesses in Los Angeles and Orange County. Reduce heat and glare, add privacy, or help protect existing glass.',
     layout: ['problems', 'filmTypes', 'chooser', 'info', 'benefits', 'projects', 'process', 'faq', 'areas'],
     heroImage: {
       src: '/commercial-hero.jpg',
@@ -205,11 +205,11 @@ const servicePages = [
     chooserHeadRight: 'Where to go next',
     chooser: [
       ['Heat and glare on staff and customers', 'Solar control film'],
-      ['Privacy in offices, clinics and meeting rooms', 'Decorative & privacy film'],
+      ['Privacy in offices, clinics and meeting rooms', 'Decorative & privacy film', '/decorative-privacy-window-film-los-angeles.html'],
       ['Privacy that switches on demand', 'Smart film', '/smart-film-installation-los-angeles.html'],
-      ['Broken glass and forced-entry concerns', 'Safety & security film'],
-      ['Scratching and tagging on street-level glass', 'Anti-graffiti film'],
-      ['Customer-facing frontage as a whole', 'Storefront protection'],
+      ['Broken glass and security concerns', 'Safety & security film', '/safety-security-window-film-los-angeles.html'],
+      ['Scratching and tagging on street-level glass', 'Anti-graffiti film', '/anti-graffiti-window-film-los-angeles.html'],
+      ['Customer-facing frontage as a whole', 'Storefront protection', '/storefront-window-protection-los-angeles.html'],
     ],
     infoBlocks: [
       {
@@ -247,7 +247,8 @@ const servicePages = [
       'More cost-effective than replacing glazing',
       'Work scheduled around operations',
     ],
-    projectsTitle: 'Recent Commercial Projects',
+    projectsTitle: 'Recent Commercial Window Film Projects',
+    caseStudyLink: { href: '/storefront-anti-graffiti-film-replacement.html', label: 'See a Los Angeles storefront film replacement project' },
     projects: [
       {
         img: '/commercial-project-1.jpg',
@@ -282,8 +283,9 @@ const servicePages = [
       ['Schedule around operations', 'Outside trading hours where needed, and split into phases on larger sites.'],
       ['Installation, curing and paperwork', 'Film is installed, curing guidance is given, and the invoice — plus a W-9 on request — follows.'],
     ],
-    faqTitle: 'Commercial window film questions',
+    faqTitle: 'Commercial window film and tinting questions',
     faq: [
+      ['How much does commercial window tinting cost in Los Angeles?', 'The estimate depends on the glass area, the film selected, access and whether old film needs to be removed. Send photos, approximate measurements, your ZIP code and operating hours. We can recommend options and prepare an estimate.'],
       ['Can you work outside business hours?', 'Yes. Evenings, early mornings and closed days are all workable, and for retail, restaurants and schools that is usually how it is done. Tell us your operating hours when you send photos and we will schedule around them.'],
       ['Do you provide an invoice and W-9?', 'Yes. Commercial work is invoiced to the business, and a W-9 is provided on request so your accounts team can set us up as a vendor. Scope and line items are agreed in the estimate before anything starts.'],
       ['Do we need landlord approval?', 'For leased premises, often yes — many leases cover alterations to the glazing. It is worth checking early, because approval can take longer than the installation. We can supply product details for the request.'],
@@ -297,7 +299,7 @@ const servicePages = [
     ],
     areasTitle: 'Commercial Window Film Service Areas',
     areasNote:
-      'We install commercial window film throughout Los Angeles and surrounding areas for offices, retail, restaurants, schools, clinics, and warehouse and industrial buildings.',
+      'We serve commercial properties in Los Angeles and Orange County, including office suites, retail storefronts, restaurants, schools, clinics and industrial buildings. Send the property ZIP code to confirm service availability.',
     formIntro:
       'Send photos of the glazing, a rough panel count and your ZIP code. Tell us the property type and your operating hours, and we will recommend a film for each area.',
     serviceOptions: [
@@ -314,10 +316,10 @@ const servicePages = [
   {
     file: 'safety-security-window-film-los-angeles.html',
     eyebrow: 'Safety & Security Film',
-    title: 'Safety & Security Window Film in Los Angeles',
+    title: 'Security & Safety Window Film in Los Angeles',
     serviceType: 'Safety and security window film installation',
     description:
-      'Strengthen vulnerable glass, help hold shattered glass together and add resistance against impact and forced-entry attempts.',
+      'Clear security and safety window film for existing windows, glass doors and commercial storefronts in Los Angeles and Orange County. Film helps hold broken glass together; a compatible security-film and attachment system can help delay forced entry.',
     heroImage: {
       src: '/safety-hero.jpg',
       w: 1000,
@@ -333,11 +335,11 @@ const servicePages = [
     ],
     filmTypesTitle: 'Safety Film Thickness Options',
     filmTypes: [
-      ['8 Mil Safety Film', 'A strong entry-level security film that holds shattered glass together and significantly increases the time and effort needed to break through the opening. A practical option for residential doors, accessible windows and lower-risk storefront applications.'],
-      ['12 Mil Safety Film', 'A heavier security film that provides greater resistance to repeated impact and is commonly recommended when forced-entry deterrence is the main goal. Suitable for storefronts, entry doors and exposed ground-floor glazing.'],
-      ['16 Mil Safety Film', 'A high-strength security film designed for projects that need more resistance to sustained impact and repeated forced-entry attempts. Often selected for higher-risk storefronts, commercial entries and vulnerable residential glass.', { href: '/storefront-window-protection-los-angeles.html', label: 'Storefront Window Film →' }],
-      ['21–24 Mil Security Film', 'The heaviest architectural security-film options for elevated protection requirements. These films provide the greatest resistance within the film system, but final performance depends heavily on the glass, frame condition and attachment system.'],
-      ['Clear Safety Film', 'Optically clear at any of the above thicknesses — the glass keeps its appearance and light level, with no tint or visible change.'],
+      ['8 Mil Safety Film', 'An option for glass fragment retention on residential doors, windows and storefront glass. Security performance depends on the specific film, glass, frame and attachment system.'],
+      ['12 Mil Safety Film', 'A thicker film option for projects with greater security requirements. We review the manufacturer’s specifications and the existing glass and frame before recommending a system.'],
+      ['16 Mil Safety Film', 'A thicker security-film option for commercial and residential glazing. Thickness is only one factor; the selected film and complete glazing system must be suitable for the intended use.', { href: '/storefront-window-protection-los-angeles.html', label: 'Storefront Window Film →' }],
+      ['21–24 Mil Security Film', 'Thicker architectural film options for projects with demanding protection requirements. Actual performance depends on the selected product, glass, frame and manufacturer-approved attachment system.'],
+      ['Clear Safety Film', 'Clear film is designed to preserve the appearance of existing glass with minimal visible change. Light transmission varies by product.'],
       ['Safety + Solar Control Film', 'Combines the safety interlayer with a solar-control layer, so one install handles both heat and glare and the protection goal.', { href: '/residential-window-film-los-angeles.html', label: 'Solar Control Film →' }],
     ],
     attachmentTitle: 'Wet Glaze Attachment System',
@@ -346,7 +348,7 @@ const servicePages = [
     attachmentPoints: [
       'Whether it is needed depends on the frame, the glass and the protection goal.',
       'When specified, structural silicone is typically installed on a return visit after the film has cured. Timing depends on the film thickness, weather, glass size and site conditions.',
-      'It is not required on every project — plenty of safety installs do not call for it.',
+      'Some products require a manufacturer-approved attachment system for specific security applications. We follow the requirements for the selected system.',
       'The final decision comes after we inspect the glass and frame in person.',
     ],
     whereBestTitle: 'Where safety film works best',
@@ -361,9 +363,9 @@ const servicePages = [
     doesTitle: 'What safety film does — and does not do',
     doesList: [
       'Helps hold shattered glass together after breakage',
-      'Increases the time and effort needed to get through the glass',
-      'Reduces flying shards and dangerous fallout',
-      'Reinforces the glazing you already have, without replacing it',
+      'A properly specified security-film and attachment system can help delay forced entry',
+      'Helps reduce the risk of flying glass fragments',
+      'Can be applied to compatible existing glass without replacement',
     ],
     doesNotList: [
       'Does not make glass unbreakable, bulletproof or bullet-resistant',
@@ -402,16 +404,17 @@ const servicePages = [
       ['Review glass, frame and risk', 'We check the glass type, the frame depth and how exposed each opening is. Dual-pane and older frames change what is appropriate.'],
       ['Select thickness and attachment', 'Pick the film thickness for the risk level, and decide whether a wet glaze attachment system is worth adding.'],
       ['Installation and curing', 'Film is installed and then cures over days to a few weeks depending on thickness and weather. Some haze during curing is normal.'],
-      ['Optional structural silicone', 'When specified, structural silicone is typically installed on a return visit after the film has cured. Timing depends on the film thickness, weather, glass size and site conditions.'],
+      ['Specified frame attachment', 'When specified, structural silicone is typically installed on a return visit after the film has cured. Timing depends on the film thickness, weather, glass size and site conditions.'],
     ],
-    faqTitle: 'Safety & security film questions',
+    faqTitle: 'Safety and security window film questions',
     faq: [
-      ['Does security film stop a break-in?', 'No film guarantees that. What it does is make the glass much harder to get through quickly — an intruder who expects one hit to clear the pane instead has to keep working at it, in the open, making noise. Deterrence and delay are the realistic goals, not prevention.'],
-      ['What thickness is best for forced-entry protection?', '8 mil can already provide meaningful forced-entry deterrence by holding broken glass together and increasing the time and effort required to create an opening. 12 mil is a common choice when stronger resistance to repeated impact is the main goal, while 16 mil and thicker options may be recommended for higher-risk or more demanding applications. The final recommendation depends on the glass, frame, opening size and whether an attachment system is used.'],
-      ['What is the difference between 8 mil, 12 mil and 16 mil?', '8 mil already adds meaningful resistance to break-through attempts while holding shattered glass together. 12 mil and 16 mil provide progressively greater resistance to repeated impact and sustained forced-entry attempts. Thicker film is generally stiffer and more difficult to penetrate, but overall performance also depends on the glass, frame and attachment system.'],
-      ['Does safety film need structural silicone?', 'Not always. Film keeps the glass together, but on a hard enough hit the whole pane can still leave the frame. A wet glaze attachment system bonds the filmed glass to the frame to resist that. Whether it is worth adding depends on the frame, the glass and your protection goal — we advise after seeing them.'],
+      ['How much does security window film cost in Los Angeles?', 'Installation cost depends on the glass dimensions, film, glass and frame condition, access and whether the specified system requires attachment. Send photos and rough measurements of the windows or doors, plus your ZIP code, for an estimate.'],
+      ['Does security film stop a break-in?', 'No. Security film does not make glass unbreakable or guarantee that entry is prevented. A compatible, properly installed security-film and frame-attachment system can help delay forced entry. Performance varies by the tested product and glazing configuration.'],
+      ['What thickness is best for forced-entry protection?', 'Thickness alone does not determine forced-entry performance. We look at the glass, frame, opening size, intended use and manufacturer guidance for the complete film and attachment system before recommending an option.'],
+      ['What is the difference between 8 mil, 12 mil and 16 mil?', 'These numbers describe film thickness. Thicker films may have different impact resistance and handling characteristics, but performance varies by product and glazing assembly. We compare suitable products rather than promising a specific resistance based on thickness alone.'],
+      ['Does safety film need structural silicone?', 'It depends on the specific product, glass and frame. A compatible attachment system helps retain the filmed glass in the frame. Some security applications require it under manufacturer instructions; we confirm the requirements before recommending a system.'],
       ['Can safety film be installed on dual-pane glass?', 'Often yes, but not with every film. The wrong film on insulated glass can create thermal stress, so we confirm the glass type first and use films rated for it. This is one of the main reasons to have it installed professionally.'],
-      ['Is security film visible?', 'Clear safety film is optically clear — the glass keeps its appearance and light level, and most people cannot tell it is there. If you also want heat or glare control, a tinted or solar-control version is available.'],
+      ['Is security film visible?', 'Clear safety film is designed to have minimal visual impact. Actual light transmission and appearance depend on the product and glass. For heat or glare control, a compatible solar-control option may be available.'],
       ['How long does installation take?', 'Most homes and small storefronts take from a few hours to one day, depending on the number and size of openings and access. Thicker security films are slower to work with than standard film.'],
       ['How long does the film take to cure?', 'Installation moisture takes days to a few weeks to fully evaporate, longer for thicker films and in cooler weather. Slight haze or small water pockets during that period are normal and clear on their own.'],
       ['Can safety film also reduce heat?', 'Yes. Safety film is available with a solar-control layer, so a single install can handle heat and glare alongside the protection goal — that is the Safety + Solar Control option above.'],
@@ -419,9 +422,9 @@ const servicePages = [
     ],
     areasTitle: 'Safety & Security Film Service Areas',
     areasNote:
-      'We install safety and security window film throughout Los Angeles and surrounding areas for homes, storefronts, offices, schools and commercial glazing.',
+      'We serve Los Angeles and Orange County for security and safety window film on homes, glass patio doors, storefronts and commercial properties. Send your ZIP code to confirm service availability.',
     formIntro:
-      'Send photos of the glass and frames, approximate measurements and your ZIP code. We’ll recommend a film thickness and let you know whether an attachment system is worth adding.',
+      'Send photos of the glass and frames, approximate measurements and your ZIP code. Tell us your goal, and we will recommend a compatible security-film option and explain any required attachment.',
     serviceOptions: [
       '8 Mil Safety Film',
       '12 Mil Safety Film',
